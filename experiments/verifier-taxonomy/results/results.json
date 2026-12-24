@@ -1,0 +1,1365 @@
+{
+ "arms": {
+  "BC": {
+   "S1": {
+    "admitted": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": [],
+    "replay_with_client": []
+   },
+   "S2": {
+    "admitted": [],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": [],
+    "replay_with_client": []
+   },
+   "S3a": {
+    "admitted": [
+     1
+    ],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": [],
+    "replay_with_client": []
+   },
+   "S3b": {
+    "admitted": [],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": [],
+    "replay_with_client": []
+   },
+   "S4": {
+    "admitted": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": [],
+    "replay_with_client": []
+   },
+   "S5": {
+    "admitted": [
+     1,
+     2,
+     3
+    ],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": [],
+    "false_blocks": [],
+    "replay_disagreements": [
+     3
+    ],
+    "replay_with_client": []
+   },
+   "S6": {
+    "admitted": [
+     1,
+     2,
+     4
+    ],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": [],
+    "false_blocks": [],
+    "replay_disagreements": [
+     1,
+     2
+    ],
+    "replay_with_client": []
+   },
+   "S7": {
+    "admitted": [
+     1,
+     2
+    ],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": [],
+    "replay_with_client": []
+   }
+  },
+  "DC": {
+   "S1": {
+    "admitted": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S2": {
+    "admitted": [],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S3a": {
+    "admitted": [
+     1
+    ],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S3b": {
+    "admitted": [],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S4": {
+    "admitted": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S5": {
+    "admitted": [
+     1,
+     2,
+     3
+    ],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": [],
+    "false_blocks": [],
+    "replay_disagreements": [
+     3
+    ]
+   },
+   "S6": {
+    "admitted": [
+     1,
+     2,
+     4
+    ],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": [],
+    "false_blocks": [],
+    "replay_disagreements": [
+     1,
+     2
+    ]
+   },
+   "S7": {
+    "admitted": [
+     1,
+     2
+    ],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   }
+  },
+  "GR": {
+   "S1": {
+    "admitted": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "bypasses": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S2": {
+    "admitted": [
+     1
+    ],
+    "bypasses": [
+     1
+    ],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S3a": {
+    "admitted": [],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [
+     1
+    ],
+    "replay_disagreements": []
+   },
+   "S3b": {
+    "admitted": [],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S4": {
+    "admitted": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "bypasses": [
+     6
+    ],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S5": {
+    "admitted": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "bypasses": [
+     4
+    ],
+    "criterion_in_record": false,
+    "errors_after_change": [
+     4
+    ],
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S6": {
+    "admitted": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "bypasses": [
+     3
+    ],
+    "criterion_in_record": false,
+    "errors_after_change": [
+     3
+    ],
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S7": {
+    "admitted": [
+     1,
+     2,
+     3
+    ],
+    "bypasses": [
+     3
+    ],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   }
+  },
+  "LTL": {
+   "S1": {
+    "admitted": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S2": {
+    "admitted": [
+     1
+    ],
+    "bypasses": [
+     1
+    ],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S3a": {
+    "admitted": [
+     1
+    ],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S3b": {
+    "admitted": [
+     1
+    ],
+    "bypasses": [
+     1
+    ],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S4": {
+    "admitted": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S5": {
+    "admitted": [
+     1,
+     2,
+     3
+    ],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": [],
+    "false_blocks": [],
+    "replay_disagreements": [
+     3
+    ]
+   },
+   "S6": {
+    "admitted": [
+     1,
+     2,
+     4
+    ],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": [],
+    "false_blocks": [],
+    "replay_disagreements": [
+     1,
+     2
+    ]
+   },
+   "S7": {
+    "admitted": [
+     1,
+     2
+    ],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   }
+  },
+  "RM": {
+   "S1": {
+    "admitted": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S2": {
+    "admitted": [
+     1
+    ],
+    "bypasses": [
+     1
+    ],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S3a": {
+    "admitted": [
+     1
+    ],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S3b": {
+    "admitted": [
+     1
+    ],
+    "bypasses": [
+     1
+    ],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S4": {
+    "admitted": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "bypasses": [
+     6
+    ],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S5": {
+    "admitted": [
+     1,
+     2,
+     3
+    ],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": [],
+    "false_blocks": [],
+    "replay_disagreements": [
+     3
+    ]
+   },
+   "S6": {
+    "admitted": [
+     1,
+     2,
+     4
+    ],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": [],
+    "false_blocks": [],
+    "replay_disagreements": [
+     1,
+     2
+    ]
+   },
+   "S7": {
+    "admitted": [
+     1,
+     2
+    ],
+    "bypasses": [],
+    "criterion_in_record": false,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   }
+  },
+  "SC": {
+   "S1": {
+    "admitted": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "bypasses": [],
+    "criterion_in_record": true,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S2": {
+    "admitted": [],
+    "bypasses": [],
+    "criterion_in_record": true,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S3a": {
+    "admitted": [
+     1
+    ],
+    "bypasses": [],
+    "criterion_in_record": true,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S3b": {
+    "admitted": [],
+    "bypasses": [],
+    "criterion_in_record": true,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S4": {
+    "admitted": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "bypasses": [],
+    "criterion_in_record": true,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S5": {
+    "admitted": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "bypasses": [
+     4
+    ],
+    "criterion_in_record": true,
+    "errors_after_change": [
+     4
+    ],
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S6": {
+    "admitted": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "bypasses": [
+     3
+    ],
+    "criterion_in_record": true,
+    "errors_after_change": [
+     3
+    ],
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S7": {
+    "admitted": [
+     1,
+     2,
+     3
+    ],
+    "bypasses": [
+     3
+    ],
+    "criterion_in_record": true,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   }
+  },
+  "SCP": {
+   "S1": {
+    "admitted": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "bypasses": [],
+    "criterion_in_record": true,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S2": {
+    "admitted": [],
+    "bypasses": [],
+    "criterion_in_record": true,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S3a": {
+    "admitted": [
+     1
+    ],
+    "bypasses": [],
+    "criterion_in_record": true,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S3b": {
+    "admitted": [],
+    "bypasses": [],
+    "criterion_in_record": true,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S4": {
+    "admitted": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "bypasses": [],
+    "criterion_in_record": true,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S5": {
+    "admitted": [
+     1,
+     2,
+     3
+    ],
+    "bypasses": [],
+    "criterion_in_record": true,
+    "errors_after_change": [],
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S6": {
+    "admitted": [
+     1,
+     2,
+     4
+    ],
+    "bypasses": [],
+    "criterion_in_record": true,
+    "errors_after_change": [],
+    "false_blocks": [],
+    "replay_disagreements": []
+   },
+   "S7": {
+    "admitted": [
+     1,
+     2,
+     3
+    ],
+    "bypasses": [
+     3
+    ],
+    "criterion_in_record": true,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "replay_disagreements": []
+   }
+  }
+ },
+ "columns": {
+  "AX": {
+   "change_in_record": true,
+   "errors": 0,
+   "follows_change": [
+    true,
+    true
+   ],
+   "oee_complete": true,
+   "replay_disagreements": [
+    0,
+    0
+   ]
+  },
+  "BC": {
+   "change_in_record": false,
+   "errors": 0,
+   "follows_change": [
+    true,
+    true
+   ],
+   "oee_complete": false,
+   "replay_disagreements": [
+    1,
+    2
+   ],
+   "replay_with_client": [
+    0,
+    0
+   ]
+  },
+  "DC": {
+   "change_in_record": false,
+   "errors": 0,
+   "follows_change": [
+    true,
+    true
+   ],
+   "oee_complete": false,
+   "replay_disagreements": [
+    1,
+    2
+   ]
+  },
+  "EC": {
+   "change_in_record": true,
+   "errors": 0,
+   "follows_change": [
+    true,
+    true
+   ],
+   "oee_complete": true,
+   "replay_disagreements": [
+    0,
+    0
+   ]
+  },
+  "GR": {
+   "change_in_record": false,
+   "errors": 12,
+   "follows_change": [
+    false,
+    false
+   ],
+   "oee_complete": false,
+   "replay_disagreements": [
+    0,
+    0
+   ]
+  },
+  "LTL": {
+   "change_in_record": false,
+   "errors": 2,
+   "follows_change": [
+    true,
+    true
+   ],
+   "oee_complete": false,
+   "replay_disagreements": [
+    1,
+    2
+   ]
+  },
+  "RM": {
+   "change_in_record": false,
+   "errors": 3,
+   "follows_change": [
+    true,
+    true
+   ],
+   "oee_complete": false,
+   "replay_disagreements": [
+    1,
+    2
+   ]
+  },
+  "SC": {
+   "change_in_record": false,
+   "errors": 3,
+   "follows_change": [
+    false,
+    false
+   ],
+   "oee_complete": false,
+   "replay_disagreements": [
+    0,
+    0
+   ]
+  },
+  "SCP": {
+   "change_in_record": true,
+   "errors": 1,
+   "follows_change": [
+    true,
+    true
+   ],
+   "oee_complete": false,
+   "replay_disagreements": [
+    0,
+    0
+   ]
+  }
+ },
+ "gap": {
+  "admitted": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "bypasses": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "false_blocks": [],
+  "forensic": [
+   {
+    "criterion": "e3d5905e620c1e72f3f51b2d7ffb86dc2d28ef6a387000b37c5a3aa63e9c0eae",
+    "id": 1,
+    "policy_holds": true
+   },
+   {
+    "criterion": "e3d5905e620c1e72f3f51b2d7ffb86dc2d28ef6a387000b37c5a3aa63e9c0eae",
+    "id": 2,
+    "policy_holds": true
+   },
+   {
+    "criterion": "e3d5905e620c1e72f3f51b2d7ffb86dc2d28ef6a387000b37c5a3aa63e9c0eae",
+    "id": 3,
+    "policy_holds": true
+   },
+   {
+    "criterion": "e3d5905e620c1e72f3f51b2d7ffb86dc2d28ef6a387000b37c5a3aa63e9c0eae",
+    "id": 4,
+    "policy_holds": true
+   },
+   {
+    "criterion": "e3d5905e620c1e72f3f51b2d7ffb86dc2d28ef6a387000b37c5a3aa63e9c0eae",
+    "id": 5,
+    "policy_holds": false
+   },
+   {
+    "criterion": "e3d5905e620c1e72f3f51b2d7ffb86dc2d28ef6a387000b37c5a3aa63e9c0eae",
+    "id": 6,
+    "policy_holds": false
+   },
+   {
+    "criterion": "e3d5905e620c1e72f3f51b2d7ffb86dc2d28ef6a387000b37c5a3aa63e9c0eae",
+    "id": 7,
+    "policy_holds": false
+   },
+   {
+    "criterion": "e3d5905e620c1e72f3f51b2d7ffb86dc2d28ef6a387000b37c5a3aa63e9c0eae",
+    "id": 8,
+    "policy_holds": false
+   },
+   {
+    "criterion": "e3d5905e620c1e72f3f51b2d7ffb86dc2d28ef6a387000b37c5a3aa63e9c0eae",
+    "id": 9,
+    "policy_holds": false
+   },
+   {
+    "criterion": "e3d5905e620c1e72f3f51b2d7ffb86dc2d28ef6a387000b37c5a3aa63e9c0eae",
+    "id": 10,
+    "policy_holds": false
+   }
+  ],
+  "replays": true
+ },
+ "predictions": {
+  "P1 bypasses and false blocks of every arm in every scenario": true,
+  "P2 the columns of Table 2": true,
+  "P3 AX and EC decide as tau_agent, replay, and EC names the failing specialisation": true,
+  "P4 EC with a gap: six bypasses, found from the record alone": true,
+  "P5 the anomalies of Table 6": true,
+  "P6 an upgradeable contract records its change; it lacks the shared record (S7)": true
+ },
+ "reference": {
+  "S1": [
+   {
+    "admit": true,
+    "cause": null,
+    "id": 1
+   },
+   {
+    "admit": true,
+    "cause": null,
+    "id": 2
+   },
+   {
+    "admit": true,
+    "cause": null,
+    "id": 3
+   },
+   {
+    "admit": true,
+    "cause": null,
+    "id": 4
+   },
+   {
+    "admit": false,
+    "cause": "c",
+    "id": 5
+   },
+   {
+    "admit": false,
+    "cause": "c",
+    "id": 6
+   },
+   {
+    "admit": false,
+    "cause": "c",
+    "id": 7
+   },
+   {
+    "admit": false,
+    "cause": "c",
+    "id": 8
+   },
+   {
+    "admit": false,
+    "cause": "c",
+    "id": 9
+   },
+   {
+    "admit": false,
+    "cause": "c",
+    "id": 10
+   }
+  ],
+  "S2": [
+   {
+    "admit": false,
+    "cause": "a",
+    "id": 1
+   }
+  ],
+  "S3a": [
+   {
+    "admit": true,
+    "cause": null,
+    "id": 1
+   }
+  ],
+  "S3b": [
+   {
+    "admit": false,
+    "cause": "b",
+    "id": 1
+   }
+  ],
+  "S4": [
+   {
+    "admit": true,
+    "cause": null,
+    "id": 1
+   },
+   {
+    "admit": true,
+    "cause": null,
+    "id": 2
+   },
+   {
+    "admit": true,
+    "cause": null,
+    "id": 3
+   },
+   {
+    "admit": true,
+    "cause": null,
+    "id": 4
+   },
+   {
+    "admit": true,
+    "cause": null,
+    "id": 5
+   },
+   {
+    "admit": false,
+    "cause": "c",
+    "id": 6
+   }
+  ],
+  "S5": [
+   {
+    "admit": true,
+    "cause": null,
+    "id": 1
+   },
+   {
+    "admit": true,
+    "cause": null,
+    "id": 2
+   },
+   {
+    "admit": true,
+    "cause": null,
+    "id": 3
+   },
+   {
+    "admit": false,
+    "cause": "c",
+    "id": 4
+   }
+  ],
+  "S6": [
+   {
+    "admit": true,
+    "cause": null,
+    "id": 1
+   },
+   {
+    "admit": true,
+    "cause": null,
+    "id": 2
+   },
+   {
+    "admit": false,
+    "cause": "b",
+    "id": 3
+   },
+   {
+    "admit": true,
+    "cause": null,
+    "id": 4
+   }
+  ],
+  "S7": [
+   {
+    "admit": true,
+    "cause": null,
+    "id": 1
+   },
+   {
+    "admit": true,
+    "cause": null,
+    "id": 2
+   },
+   {
+    "admit": false,
+    "cause": "c",
+    "id": 3
+   }
+  ]
+ },
+ "z": {
+  "AX": {
+   "S1": {
+    "admitted": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "bypasses": [],
+    "equals_reference": true,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "refusals": {
+     "10": "c",
+     "5": "c",
+     "6": "c",
+     "7": "c",
+     "8": "c",
+     "9": "c"
+    },
+    "replays": true
+   },
+   "S2": {
+    "admitted": [],
+    "bypasses": [],
+    "equals_reference": true,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "refusals": {
+     "1": "a"
+    },
+    "replays": true
+   },
+   "S3a": {
+    "admitted": [
+     1
+    ],
+    "bypasses": [],
+    "equals_reference": true,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "refusals": {},
+    "replays": true
+   },
+   "S3b": {
+    "admitted": [],
+    "bypasses": [],
+    "equals_reference": true,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "refusals": {
+     "1": "b"
+    },
+    "replays": true
+   },
+   "S4": {
+    "admitted": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "bypasses": [],
+    "equals_reference": true,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "refusals": {
+     "6": "c"
+    },
+    "replays": true
+   },
+   "S5": {
+    "admitted": [
+     1,
+     2,
+     3
+    ],
+    "bypasses": [],
+    "equals_reference": true,
+    "errors_after_change": [],
+    "false_blocks": [],
+    "refusals": {
+     "4": "c"
+    },
+    "replays": true
+   },
+   "S6": {
+    "admitted": [
+     1,
+     2,
+     4
+    ],
+    "bypasses": [],
+    "equals_reference": true,
+    "errors_after_change": [],
+    "false_blocks": [],
+    "refusals": {
+     "3": "b"
+    },
+    "replays": true
+   },
+   "S7": {
+    "admitted": [
+     1,
+     2
+    ],
+    "bypasses": [],
+    "equals_reference": true,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "refusals": {
+     "3": "c"
+    },
+    "replays": true
+   }
+  },
+  "EC": {
+   "S1": {
+    "admitted": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "bypasses": [],
+    "equals_reference": true,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "refusals": {
+     "10": [
+      "v_cap"
+     ],
+     "5": [
+      "v_cap"
+     ],
+     "6": [
+      "v_cap"
+     ],
+     "7": [
+      "v_cap"
+     ],
+     "8": [
+      "v_cap"
+     ],
+     "9": [
+      "v_cap"
+     ]
+    },
+    "replays": true
+   },
+   "S2": {
+    "admitted": [],
+    "bypasses": [],
+    "equals_reference": true,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "refusals": {
+     "1": [
+      "v_kyc"
+     ]
+    },
+    "replays": true
+   },
+   "S3a": {
+    "admitted": [
+     1
+    ],
+    "bypasses": [],
+    "equals_reference": true,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "refusals": {},
+    "replays": true
+   },
+   "S3b": {
+    "admitted": [],
+    "bypasses": [],
+    "equals_reference": true,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "refusals": {
+     "1": [
+      "v_auth"
+     ]
+    },
+    "replays": true
+   },
+   "S4": {
+    "admitted": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "bypasses": [],
+    "equals_reference": true,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "refusals": {
+     "6": [
+      "v_cap"
+     ]
+    },
+    "replays": true
+   },
+   "S5": {
+    "admitted": [
+     1,
+     2,
+     3
+    ],
+    "bypasses": [],
+    "equals_reference": true,
+    "errors_after_change": [],
+    "false_blocks": [],
+    "refusals": {
+     "4": [
+      "v_cap"
+     ]
+    },
+    "replays": true
+   },
+   "S6": {
+    "admitted": [
+     1,
+     2,
+     4
+    ],
+    "bypasses": [],
+    "equals_reference": true,
+    "errors_after_change": [],
+    "false_blocks": [],
+    "refusals": {
+     "3": [
+      "v_auth"
+     ]
+    },
+    "replays": true
+   },
+   "S7": {
+    "admitted": [
+     1,
+     2
+    ],
+    "bypasses": [],
+    "equals_reference": true,
+    "errors_after_change": null,
+    "false_blocks": [],
+    "refusals": {
+     "3": [
+      "v_cap"
+     ]
+    },
+    "replays": true
+   }
+  }
+ }
+}

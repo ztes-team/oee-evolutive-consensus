@@ -1,0 +1,24 @@
+{
+ "note": "[τ_comp] a refusal names exactly the specialisations that failed",
+ "inputs": {
+  "context": [
+   "reqs",
+   "kycs",
+   "auths",
+   "transfers",
+   "refusals",
+   "v_kycs",
+   "v_auths",
+   "v_caps"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "Refusal"
+  }
+ },
+ "body": {
+  "r": "next_request(reqs, transfers, refusals)",
+  "f": "None if r is None else failed(r, [['v_kyc', v_kycs], ['v_auth', v_auths], ['v_cap', v_caps]])",
+  "result": "f is not None and len(f) > 0 and w == {'id': r['id'], 'failed': f}"
+ }
+}

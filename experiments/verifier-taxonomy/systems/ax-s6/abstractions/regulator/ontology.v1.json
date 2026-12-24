@@ -1,0 +1,28 @@
+{
+ "note": "[ω] the governed change: the new parameters, carrying the specifications that apply them (R1)",
+ "constants": {
+  "NEW": {
+   "$specifications": [
+    "transfer/criterion.v2",
+    "refuse/criterion.v2",
+    "refuse/ontology.v2"
+   ]
+  }
+ },
+ "inputs": {
+  "context": [
+   "n_messages",
+   "n_kyc",
+   "n_authorize",
+   "n_requests",
+   "n_regulator",
+   "n_transfer",
+   "n_refuse"
+  ]
+ },
+ "returns": "Policy",
+ "body": {
+  "n": "n_messages + n_kyc + n_authorize + n_requests + n_regulator",
+  "result": "policy(next_input(SCRIPT, 'regulator', n, n_requests, n_transfer + n_refuse), NEW)"
+ }
+}

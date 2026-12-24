@@ -1,4 +1,4 @@
-"""The ZTES systems of studies X6, X7 and X9 are in the repository, under systems/ of each study, so that
+"""The ZTES systems of studies X6, X7, X9 and X10 are in the repository, under systems/ of each study, so that
 they can be read without running anything. Each is exactly what the driver of its study writes with
 --write, and each runs to its end and replays."""
 import subprocess
@@ -10,7 +10,8 @@ from conftest import ROOT
 
 STUDIES = {"security-interleavings": ["race-ab", "race-ba", "reentry"],
            "fixed-points": ["K-abc", "M-abc"],
-           "case-models": ["dao-10", "mcas-b-1", "mcas-b-2", "mcas-b-3", "mcas-b-4"]}
+           "case-models": ["dao-10", "mcas-b-1", "mcas-b-2", "mcas-b-3", "mcas-b-4"],
+           "verifier-taxonomy": ["ax-s5", "ax-s6", "ec-gap-s1", "ec-s5", "ec-s6"]}
 
 
 def files(d):

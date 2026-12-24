@@ -1,0 +1,20 @@
+{
+ "note": "[ω] the next request as a transfer, once every specialisation has passed",
+ "inputs": {
+  "context": [
+   "reqs",
+   "kycs",
+   "auths",
+   "transfers",
+   "refusals",
+   "v_kycs",
+   "v_auths"
+  ]
+ },
+ "returns": "Transfer",
+ "body": {
+  "r": "next_request(reqs, transfers, refusals)",
+  "f": "None if r is None else failed(r, [['v_kyc', v_kycs], ['v_auth', v_auths]])",
+  "result": "as_transfer(r) if f == [] else None"
+ }
+}

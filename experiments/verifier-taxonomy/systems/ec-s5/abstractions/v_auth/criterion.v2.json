@@ -1,0 +1,26 @@
+{
+ "note": "[τ′] the specialisation v_auth ⊏ τ: its verdict is an authorization recorded by authorize where one is needed, over the record",
+ "constants": {
+  "CAP": 10000,
+  "EVERY": false
+ },
+ "inputs": {
+  "context": [
+   "reqs",
+   "kycs",
+   "auths",
+   "transfers",
+   "refusals",
+   "v_auths"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "Verdict"
+  }
+ },
+ "body": {
+  "r": "next_request(reqs, transfers, refusals)",
+  "p": "None if r is None else specialisation(r, v_auths, auth_pass(r, auths, THRESHOLD, EVERY))",
+  "result": "p is not None and w == p"
+ }
+}

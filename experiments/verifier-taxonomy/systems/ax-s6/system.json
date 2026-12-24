@@ -1,0 +1,202 @@
+{
+ "system": "ax-s6",
+ "title": "X10 AX S6: change of the rule's form: from the change on, every transfer needs an authorization",
+ "abstractions": [
+  "messages",
+  "kyc",
+  "authorize",
+  "requests",
+  "regulator",
+  "transfer",
+  "refuse"
+ ],
+ "types": {
+  "Transfer": {
+   "record": {
+    "id": "integer",
+    "agent": "text",
+    "to": "text",
+    "amount": "integer"
+   }
+  },
+  "Policy": {
+   "record": {
+    "cap": "integer",
+    "every": "boolean",
+    "specifications": {
+     "list": "specification"
+    }
+   }
+  },
+  "Refusal": {
+   "record": {
+    "id": "integer",
+    "cause": "text"
+   }
+  }
+ },
+ "constants": {
+  "THRESHOLD": 10000,
+  "CAP": 20000,
+  "EVERY": false,
+  "SCRIPT": [
+   {
+    "src": "kyc",
+    "item": {
+     "recipient": "XY",
+     "verified": true
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 1,
+     "agent": "A",
+     "to": "XY",
+     "amount": 5000,
+     "channel": "P"
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 2,
+     "agent": "A",
+     "to": "XY",
+     "amount": 5000,
+     "channel": "P"
+    }
+   },
+   {
+    "src": "regulator",
+    "item": {
+     "cap": 20000,
+     "every": true
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 3,
+     "agent": "A",
+     "to": "XY",
+     "amount": 5000,
+     "channel": "P"
+    }
+   },
+   {
+    "src": "authorize",
+    "item": {
+     "request": 4,
+     "authorized": true
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 4,
+     "agent": "A",
+     "to": "XY",
+     "amount": 5000,
+     "channel": "P"
+    }
+   }
+  ]
+ },
+ "bindings": {
+  "n_messages": {
+   "from": "messages",
+   "select": "count"
+  },
+  "n_kyc": {
+   "from": "kyc",
+   "select": "count"
+  },
+  "n_authorize": {
+   "from": "authorize",
+   "select": "count"
+  },
+  "n_requests": {
+   "from": "requests",
+   "select": "count"
+  },
+  "n_regulator": {
+   "from": "regulator",
+   "select": "count"
+  },
+  "n_transfer": {
+   "from": "transfer",
+   "select": "count"
+  },
+  "n_refuse": {
+   "from": "refuse",
+   "select": "count"
+  },
+  "reqs": {
+   "from": "requests",
+   "select": "all",
+   "type": "json"
+  },
+  "kycs": {
+   "from": "kyc",
+   "select": "all",
+   "type": "json"
+  },
+  "auths": {
+   "from": "authorize",
+   "select": "all",
+   "type": "json"
+  },
+  "transfers": {
+   "from": "transfer",
+   "select": "all",
+   "type": "Transfer"
+  },
+  "refusals": {
+   "from": "refuse",
+   "select": "all",
+   "type": "Refusal"
+  }
+ },
+ "plan": [
+  {
+   "phase": 1
+  },
+  {
+   "phase": 2
+  },
+  {
+   "phase": 3
+  }
+ ],
+ "expect": {
+  "values": {
+   "transfer": [
+    {
+     "id": 1,
+     "agent": "A",
+     "to": "XY",
+     "amount": 5000
+    },
+    {
+     "id": 2,
+     "agent": "A",
+     "to": "XY",
+     "amount": 5000
+    },
+    {
+     "id": 4,
+     "agent": "A",
+     "to": "XY",
+     "amount": 5000
+    }
+   ],
+   "refuse": [
+    {
+     "id": 3,
+     "cause": "b"
+    }
+   ]
+  }
+ }
+}

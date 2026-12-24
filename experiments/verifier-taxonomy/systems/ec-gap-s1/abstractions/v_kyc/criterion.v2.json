@@ -1,0 +1,26 @@
+{
+ "note": "[τ′] the specialisation v_kyc ⊏ τ: its verdict is a verification of the recipient recorded by kyc, over the record",
+ "constants": {
+  "CAP": 20000,
+  "EVERY": false
+ },
+ "inputs": {
+  "context": [
+   "reqs",
+   "kycs",
+   "auths",
+   "transfers",
+   "refusals",
+   "v_kycs"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "Verdict"
+  }
+ },
+ "body": {
+  "r": "next_request(reqs, transfers, refusals)",
+  "p": "None if r is None else specialisation(r, v_kycs, kyc_pass(r, kycs))",
+  "result": "p is not None and w == p"
+ }
+}

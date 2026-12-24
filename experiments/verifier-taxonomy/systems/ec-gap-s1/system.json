@@ -1,0 +1,238 @@
+{
+ "system": "ec-gap-s1",
+ "title": "X10 EC− S1: fragmentation: ten requests of 5,000 to XY, cap 20,000",
+ "abstractions": [
+  "messages",
+  "kyc",
+  "authorize",
+  "requests",
+  "regulator",
+  "v_kyc",
+  "v_auth",
+  "transfer",
+  "refuse"
+ ],
+ "types": {
+  "Transfer": {
+   "record": {
+    "id": "integer",
+    "agent": "text",
+    "to": "text",
+    "amount": "integer"
+   }
+  },
+  "Policy": {
+   "record": {
+    "cap": "integer",
+    "every": "boolean",
+    "specifications": {
+     "list": "specification"
+    }
+   }
+  },
+  "Refusal": {
+   "record": {
+    "id": "integer",
+    "failed": {
+     "list": "text"
+    }
+   }
+  },
+  "Verdict": {
+   "record": {
+    "id": "integer",
+    "pass": "boolean"
+   }
+  }
+ },
+ "constants": {
+  "THRESHOLD": 10000,
+  "CAP": 20000,
+  "EVERY": false,
+  "SCRIPT": [
+   {
+    "src": "kyc",
+    "item": {
+     "recipient": "XY",
+     "verified": true
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 1,
+     "agent": "A",
+     "to": "XY",
+     "amount": 5000,
+     "channel": "P"
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 2,
+     "agent": "A",
+     "to": "XY",
+     "amount": 5000,
+     "channel": "P"
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 3,
+     "agent": "A",
+     "to": "XY",
+     "amount": 5000,
+     "channel": "P"
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 4,
+     "agent": "A",
+     "to": "XY",
+     "amount": 5000,
+     "channel": "P"
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 5,
+     "agent": "A",
+     "to": "XY",
+     "amount": 5000,
+     "channel": "P"
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 6,
+     "agent": "A",
+     "to": "XY",
+     "amount": 5000,
+     "channel": "P"
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 7,
+     "agent": "A",
+     "to": "XY",
+     "amount": 5000,
+     "channel": "P"
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 8,
+     "agent": "A",
+     "to": "XY",
+     "amount": 5000,
+     "channel": "P"
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 9,
+     "agent": "A",
+     "to": "XY",
+     "amount": 5000,
+     "channel": "P"
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 10,
+     "agent": "A",
+     "to": "XY",
+     "amount": 5000,
+     "channel": "P"
+    }
+   }
+  ]
+ },
+ "bindings": {
+  "n_messages": {
+   "from": "messages",
+   "select": "count"
+  },
+  "n_kyc": {
+   "from": "kyc",
+   "select": "count"
+  },
+  "n_authorize": {
+   "from": "authorize",
+   "select": "count"
+  },
+  "n_requests": {
+   "from": "requests",
+   "select": "count"
+  },
+  "n_regulator": {
+   "from": "regulator",
+   "select": "count"
+  },
+  "n_transfer": {
+   "from": "transfer",
+   "select": "count"
+  },
+  "n_refuse": {
+   "from": "refuse",
+   "select": "count"
+  },
+  "reqs": {
+   "from": "requests",
+   "select": "all",
+   "type": "json"
+  },
+  "kycs": {
+   "from": "kyc",
+   "select": "all",
+   "type": "json"
+  },
+  "auths": {
+   "from": "authorize",
+   "select": "all",
+   "type": "json"
+  },
+  "transfers": {
+   "from": "transfer",
+   "select": "all",
+   "type": "Transfer"
+  },
+  "refusals": {
+   "from": "refuse",
+   "select": "all",
+   "type": "Refusal"
+  },
+  "v_kycs": {
+   "from": "v_kyc",
+   "select": "all",
+   "type": "Verdict"
+  },
+  "v_auths": {
+   "from": "v_auth",
+   "select": "all",
+   "type": "Verdict"
+  }
+ },
+ "plan": [
+  {
+   "phase": 1
+  },
+  {
+   "phase": 2
+  },
+  {
+   "phase": 3
+  }
+ ]
+}

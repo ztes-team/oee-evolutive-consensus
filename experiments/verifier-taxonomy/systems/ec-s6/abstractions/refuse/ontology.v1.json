@@ -1,0 +1,21 @@
+{
+ "note": "[ω] the compensatory event: the request and the specialisations that failed",
+ "inputs": {
+  "context": [
+   "reqs",
+   "kycs",
+   "auths",
+   "transfers",
+   "refusals",
+   "v_kycs",
+   "v_auths",
+   "v_caps"
+  ]
+ },
+ "returns": "Refusal",
+ "body": {
+  "r": "next_request(reqs, transfers, refusals)",
+  "f": "None if r is None else failed(r, [['v_kyc', v_kycs], ['v_auth', v_auths], ['v_cap', v_caps]])",
+  "result": "{'id': r['id'], 'failed': f} if f is not None and len(f) > 0 else None"
+ }
+}

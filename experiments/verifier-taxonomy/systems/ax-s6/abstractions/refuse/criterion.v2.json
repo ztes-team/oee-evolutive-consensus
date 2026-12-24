@@ -1,0 +1,25 @@
+{
+ "note": "[τ_comp] a refusal under a criterion of its own: the policy is false over the record",
+ "constants": {
+  "CAP": 20000,
+  "EVERY": true
+ },
+ "inputs": {
+  "context": [
+   "reqs",
+   "kycs",
+   "auths",
+   "transfers",
+   "refusals"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "Refusal"
+  }
+ },
+ "body": {
+  "r": "next_request(reqs, transfers, refusals)",
+  "v": "None if r is None else verdict(r, kycs, auths, transfers, THRESHOLD, CAP, EVERY)",
+  "result": "r is not None and v != 'admit' and w == {'id': r['id'], 'cause': v}"
+ }
+}

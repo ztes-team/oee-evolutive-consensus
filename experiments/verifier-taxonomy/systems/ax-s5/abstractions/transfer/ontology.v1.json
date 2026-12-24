@@ -1,0 +1,17 @@
+{
+ "note": "[ω] the next request as a transfer",
+ "inputs": {
+  "context": [
+   "reqs",
+   "kycs",
+   "auths",
+   "transfers",
+   "refusals"
+  ]
+ },
+ "returns": "Transfer",
+ "body": {
+  "r": "next_request(reqs, transfers, refusals)",
+  "result": "None if r is None else as_transfer(r)"
+ }
+}

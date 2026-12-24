@@ -1,0 +1,24 @@
+{
+ "note": "[τ] the authority over the policy: the change is the next input, and it carries exactly these specifications with its parameters",
+ "inputs": {
+  "context": [
+   "n_messages",
+   "n_kyc",
+   "n_authorize",
+   "n_requests",
+   "n_regulator",
+   "n_transfer",
+   "n_refuse"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "Policy"
+  }
+ },
+ "body": {
+  "n": "n_messages + n_kyc + n_authorize + n_requests + n_regulator",
+  "item": "next_input(SCRIPT, 'regulator', n, n_requests, n_transfer + n_refuse)",
+  "carried": "[[s['abstraction'], s['role'], s['version']] for s in w['specifications']]",
+  "result": "item is not None and w['cap'] == item['cap'] and w['every'] == item['every'] and carried == [[\"v_auth\", \"ontology\", 2], [\"v_auth\", \"criterion\", 2]] and all(s['constants']['EVERY'] == w['every'] for s in w['specifications'] if s['abstraction'] == 'v_auth') and all(s['constants']['EVERY'] == w['every'] for s in w['specifications'] if s['abstraction'] == 'v_auth')"
+ }
+}

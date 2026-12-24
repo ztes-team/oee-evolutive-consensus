@@ -1,0 +1,24 @@
+{
+ "note": "[τ] the policy over the record",
+ "constants": {
+  "CAP": 20000,
+  "EVERY": true
+ },
+ "inputs": {
+  "context": [
+   "reqs",
+   "kycs",
+   "auths",
+   "transfers",
+   "refusals"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "Transfer"
+  }
+ },
+ "body": {
+  "r": "next_request(reqs, transfers, refusals)",
+  "result": "r is not None and w == as_transfer(r) and verdict(r, kycs, auths, transfers, THRESHOLD, CAP, EVERY) == 'admit'"
+ }
+}
