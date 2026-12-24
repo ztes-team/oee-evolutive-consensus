@@ -17,3 +17,13 @@ under Changes in the design.
 | [X12, the partition of §8.2 and lookahead](partition-lookahead/README.md) | §8.2, §8.3, §10: Admissible, Reachable and their complement at every context of a small system; a myopic criterion that strands a required event; a criterion that looks ahead over hypothetical continuations, and those continuations as executions | [design](partition-lookahead/DESIGN.md) registered and run on 24 December 2026; every prediction holds |
 | [X13, the cost of admission as the record grows](admission-cost/README.md) | §10 (context cost), OP1 (b), OP2: one policy written three ways (the full history, an aggregate carried by the events, a bounded window); the time of execution and of replay against the length of the record | [design](admission-cost/DESIGN.md) registered and run on 24 December 2026; three of five predictions hold, two do not (the exponents), with their cause found post hoc |
 | [X14, a checkpoint without forensic loss](checkpoint-frontier/README.md) | OP2, §10, App. B: a Merkle root of a dropped prefix, proofs of membership of every event with all its coordinates, and the frontier that the criteria still read, for the three writings of X13 | [design](checkpoint-frontier/DESIGN.md) registered and run on 24 December 2026; three of five predictions hold, two do not, with their cause found post hoc |
+
+## Beyond the paper
+
+Three studies model debates on agentic AI that are current in 2026 and that the paper does not treat.
+Like the case models, they are supplements to the paper in *Facta Universitatis, Series: Electronics
+and Energetics*, not intended for, nor adapted to, any other domain of use.
+
+| Study | The debate, and what of the paper it uses | State |
+|---|---|---|
+| [X15, indirect prompt injection and the provenance of an action](prompt-injection/DESIGN.md) | the lethal trifecta, the Rule of Two and capability tracking; §3–§4, §7.1, R2: a guardrail on the text, the Rule of Two, a check at the tool call, and a criterion that reads its authority from the coordinate of an event | design registered on 24 December 2026 |
