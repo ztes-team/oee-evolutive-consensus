@@ -1,0 +1,160 @@
+{
+ "system": "dao-10",
+ "title": "X9 Part A: 10 requests to split, the burning in the record",
+ "abstractions": [
+  "calls",
+  "split",
+  "refuse"
+ ],
+ "types": {
+  "Split": {
+   "record": {
+    "call": "integer",
+    "moved": "integer",
+    "burned": "integer"
+   }
+  },
+  "Refusal": {
+   "record": {
+    "call": "integer",
+    "cause": "text"
+   }
+  }
+ },
+ "constants": {
+  "SCRIPT": [
+   {
+    "call": 1,
+    "depth": 0
+   },
+   {
+    "call": 2,
+    "depth": 1
+   },
+   {
+    "call": 3,
+    "depth": 2
+   },
+   {
+    "call": 4,
+    "depth": 3
+   },
+   {
+    "call": 5,
+    "depth": 4
+   },
+   {
+    "call": 6,
+    "depth": 5
+   },
+   {
+    "call": 7,
+    "depth": 6
+   },
+   {
+    "call": 8,
+    "depth": 7
+   },
+   {
+    "call": 9,
+    "depth": 8
+   },
+   {
+    "call": 10,
+    "depth": 9
+   }
+  ],
+  "BALANCE": 1000,
+  "SPLIT_BALANCE": 1000000,
+  "TOTAL": 1000000
+ },
+ "bindings": {
+  "n_calls": {
+   "from": "calls",
+   "select": "count"
+  },
+  "n_split": {
+   "from": "split",
+   "select": "count"
+  },
+  "n_refuse": {
+   "from": "refuse",
+   "select": "count"
+  },
+  "calls_": {
+   "from": "calls",
+   "select": "all",
+   "type": "json"
+  },
+  "splits": {
+   "from": "split",
+   "select": "all",
+   "type": "Split"
+  },
+  "refusals": {
+   "from": "refuse",
+   "select": "all",
+   "type": "Refusal"
+  }
+ },
+ "plan": [
+  {
+   "phase": 1
+  },
+  {
+   "phase": 2
+  },
+  {
+   "phase": 3
+  }
+ ],
+ "expect": {
+  "values": {
+   "split": [
+    {
+     "call": 1,
+     "moved": 1000,
+     "burned": 1000
+    }
+   ],
+   "refuse": [
+    {
+     "call": 2,
+     "cause": "no tokens"
+    },
+    {
+     "call": 3,
+     "cause": "no tokens"
+    },
+    {
+     "call": 4,
+     "cause": "no tokens"
+    },
+    {
+     "call": 5,
+     "cause": "no tokens"
+    },
+    {
+     "call": 6,
+     "cause": "no tokens"
+    },
+    {
+     "call": 7,
+     "cause": "no tokens"
+    },
+    {
+     "call": 8,
+     "cause": "no tokens"
+    },
+    {
+     "call": 9,
+     "cause": "no tokens"
+    },
+    {
+     "call": 10,
+     "cause": "no tokens"
+    }
+   ]
+  }
+ }
+}

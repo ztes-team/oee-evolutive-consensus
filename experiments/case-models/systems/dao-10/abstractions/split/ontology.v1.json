@@ -1,0 +1,16 @@
+{
+ "note": "[\u03c9] the split of the pending request",
+ "inputs": {
+  "context": [
+   "calls_",
+   "splits",
+   "refusals"
+  ]
+ },
+ "returns": "Split",
+ "body": {
+  "c": "pending(calls_, splits, refusals)",
+  "t": "tokens(splits, BALANCE)",
+  "result": "None if c is None or t == 0 else {'call': c['call'], 'moved': t * SPLIT_BALANCE // TOTAL, 'burned': t}"
+ }
+}

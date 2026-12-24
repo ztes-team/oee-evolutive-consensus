@@ -32,7 +32,7 @@ hold, and the record shows a second one.
 ```bash
 python experiments/case-models/run.py            # under a second
 python experiments/case-models/run.py --check    # computes again and compares
-python experiments/case-models/run.py --write /tmp/x9 && python -m ztes run /tmp/x9/mcas-b-1
+python -m ztes run experiments/case-models/systems/mcas-b-1
 python experiments/case-models/plot.py           # the figure of Part B
 ```
 
@@ -109,5 +109,9 @@ before. This is an observation about two cases, not a general claim.
 * `DESIGN.md`: the registered design, the sources and one change recorded before the first run.
 * `run.py`: the arms R, F, M and O, S, H, F as plain Python, after the order of the sources; the ZTES
   systems of Z (`--write`); the predictions.
+* `systems/`: the ZTES systems of Z, as `run.py --write` writes them: [`dao-10`](systems/dao-10/) and
+  [`mcas-b-1`](systems/mcas-b-1/), [`mcas-b-2`](systems/mcas-b-2/), [`mcas-b-3`](systems/mcas-b-3/) and
+  [`mcas-b-4`](systems/mcas-b-4/), one per scenario. The sweeps use the same
+  systems with other parameters.
 * `plot.py`: the figure of Part B.
 * `results/results.json`: every result. `results/records.json.gz` holds the records of Z.

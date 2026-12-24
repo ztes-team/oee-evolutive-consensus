@@ -1,0 +1,53 @@
+{
+ "system": "agents",
+ "title": "X6 Part A: agents a, b race for a cap of 20,000",
+ "abstractions": [
+  "kyc",
+  "a",
+  "b"
+ ],
+ "types": {
+  "Decision": {
+   "record": {
+    "agent": "text",
+    "to": "text",
+    "amount": "integer",
+    "admitted": "boolean"
+   }
+  }
+ },
+ "constants": {
+  "MODE": "K",
+  "CAP": 20000
+ },
+ "bindings": {
+  "k": {
+   "from": "$self",
+   "select": "count"
+  },
+  "kycs": {
+   "from": "kyc",
+   "select": "all",
+   "type": "json"
+  },
+  "decisions": {
+   "from": [
+    "a",
+    "b"
+   ],
+   "select": "all",
+   "type": "Decision"
+  }
+ },
+ "plan": [
+  {
+   "phase": 1
+  },
+  {
+   "phase": 2
+  },
+  {
+   "phase": 3
+  }
+ ]
+}

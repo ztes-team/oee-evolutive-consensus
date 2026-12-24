@@ -1,0 +1,166 @@
+{
+ "system": "reentry",
+ "title": "X6 Part B: ten calls of withdraw, the payment in the record",
+ "abstractions": [
+  "calls",
+  "pay",
+  "refuse"
+ ],
+ "types": {
+  "Payment": {
+   "record": {
+    "call": "integer",
+    "amount": "integer"
+   }
+  },
+  "Refusal": {
+   "record": {
+    "call": "integer",
+    "cause": "text"
+   }
+  }
+ },
+ "constants": {
+  "SCRIPT": [
+   {
+    "call": 1,
+    "depth": 0,
+    "amount": 10000
+   },
+   {
+    "call": 2,
+    "depth": 1,
+    "amount": 10000
+   },
+   {
+    "call": 3,
+    "depth": 2,
+    "amount": 10000
+   },
+   {
+    "call": 4,
+    "depth": 3,
+    "amount": 10000
+   },
+   {
+    "call": 5,
+    "depth": 4,
+    "amount": 10000
+   },
+   {
+    "call": 6,
+    "depth": 5,
+    "amount": 10000
+   },
+   {
+    "call": 7,
+    "depth": 6,
+    "amount": 10000
+   },
+   {
+    "call": 8,
+    "depth": 7,
+    "amount": 10000
+   },
+   {
+    "call": 9,
+    "depth": 8,
+    "amount": 10000
+   },
+   {
+    "call": 10,
+    "depth": 9,
+    "amount": 10000
+   }
+  ],
+  "CREDIT": 10000
+ },
+ "bindings": {
+  "n_calls": {
+   "from": "calls",
+   "select": "count"
+  },
+  "n_pay": {
+   "from": "pay",
+   "select": "count"
+  },
+  "n_refuse": {
+   "from": "refuse",
+   "select": "count"
+  },
+  "calls_": {
+   "from": "calls",
+   "select": "all",
+   "type": "json"
+  },
+  "payments": {
+   "from": "pay",
+   "select": "all",
+   "type": "Payment"
+  },
+  "refusals": {
+   "from": "refuse",
+   "select": "all",
+   "type": "Refusal"
+  }
+ },
+ "plan": [
+  {
+   "phase": 1
+  },
+  {
+   "phase": 2
+  },
+  {
+   "phase": 3
+  }
+ ],
+ "expect": {
+  "values": {
+   "pay": [
+    {
+     "call": 1,
+     "amount": 10000
+    }
+   ],
+   "refuse": [
+    {
+     "call": 2,
+     "cause": "credit"
+    },
+    {
+     "call": 3,
+     "cause": "credit"
+    },
+    {
+     "call": 4,
+     "cause": "credit"
+    },
+    {
+     "call": 5,
+     "cause": "credit"
+    },
+    {
+     "call": 6,
+     "cause": "credit"
+    },
+    {
+     "call": 7,
+     "cause": "credit"
+    },
+    {
+     "call": 8,
+     "cause": "credit"
+    },
+    {
+     "call": 9,
+     "cause": "credit"
+    },
+    {
+     "call": 10,
+     "cause": "credit"
+    }
+   ]
+  }
+ }
+}

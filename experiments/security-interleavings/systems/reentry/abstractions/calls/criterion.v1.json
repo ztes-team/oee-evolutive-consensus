@@ -1,0 +1,17 @@
+{
+ "inputs": {
+  "context": [
+   "n_calls",
+   "n_pay",
+   "n_refuse"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "json"
+  }
+ },
+ "body": {
+  "x": "next_call(SCRIPT, n_calls, n_pay + n_refuse)",
+  "result": "x is not None and w == x"
+ }
+}

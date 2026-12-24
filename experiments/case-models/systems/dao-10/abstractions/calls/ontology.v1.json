@@ -1,0 +1,14 @@
+{
+ "note": "[\u03c9] the next request to split",
+ "inputs": {
+  "context": [
+   "n_calls",
+   "n_split",
+   "n_refuse"
+  ]
+ },
+ "returns": "json",
+ "body": {
+  "result": "next_call(SCRIPT, n_calls, n_split + n_refuse)"
+ }
+}

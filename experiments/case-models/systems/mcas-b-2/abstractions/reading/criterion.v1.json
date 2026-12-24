@@ -1,0 +1,18 @@
+{
+ "note": "[\u03c4] a reading is recorded once every earlier opportunity has its decision",
+ "inputs": {
+  "context": [
+   "readings",
+   "commands",
+   "holds"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "Reading"
+  }
+ },
+ "body": {
+  "x": "next_reading(SCRIPT, readings, commands, holds, THETA)",
+  "result": "x is not None and w == x"
+ }
+}

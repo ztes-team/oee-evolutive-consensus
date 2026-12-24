@@ -1,0 +1,14 @@
+{
+ "note": "[\u03c9] the next reading of the two sensors",
+ "inputs": {
+  "context": [
+   "readings",
+   "commands",
+   "holds"
+  ]
+ },
+ "returns": "Reading",
+ "body": {
+  "result": "next_reading(SCRIPT, readings, commands, holds, THETA)"
+ }
+}

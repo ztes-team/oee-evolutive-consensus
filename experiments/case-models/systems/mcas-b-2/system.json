@@ -1,0 +1,124 @@
+{
+ "system": "mcas-b-2",
+ "title": "X9 Part B, scenario B-2: the decision of MCAS over the record",
+ "abstractions": [
+  "reading",
+  "command",
+  "hold"
+ ],
+ "types": {
+  "Reading": {
+   "record": {
+    "i": "integer",
+    "left": "integer",
+    "right": "integer"
+   }
+  },
+  "Command": {
+   "record": {
+    "reading": "integer",
+    "command": "text"
+   }
+  },
+  "Hold": {
+   "record": {
+    "reading": "integer",
+    "cause": "text"
+   }
+  }
+ },
+ "constants": {
+  "SCRIPT": [
+   {
+    "i": 0,
+    "left": 140,
+    "right": 145
+   },
+   {
+    "i": 1,
+    "left": 140,
+    "right": 145
+   },
+   {
+    "i": 2,
+    "left": 140,
+    "right": 145
+   },
+   {
+    "i": 3,
+    "left": 140,
+    "right": 145
+   },
+   {
+    "i": 4,
+    "left": 140,
+    "right": 145
+   },
+   {
+    "i": 5,
+    "left": 140,
+    "right": 145
+   },
+   {
+    "i": 6,
+    "left": 140,
+    "right": 145
+   },
+   {
+    "i": 7,
+    "left": 140,
+    "right": 145
+   },
+   {
+    "i": 8,
+    "left": 140,
+    "right": 145
+   },
+   {
+    "i": 9,
+    "left": 140,
+    "right": 145
+   }
+  ],
+  "THETA": 100,
+  "LIMIT": 55
+ },
+ "bindings": {
+  "readings": {
+   "from": "reading",
+   "select": "all",
+   "type": "Reading"
+  },
+  "commands": {
+   "from": "command",
+   "select": "all",
+   "type": "Command"
+  },
+  "holds": {
+   "from": "hold",
+   "select": "all",
+   "type": "Hold"
+  }
+ },
+ "plan": [
+  {
+   "phase": 1
+  },
+  {
+   "phase": 2
+  },
+  {
+   "phase": 3
+  }
+ ],
+ "expect": {
+  "values": {
+   "command": [
+    {
+     "reading": 0,
+     "command": "nose down"
+    }
+   ]
+  }
+ }
+}

@@ -16,6 +16,7 @@ The set operator admits, for the cap, a set that no order of admission can reach
 ```bash
 python experiments/fixed-points/run.py            # under a second
 python experiments/fixed-points/run.py --check    # computes again and compares (the worker runs are checked by their predictions)
+python -m ztes run experiments/fixed-points/systems/K-abc
 ```
 
 ## Results
@@ -63,6 +64,7 @@ Agents a, b and c propose transfers to XY of 12,000, 9,000 and 8,000 at once.
 |---|---|
 | [`DESIGN.md`](DESIGN.md) | the registered design and its predictions |
 | `run.py` | the twelve agenda runs, the 20 runs by workers, the set operator, the predictions |
+| `systems/` | the ZTES systems with the agents in the order a, b, c, as `run.py --write` writes them: [`K-abc`](systems/K-abc/) (the cap) and [`M-abc`](systems/M-abc/) (the monotone control); the study runs each in all six orders |
 | `results/results.json` | every outcome, the frequencies of the workers, the predictions |
 | `results/records.json.gz` | the twelve agenda records |
 

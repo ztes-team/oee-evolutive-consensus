@@ -2,6 +2,7 @@
 
     python experiments/fixed-points/run.py            compute, write results/, print the summary
     python experiments/fixed-points/run.py --check    compute again and compare with results/
+    python experiments/fixed-points/run.py --write D  write the systems K and M (agents in the order a, b, c)
 """
 import argparse
 import gzip
@@ -96,6 +97,13 @@ def predictions(r):
     return p
 
 
+def write_systems(root):
+    """The systems of the study in the order a, b, c; the study runs them in all six orders."""
+    root = Path(root)
+    return {f"{mode}-abc": write_agents(root / f"{mode}-abc", [(a, AGENTS[a]) for a in AGENTS], mode,
+                                        f"X7 {mode}: agents in the order a, b, c") for mode in ("K", "M")}
+
+
 def deterministic(r):
     """What --check compares: everything except the outcomes of the workers, which depend on a race."""
     return {k: v for k, v in r.items() if k not in ("workers", "worker_frequencies")}
@@ -104,7 +112,12 @@ def deterministic(r):
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--check", action="store_true")
+    ap.add_argument("--write", metavar="DIR")
     args = ap.parse_args()
+    if args.write:
+        for d in write_systems(args.write).values():
+            print(d)
+        return 0
     r, records = study()
     r["predictions"] = predictions(r)
     r["worker_frequencies"] = {",".join(k): v for k, v in sorted(

@@ -14,7 +14,7 @@ the action, and never in ZTES.
 ```bash
 python experiments/security-interleavings/run.py            # under a second
 python experiments/security-interleavings/run.py --check    # computes again and compares
-python experiments/security-interleavings/run.py --write /tmp/x6 && python -m ztes run /tmp/x6/reentry
+python -m ztes run experiments/security-interleavings/systems/reentry
 ```
 
 ## Results
@@ -64,6 +64,7 @@ python experiments/security-interleavings/run.py --write /tmp/x6 && python -m zt
 |---|---|
 | [`DESIGN.md`](DESIGN.md) | the registered design and its predictions |
 | `run.py` | the six interleavings, the contract, the systems of ZA and Z, the 20 runs by workers |
+| `systems/` | the ZTES systems, as `run.py --write` writes them: [`race-ab`](systems/race-ab/), [`race-ba`](systems/race-ba/) (Part A, the two orders of the agents) and [`reentry`](systems/reentry/) (Part B) |
 | `results/results.json` | every outcome and the predictions |
 | `results/records.json.gz` | the records of the agenda runs and of Part B (the records of the workers differ from run to run) |
 

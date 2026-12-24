@@ -1,0 +1,19 @@
+{
+ "note": "[\u03c4] tokens not yet moved, computed from the record; the burning is recorded with the split",
+ "inputs": {
+  "context": [
+   "calls_",
+   "splits",
+   "refusals"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "Split"
+  }
+ },
+ "body": {
+  "c": "pending(calls_, splits, refusals)",
+  "t": "tokens(splits, BALANCE)",
+  "result": "c is not None and t > 0 and w == {'call': c['call'], 'moved': t * SPLIT_BALANCE // TOTAL, 'burned': t}"
+ }
+}

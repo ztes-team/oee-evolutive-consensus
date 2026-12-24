@@ -1,0 +1,16 @@
+{
+ "note": "[\u03c9] the pending opportunity held, with its cause",
+ "inputs": {
+  "context": [
+   "readings",
+   "commands",
+   "holds"
+  ]
+ },
+ "returns": "Hold",
+ "body": {
+  "r": "pending(readings, commands, holds, THETA)",
+  "d": "None if r is None else decision(r, readings, commands, THETA, LIMIT)",
+  "result": "d if d is not None and 'cause' in d else None"
+ }
+}

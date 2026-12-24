@@ -1,0 +1,19 @@
+{
+ "note": "[\u03c4] a hold is recorded with the cause that the record gives",
+ "inputs": {
+  "context": [
+   "readings",
+   "commands",
+   "holds"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "Hold"
+  }
+ },
+ "body": {
+  "r": "pending(readings, commands, holds, THETA)",
+  "d": "None if r is None else decision(r, readings, commands, THETA, LIMIT)",
+  "result": "d is not None and 'cause' in d and w == d"
+ }
+}

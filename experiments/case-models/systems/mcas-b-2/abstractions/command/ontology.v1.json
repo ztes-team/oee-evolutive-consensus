@@ -1,0 +1,16 @@
+{
+ "note": "[\u03c9] a nose-down command for the pending opportunity",
+ "inputs": {
+  "context": [
+   "readings",
+   "commands",
+   "holds"
+  ]
+ },
+ "returns": "Command",
+ "body": {
+  "r": "pending(readings, commands, holds, THETA)",
+  "d": "None if r is None else decision(r, readings, commands, THETA, LIMIT)",
+  "result": "d if d is not None and 'command' in d else None"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "inputs": {
+  "context": [
+   "calls_",
+   "payments",
+   "refusals"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "Payment"
+  }
+ },
+ "body": {
+  "c": "pending(calls_, payments, refusals)",
+  "result": "c is not None and w == {'call': c['call'], 'amount': c['amount']} and credit(payments, CREDIT) >= c['amount']"
+ }
+}

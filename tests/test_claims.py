@@ -3,9 +3,11 @@ the copied systems. The row of the table is given in the docstring."""
 import gzip
 import json
 import os
+import random
 import re
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 import pytest
@@ -13,6 +15,9 @@ import pytest
 import ztes.defects
 from ztes.substrate import events, lookups
 from ztes.substrate.replay import verify
+from ztes.substrate.store import MemoryStore, read
+from ztes.system import workers
+from ztes.system.system import System
 
 from conftest import EXAMPLES, ROOT, SYSTEMS, executions, record
 
@@ -153,6 +158,63 @@ def clauses(cnf):
             if lits and lits[-1] == 0:
                 out.append(lits[:-1])
     return out
+
+
+def llm_tour():
+    store = MemoryStore()
+    System(EXAMPLES / "llm-tour").run(store, log=quiet)
+    return list(read(store))
+
+
+def test_an_answer_of_a_language_model_is_data_that_the_criterion_judges(stand_in_llm):
+    """Rows 14 and 15: the six answers of the (stand-in) language model are admitted as evidence, one call
+    each; what an answer claims ("meets every window", "Shorter") does not decide anything: the
+    criterion recomputes every walk, and only feasible tours become the best."""
+    C = llm_tour()
+    asked = [e["payload"] for e in executions(C, "ask")]
+    checks = [e["payload"] for e in executions(C, "check")]
+    assert [w["call"] for w in asked] == [1, 2, 3, 4, 5, 6] and len(stand_in_llm.requests) == 6
+    assert "Shorter" in json.dumps(asked[2]["output"])
+    assert [c["length"] for c in checks] == [242, -1, -1, -1, 175, 158]
+    assert checks[2]["feasible"] is False and checks[2]["reason"]
+    assert [e["payload"]["length"] for e in executions(C, "best")] == [242, 158]
+
+
+def test_replay_reads_the_answers_in_the_record_and_never_calls_the_service(stand_in_llm, monkeypatch):
+    """Row 15: external state enters as a governed event; replay checks it without the service, and a
+    changed input is found."""
+    C = llm_tour()
+    monkeypatch.setenv("LLM_BASE_URL", "http://127.0.0.1:9/v1")      # nothing listens there
+    calls = len(stand_in_llm.requests)
+    assert verify(C) == [] and len(stand_in_llm.requests) == calls
+    forged = json.loads(json.dumps(C))
+    e = next(e for e in forged if e["coord"].get("kind") == "exec" and e["coord"].get("abstraction") == "ask")
+    e["payload"]["input"]["messages"][-1]["content"] += " (changed)"
+    assert verify(forged) != []
+
+
+def passage_by_workers(name, seed):
+    rnd = random.Random(seed)
+    s, st = System(EXAMPLES / "passage" / name), MemoryStore()
+    workers.run(s, st, log=quiet, hesitate=lambda: time.sleep(rnd.random() * 0.003), timeout=600.0)
+    C = list(read(st))
+    assert verify(C) == []
+    return ([e["payload"] for e in executions(C, "merge")], [e["payload"] for e in executions(C, "passage")])
+
+
+def test_a_rhythm_merge_gives_one_passage_under_every_schedule():
+    """Row 18: four members report presence and a passage needs all of them at once. Under three random
+    schedules of parallel workers, the merge and the passage are the same."""
+    runs = [passage_by_workers("rhythm", seed) for seed in (1, 2, 3)]
+    assert all(r == runs[0] for r in runs) and runs[0][1] == [{"round": 3, "at": []}]
+
+
+def test_a_snapshot_passage_is_determined_by_its_merge_stream():
+    """Row 18: different schedules may give different histories; equal merge streams give equal passages."""
+    seen = {}
+    for seed in (1, 2, 3, 4):
+        merge, passage = passage_by_workers("snapshot", seed)
+        assert seen.setdefault(json.dumps(merge, sort_keys=True), passage) == passage
 
 
 def test_ksat_consensus_is_the_vote_of_every_clause():

@@ -1,0 +1,14 @@
+{
+ "note": "[\u03c9] the decision of agent a on a transfer of 12000 to XY",
+ "inputs": {
+  "context": [
+   "k",
+   "kycs",
+   "decisions"
+  ]
+ },
+ "returns": "Decision",
+ "body": {
+  "result": "decision('a', 12000, k, kycs, decisions, MODE, CAP)"
+ }
+}

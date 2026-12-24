@@ -1,0 +1,13 @@
+{
+ "inputs": {
+  "context": [
+   "n_calls",
+   "n_pay",
+   "n_refuse"
+  ]
+ },
+ "returns": "json",
+ "body": {
+  "result": "next_call(SCRIPT, n_calls, n_pay + n_refuse)"
+ }
+}

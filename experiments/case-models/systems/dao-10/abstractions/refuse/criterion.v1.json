@@ -1,0 +1,19 @@
+{
+ "note": "[\u03c4] a refusal when the record shows no tokens left",
+ "inputs": {
+  "context": [
+   "calls_",
+   "splits",
+   "refusals"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "Refusal"
+  }
+ },
+ "body": {
+  "c": "pending(calls_, splits, refusals)",
+  "t": "tokens(splits, BALANCE)",
+  "result": "c is not None and t == 0 and w == {'call': c['call'], 'cause': 'no tokens'}"
+ }
+}

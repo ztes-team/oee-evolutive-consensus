@@ -1,0 +1,14 @@
+{
+ "inputs": {
+  "context": [
+   "calls_",
+   "payments",
+   "refusals"
+  ]
+ },
+ "returns": "Payment",
+ "body": {
+  "c": "pending(calls_, payments, refusals)",
+  "result": "None if c is None else {'call': c['call'], 'amount': c['amount']}"
+ }
+}

@@ -15,6 +15,8 @@ releases, at the same paths. They are not edited here.
 | [`dedekind-cut`](dedekind-cut/DESIGN.md) | 12, 21 | a wrong horizon found at termination and repaired by governance |
 | [`computability/halting/finish-unreachable`](computability/halting/finish-unreachable/DESIGN.md) | 19, 21 | a goal unreachable at every prefix; the record shows that no proposal for it arises |
 | [`computability/goldbach-governed-convolution`](computability/goldbach-governed-convolution/README.md) | 23 | a number-theoretic transform over two governed sources; an earlier spectrum reused after a governed change |
+| [`llm-tour`](llm-tour/DESIGN.md) | 14, 15, 21 | a language model called as an external service proposes tours; its answers are evidence, the criterion recomputes every walk, and replay never calls the model. `stand_in.py` answers by hand, so the system runs without a model or a network |
+| [`passage`](passage/README.md) | 18, 21 | four members report presence and a passage needs all of them at once; three variants differ only in what the passage reads (`direct`, `snapshot`, `rhythm`) |
 
 **OEE Heuristic Agents 1.1.0** (https://doi.org/10.5281/zenodo.25255924):
 
@@ -34,4 +36,7 @@ repository they come from.
 ```bash
 python -m ztes run examples/payment
 python -m ztes run examples/ksat/random20
+python -m ztes run examples/passage/rhythm
+python -I examples/llm-tour/stand_in.py 8765 &      # the stand-in for a language model
+LLM_BASE_URL=http://127.0.0.1:8765/v1 LLM_MODEL=stand-in python -m ztes run examples/llm-tour
 ```

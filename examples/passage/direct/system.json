@@ -1,0 +1,315 @@
+{
+  "system": "passage-direct",
+  "title": "Synchronized passage read directly from the presence streams (outside Principle R)",
+  "abstractions": [
+    "m1",
+    "m2",
+    "m3",
+    "m4",
+    "passage"
+  ],
+  "types": {
+    "Report": {
+      "list": "integer"
+    },
+    "Round": {
+      "record": {
+        "r": "integer",
+        "present": {
+          "list": "integer"
+        },
+        "seen": "integer"
+      }
+    },
+    "Passage": {
+      "record": {
+        "round": "integer",
+        "at": {
+          "list": "integer"
+        }
+      }
+    }
+  },
+  "constants": {
+    "N": 4,
+    "K": 12,
+    "P": 7
+  },
+  "sources": {
+    "m1": {
+      "random": {
+        "seed": 101,
+        "size": 1,
+        "below": 10
+      }
+    },
+    "m2": {
+      "random": {
+        "seed": 102,
+        "size": 1,
+        "below": 10
+      }
+    },
+    "m3": {
+      "random": {
+        "seed": 103,
+        "size": 1,
+        "below": 10
+      }
+    },
+    "m4": {
+      "random": {
+        "seed": 104,
+        "size": 1,
+        "below": 10
+      }
+    }
+  },
+  "bindings": {
+    "self_count": {
+      "from": "$self",
+      "select": "count"
+    },
+    "k": {
+      "from": "$self",
+      "select": "count",
+      "note": "how many events this abstraction has recorded"
+    },
+    "l1": {
+      "from": "m1",
+      "select": "last",
+      "type": "Report",
+      "default": [
+        9
+      ],
+      "note": "the latest report of m1; absent before any"
+    },
+    "l2": {
+      "from": "m2",
+      "select": "last",
+      "type": "Report",
+      "default": [
+        9
+      ],
+      "note": "the latest report of m2; absent before any"
+    },
+    "l3": {
+      "from": "m3",
+      "select": "last",
+      "type": "Report",
+      "default": [
+        9
+      ],
+      "note": "the latest report of m3; absent before any"
+    },
+    "l4": {
+      "from": "m4",
+      "select": "last",
+      "type": "Report",
+      "default": [
+        9
+      ],
+      "note": "the latest report of m4; absent before any"
+    },
+    "c1": {
+      "from": "m1",
+      "select": "count"
+    },
+    "c2": {
+      "from": "m2",
+      "select": "count"
+    },
+    "c3": {
+      "from": "m3",
+      "select": "count"
+    },
+    "c4": {
+      "from": "m4",
+      "select": "count"
+    }
+  },
+  "plan": [
+    {
+      "phase": 1
+    },
+    {
+      "phase": 2
+    },
+    {
+      "phase": 3
+    }
+  ],
+  "expect": {
+    "events": 60,
+    "values": {
+      "passage": [
+        {
+          "round": 0,
+          "at": [
+            11,
+            11,
+            11,
+            11
+          ]
+        }
+      ]
+    },
+    "any_schedule": {
+      "note": "the reports of every member are the same under every schedule; the passage depends on the serialization",
+      "values": {
+        "m1": [
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            5
+          ],
+          [
+            9
+          ],
+          [
+            3
+          ],
+          [
+            9
+          ],
+          [
+            7
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ]
+        ],
+        "m2": [
+          [
+            0
+          ],
+          [
+            4
+          ],
+          [
+            1
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            1
+          ],
+          [
+            5
+          ],
+          [
+            9
+          ],
+          [
+            4
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            6
+          ]
+        ],
+        "m3": [
+          [
+            8
+          ],
+          [
+            9
+          ],
+          [
+            0
+          ],
+          [
+            9
+          ],
+          [
+            6
+          ],
+          [
+            8
+          ],
+          [
+            9
+          ],
+          [
+            4
+          ],
+          [
+            8
+          ],
+          [
+            4
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ]
+        ],
+        "m4": [
+          [
+            6
+          ],
+          [
+            9
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            2
+          ],
+          [
+            6
+          ],
+          [
+            8
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            8
+          ]
+        ]
+      }
+    }
+  }
+}
