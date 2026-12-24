@@ -19,7 +19,9 @@ abstract: >-
   their first run, cover external guardrails, security under interleavings, fixed points, the
   execution tensor, the four historical cases of the paper, the eight mechanisms of its Table 2,
   the partition of the event universe and lookahead, the cost of admission, and a checkpoint of the
-  record without forensic loss. Five results hold under a narrower condition, which is stated.
+  record without forensic loss. Three more, X15-X17, model debates current in 2026 beyond the paper:
+  indirect prompt injection, reward hacking by the tests, and shutdown resistance. Five results hold
+  under a narrower condition, which is stated.
 keywords:
   - OEE calculus
   - Zero Tier Execution Substrate (ZTES)
@@ -31,6 +33,9 @@ keywords:
   - evolutive systems
   - AI safety
   - reproducible research
+  - prompt injection
+  - reward hacking
+  - shutdown resistance
 references:
   - type: article
     title: "Evolutive consensus for agentic AI: OEE incompleteness of external guardrails and the execution calculus for safe evolutive agents"

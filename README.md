@@ -54,11 +54,18 @@ Each row gives what a part of the paper states, what this repository executes fo
 | App. A | proof sketches: ranks, Axiom 0, projection loss, Cohen's forcing | ranks computed ([U1](docs/conditions.md#u1-rank-separation-lemma-1-51-appendix-a2)); the proofs are in the paper | 8 |
 | App. B | every event is a proof; Theorem 3 | replay of every system; the eight defective mechanisms | 21 |
 | App. C | the execution tensor, its spectrum, forensic queries | [X8](experiments/execution-tensor/README.md), [U3, U4](docs/conditions.md#u3-the-coordinates-of-the-execution-tensor-definition-c2-lemma-c1) | 22–24 |
+| Beyond the paper | three debates on agentic AI current in 2026, as supplements: indirect prompt injection; reward hacking by the tests; shutdown resistance | [X15](experiments/prompt-injection/README.md), [X16](experiments/test-tampering/README.md), [X17](experiments/shutdown-authority/README.md): each defence of the debate beside a criterion over the record, and a variant of it that fails | — |
 
 **The registered studies.** Ten studies, X5–X14, were registered before their first run.
 * In eight of them every prediction holds.
 * In X13 and X14 three of five hold. The two that do not are reported with their causes, found by an
   analysis labelled post hoc.
+
+**Beyond the paper.** Three more studies, X15–X17, model debates on agentic AI that are current in 2026:
+indirect prompt injection and the lethal trifecta, reward hacking by the tests, and shutdown resistance.
+They too were registered before their first run, and every prediction holds. Each shows where the
+defences of the debate decide, what a criterion over the record adds, and on what its guarantee
+depends.
 
 ## Run it
 
@@ -79,7 +86,7 @@ python -m ztes run examples/sqrt2        # one system: its record, its replay an
 | Path | Contents |
 |---|---|
 | [`docs/`](docs/primer.md) | from the paper to the code; the table of claims; the conditions; the limitations; the implementation contract |
-| [`experiments/`](experiments/README.md) | the ten registered studies X5–X14, each with its design, systems, driver and results; `agents.py`, the systems shared by X6 and X7 |
+| [`experiments/`](experiments/README.md) | the ten registered studies X5–X14, and X15–X17 beyond the paper, each with its design, systems, driver and results; `agents.py`, the systems shared by X6 and X7; `scripted.py`, the scripted systems of X15–X17 |
 | [`examples/`](examples/README.md) | systems copied unchanged from ZTES Minimal 0.1.5 and OEE Heuristic Agents 1.1.0, with their digests |
 | `scripts/` | `check.py`, every check with one command; `conditions.py`, the computations behind the conditions |
 | `tests/` | the copies match their digests and replay; every check of the table; every study; the documentation |

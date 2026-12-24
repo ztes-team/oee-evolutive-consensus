@@ -48,12 +48,26 @@
   * X14, `experiments/checkpoint-frontier`: a Merkle checkpoint of the record and the frontier that
     criteria need (OP2); three of five predictions hold, and the two that do not are reported with
     their causes, found post hoc.
+* Beyond the paper: studies X15–X17, registered on 24 December 2026 and run the same day; every
+  prediction holds. Each models a debate on agentic AI current in 2026, as a supplement to the paper:
+  * X15, `experiments/prompt-injection`: indirect prompt injection and the lethal trifecta. A guardrail
+    on the text, the Rule of Two, capability tracking at the tool call, and a criterion that reads its
+    authority from the lineage that recorded an event, with a variant that does not;
+  * X16, `experiments/test-tampering`: reward hacking by editing or hard-coding the tests. Tests in the
+    workspace, held-out tests, protected tests, and the tests or the specification as a criterion
+    whose every change is a governed event;
+  * X17, `experiments/shutdown-authority`: shutdown resistance. The script in the sandbox, failing open
+    or closed, a supervisor, and the shutdown as an event of the operator whose criterion only the
+    operator may change, with a variant that gives the agent that authority;
+  * `experiments/scripted.py` holds the scripted systems they share; `tests/test_beyond_the_paper.py`
+    checks them, and two of its tests go beyond the designs: an approval or a command that the agent
+    writes into its own lineage is refused, with its cause.
 * Rows 28–32 of the table of claims (§7.7, §8.2, §10 twice, OP2), and rows 6, 26 and 27 extended.
   Condition U5, from X10: smart contracts and the evolution of τ.
 * Self-contained:
   * `llm-tour` and `passage` are copied from ZTES Minimal 0.1.5 with their digests, so rows 14, 15 and
     18 are checked here; `llm-tour` runs with its stand-in for a language model;
-  * the ZTES systems of X6, X7 and X9–X14 are in the repository under `systems/` of each study, and a
+  * the ZTES systems of X6, X7, X9–X14 and X15–X17 are in the repository under `systems/` of each study, and a
     test checks that each is what its driver writes;
   * `scripts/check.py` runs every test and every study with `--check`, and CI runs it;
   * the README says how to install ZTES Minimal 0.1.5 from its Zenodo archive.
