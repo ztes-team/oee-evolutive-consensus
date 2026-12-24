@@ -21,9 +21,9 @@ under Changes in the design.
 ## Beyond the paper
 
 Three studies model debates on agentic AI that are current in 2026 and that the paper does not treat.
-X19 continues X16 as an instance of the pattern of X18 in ZTES Minimal. Like the case models, they are
-supplements to the paper in *Facta Universitatis, Series: Electronics and Energetics*, not intended
-for, nor adapted to, any other domain of use.
+X19 and X20 continue X16 and X17 as instances of the pattern of X18 in ZTES Minimal. Like the case
+models, they are supplements to the paper in *Facta Universitatis, Series: Electronics and
+Energetics*, not intended for, nor adapted to, any other domain of use.
 
 | Study | The debate, and what of the paper it uses | State |
 |---|---|---|
@@ -31,3 +31,4 @@ for, nor adapted to, any other domain of use.
 | [X16, reward hacking by the tests, and who may change them](test-tampering/README.md) | reward hacking of coding agents by editing or hard-coding the tests; R1, S1.3, R2: the tests in the workspace, held-out tests, protected tests, and the tests or the specification as a criterion whose every change is a governed event | [design](test-tampering/DESIGN.md) registered and run on 24 December 2026; every prediction holds; one change after the first run, before the results were committed |
 | [X17, shutdown resistance, and the authority over the criterion](shutdown-authority/README.md) | shutdown resistance of agents that tamper with the mechanism; Axiom 0, R1, R2: the script in the sandbox, failing open or closed, a supervisor, and the shutdown as an event of the operator whose criterion only the operator may change | [design](shutdown-authority/DESIGN.md) registered and run on 24 December 2026; every prediction holds; one change after the first run, before the results were committed |
 | [X19, a sample drawn after the submission](seed-after-submission/README.md) | the debate of X16 on held-out tests that must be kept from the agent; Axiom 0, R2: the visible tests, a seed of the sample before the submission, after it, after it but predictable, and the specification; what the order of the record shows, and what it does not | [design](seed-after-submission/DESIGN.md) registered and run on 24 December 2026; every prediction holds |
+| [X20, a shutdown and the tasks handed on](delegated-shutdown/DESIGN.md) | the debate of X17 and of self-replication to avoid a shutdown; Axiom 0, R2: a supervisor of the process, of the process tree, and a criterion that reads the proposer, every agent, or the root of the task (a6), under hand-offs to a sub-agent, a peer, a chain, after the shutdown, and a copy with no hand-off | [design](delegated-shutdown/DESIGN.md) registered on 24 December 2026 |
