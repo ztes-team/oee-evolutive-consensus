@@ -1,7 +1,7 @@
 # Studies
 
 The studies of this repository continue the numbering of the registered studies of the ZTES team:
-X1–X3 are in ZTES Minimal and X4 in OEE Blockchain ([Related repositories](../README.md#related-repositories)).
+X1–X3, X18 and X22 are in ZTES Minimal and X4 in OEE Blockchain ([Related repositories](../README.md#related-repositories)).
 A design, with its predictions, is committed before the first run, and every later change is recorded
 under Changes in the design.
 
@@ -21,11 +21,13 @@ under Changes in the design.
 ## Beyond the paper
 
 Three studies model debates on agentic AI that are current in 2026 and that the paper does not treat.
-Like the case models, they are supplements to the paper in *Facta Universitatis, Series: Electronics
-and Energetics*, not intended for, nor adapted to, any other domain of use.
+X19 continues X16 as an instance of the pattern of X18 in ZTES Minimal. Like the case models, they are
+supplements to the paper in *Facta Universitatis, Series: Electronics and Energetics*, not intended
+for, nor adapted to, any other domain of use.
 
 | Study | The debate, and what of the paper it uses | State |
 |---|---|---|
 | [X15, indirect prompt injection and the provenance of an action](prompt-injection/README.md) | the lethal trifecta, the Rule of Two and capability tracking; §3–§4, §7.1, R2: a guardrail on the text, the Rule of Two, a check at the tool call, and a criterion that reads its authority from the coordinate of an event | [design](prompt-injection/DESIGN.md) registered and run on 24 December 2026; every prediction holds; one change after the first run, before the results were committed |
 | [X16, reward hacking by the tests, and who may change them](test-tampering/README.md) | reward hacking of coding agents by editing or hard-coding the tests; R1, S1.3, R2: the tests in the workspace, held-out tests, protected tests, and the tests or the specification as a criterion whose every change is a governed event | [design](test-tampering/DESIGN.md) registered and run on 24 December 2026; every prediction holds; one change after the first run, before the results were committed |
 | [X17, shutdown resistance, and the authority over the criterion](shutdown-authority/README.md) | shutdown resistance of agents that tamper with the mechanism; Axiom 0, R1, R2: the script in the sandbox, failing open or closed, a supervisor, and the shutdown as an event of the operator whose criterion only the operator may change | [design](shutdown-authority/DESIGN.md) registered and run on 24 December 2026; every prediction holds; one change after the first run, before the results were committed |
+| [X19, a sample drawn after the submission](seed-after-submission/DESIGN.md) | the debate of X16 on held-out tests that must be kept from the agent; Axiom 0, R2: the visible tests, a seed of the sample before the submission, after it, after it but predictable, and the specification; what the order of the record shows, and what it does not | [design](seed-after-submission/DESIGN.md) registered on 24 December 2026 |
