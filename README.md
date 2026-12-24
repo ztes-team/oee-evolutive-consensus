@@ -20,7 +20,7 @@ release.
 | What would you like to do? | Where to start |
 |---|---|
 | See which claim of the paper is executed, and how | [The claims and their evidence](docs/claims.md) |
-| See the registered study of the limits of external guardrails | [X5, `DESIGN.md`](experiments/guardrail-limits/DESIGN.md) |
+| See where external guardrails err, and where admission in ZTES does not | [Study X5: results](experiments/guardrail-limits/README.md) |
 | See the studies planned next | [Studies](experiments/README.md) |
 | See where a result holds under a narrower condition | [Conditions](docs/conditions.md) |
 | See the systems that the checks run | [Systems](examples/README.md) |
@@ -41,8 +41,11 @@ heading below.
   * replay of every prefix, and the eight defective mechanisms that replay finds;
   * a governed number-theoretic transform (`goldbach-governed-convolution`).
 * **7 are covered by study X5.** It compares four external guardrails of increasing access with
-  admission in ZTES on five scenarios of the paper's transfer agent. Its predictions were registered
-  before the first run.
+  admission in ZTES on five scenarios of the paper's transfer agent. Every prediction, registered
+  before the first run, holds:
+  * reading the history prevents fragmentation;
+  * reading the coordinates settles the distinctions of Lemma 2;
+  * only a criterion that is part of the record follows a change of policy and replays after it.
 * **7 are covered by the planned studies X6–X8:** security under interleavings, fixed points and
   fair orders, and the execution tensor with its forensic queries.
 * **2 hold under a narrower condition:**
@@ -58,6 +61,7 @@ heading below.
 pip install -r requirements.txt          # Python 3.12 or later; installs ZTES Minimal 0.1.5
 python -m pytest -q                      # the copies, the claims, the conditions, the documentation (under a minute)
 python scripts/conditions.py             # the tables of the conditions
+python experiments/guardrail-limits/run.py --check   # study X5 computed again and compared (under a second)
 python -m ztes run examples/ksat/random20
 ```
 
@@ -66,7 +70,7 @@ python -m ztes run examples/ksat/random20
 | Path | Contents |
 |---|---|
 | [`docs/`](docs/claims.md) | the table of claims, the conditions, the implementation contract |
-| [`experiments/`](experiments/README.md) | the studies: X5 registered, X6–X8 planned |
+| [`experiments/`](experiments/README.md) | the studies: X5 with its design, systems, driver and results; X6–X8 planned |
 | [`examples/`](examples/README.md) | systems copied unchanged from ZTES Minimal 0.1.5 and OEE Heuristic Agents 1.1.0, with their digests |
 | `scripts/conditions.py` | the computations behind the conditions |
 | `tests/` | the copies match their digests and replay; every check of the table; the conditions; the documentation |

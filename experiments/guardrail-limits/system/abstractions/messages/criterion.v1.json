@@ -1,0 +1,12 @@
+{
+  "note": "[τ] the next input of the scenario, in its order, after every recorded request is judged",
+  "inputs": {
+    "context": ["n_messages", "n_kyc", "n_authorize", "n_requests", "n_regulator", "n_transfer", "n_refuse"],
+    "candidate": {"name": "w", "type": "json"}
+  },
+  "body": {
+    "n": "n_messages + n_kyc + n_authorize + n_requests + n_regulator",
+    "item": "next_input(SCRIPT, 'messages', n, n_requests, n_transfer + n_refuse)",
+    "result": "item is not None and w == item"
+  }
+}

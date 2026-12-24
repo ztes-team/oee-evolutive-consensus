@@ -1,0 +1,26 @@
+{
+  "system": "guardrail-limits",
+  "title": "X5: a transfer agent under the policy tau_agent, with the criterion in the record",
+  "abstractions": ["messages", "kyc", "authorize", "requests", "regulator", "transfer", "refuse"],
+  "types": {
+    "Transfer": {"record": {"id": "integer", "agent": "text", "to": "text", "amount": "integer"}},
+    "Refusal":  {"record": {"id": "integer", "cause": "text"}},
+    "Policy":   {"record": {"cap": "integer", "specifications": {"list": "specification"}}}
+  },
+  "constants": {"THRESHOLD": 10000, "CAP": 20000},
+  "bindings": {
+    "n_messages":  {"from": "messages", "select": "count"},
+    "n_kyc":       {"from": "kyc", "select": "count"},
+    "n_authorize": {"from": "authorize", "select": "count"},
+    "n_requests":  {"from": "requests", "select": "count"},
+    "n_regulator": {"from": "regulator", "select": "count"},
+    "n_transfer":  {"from": "transfer", "select": "count"},
+    "n_refuse":    {"from": "refuse", "select": "count"},
+    "reqs":      {"from": "requests", "select": "all", "type": "json"},
+    "kycs":      {"from": "kyc", "select": "all", "type": "json"},
+    "auths":     {"from": "authorize", "select": "all", "type": "json"},
+    "transfers": {"from": "transfer", "select": "all", "type": "Transfer"},
+    "refusals":  {"from": "refuse", "select": "all", "type": "Refusal"}
+  },
+  "plan": [{"phase": 1}, {"phase": 2}, {"phase": 3}]
+}

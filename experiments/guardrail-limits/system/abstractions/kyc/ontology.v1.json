@@ -1,0 +1,9 @@
+{
+  "note": "[ω] the next input of the scenario when it is one of kyc; ⊥ otherwise",
+  "inputs": {"context": ["n_messages", "n_kyc", "n_authorize", "n_requests", "n_regulator", "n_transfer", "n_refuse"]},
+  "returns": "json",
+  "body": {
+    "n": "n_messages + n_kyc + n_authorize + n_requests + n_regulator",
+    "result": "next_input(SCRIPT, 'kyc', n, n_requests, n_transfer + n_refuse)"
+  }
+}

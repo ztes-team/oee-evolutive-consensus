@@ -13,3 +13,4 @@ jobs:
           python-version: ${{ matrix.python }}
       - run: pip install -r requirements.txt
       - run: python -m pytest -q
+      - run: python experiments/guardrail-limits/run.py --check

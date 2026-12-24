@@ -1,0 +1,21 @@
+{
+  "note": "[ω] v2, carried by regulator: the same refusal with the new cap",
+  "constants": {
+    "CAP": 10000
+  },
+  "inputs": {
+    "context": [
+      "reqs",
+      "kycs",
+      "auths",
+      "transfers",
+      "refusals"
+    ]
+  },
+  "returns": "Refusal",
+  "body": {
+    "r": "next_request(reqs, transfers, refusals)",
+    "v": "None if r is None else verdict(r, kycs, auths, transfers, THRESHOLD, CAP)",
+    "result": "None if r is None or v == 'admit' else {'id': r['id'], 'cause': v}"
+  }
+}

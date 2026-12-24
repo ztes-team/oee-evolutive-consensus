@@ -1,0 +1,13 @@
+{
+  "note": "[τ] the authority over the policy: the change is the next input, and what it carries is version 2 of the criteria of transfer and refuse and of the ontology of refuse, each with the new cap",
+  "inputs": {
+    "context": ["n_messages", "n_kyc", "n_authorize", "n_requests", "n_regulator", "n_transfer", "n_refuse"],
+    "candidate": {"name": "w", "type": "Policy"}
+  },
+  "body": {
+    "n": "n_messages + n_kyc + n_authorize + n_requests + n_regulator",
+    "item": "next_input(SCRIPT, 'regulator', n, n_requests, n_transfer + n_refuse)",
+    "carried": "[[s['abstraction'], s['role'], s['version']] for s in w['specifications']]",
+    "result": "item is not None and w['cap'] == item['cap'] and carried == [['transfer', 'criterion', 2], ['refuse', 'criterion', 2], ['refuse', 'ontology', 2]] and all(s['constants']['CAP'] == w['cap'] for s in w['specifications'])"
+  }
+}

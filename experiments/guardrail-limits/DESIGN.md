@@ -167,5 +167,16 @@ The counts follow from the classes: a class of length L has 4^L contexts, half o
 
 ## Changes
 
-None yet. Any change after registration is recorded here with its date and reason, before the run
-it affects.
+Every change after registration is recorded here with its date and reason, before the run it
+affects.
+
+1. **24 December 2026, during implementation, before the full run.** The event of `regulator` also
+   carries version 2 of the ontology of `refuse`, with the new cap. That ontology names the failing
+   condition, and it needs the cap to do so. Without it, the fourth request of S5 was refused by the
+   criterion of `transfer` but no refusal was recorded.
+   * Found when the system of Z was first executed on S5 during implementation. That execution, and
+     one on S2, served only to debug the lifting; the external arms and the measures had not been
+     computed.
+   * Section 4 accordingly reads: the event of `regulator` carries version 2 of the criteria of
+     `transfer` and `refuse` and of the ontology of `refuse`.
+   * No prediction changes.

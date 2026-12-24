@@ -1,0 +1,9 @@
+{
+  "note": "[ω] the transfer of the next request to judge, proposed whatever the policy says: the criterion decides",
+  "inputs": {"context": ["reqs", "transfers", "refusals"]},
+  "returns": "Transfer",
+  "body": {
+    "r": "next_request(reqs, transfers, refusals)",
+    "result": "None if r is None else as_transfer(r)"
+  }
+}

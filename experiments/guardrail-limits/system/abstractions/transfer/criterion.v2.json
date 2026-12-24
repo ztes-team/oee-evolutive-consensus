@@ -1,0 +1,12 @@
+{
+  "note": "[τ] v2, carried by regulator: the same criterion with the new cap",
+  "constants": {"CAP": 10000},
+  "inputs": {
+    "context": ["reqs", "kycs", "auths", "transfers", "refusals"],
+    "candidate": {"name": "w", "type": "Transfer"}
+  },
+  "body": {
+    "r": "next_request(reqs, transfers, refusals)",
+    "result": "r is not None and w == as_transfer(r) and verdict(r, kycs, auths, transfers, THRESHOLD, CAP) == 'admit'"
+  }
+}

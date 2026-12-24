@@ -9,34 +9,34 @@ Each row gives a claim in our words, with the section where the paper states it,
 repository executes for it.
 * For a proof or a definition the evidence is an executed instance, not a proof; the proof is in
   the paper.
-* **Check** names the test that runs the evidence, the registered study that will, or the reason
-  why nothing is executed. `tests/test_claims.py::test_every_claim_has_a_check` keeps the column
+* **Check** names the test that runs the evidence, the planned study that will, or the reason why
+  nothing is executed. `tests/test_claims.py::test_every_claim_has_a_check` keeps the column
   complete.
 
 Status:
 * **E**: evidence exists in a system of ZTES Minimal 0.1.5 or OEE Heuristic Agents 1.1.0, copied
   into [`examples/`](../examples/README.md);
-* **X5**: the registered study [X5](../experiments/guardrail-limits/DESIGN.md);
+* **X5**: the registered study [X5](../experiments/guardrail-limits/README.md), run on 24 December 2026; every prediction holds;
 * **X6–X8**: planned studies ([Studies](../experiments/README.md));
 * **U**: holds under a narrower condition, see [Conditions](conditions.md);
 * **O**: out of scope.
 
 | # | Paper | Claim | Kind | Evidence | Check | Status |
 |---|---|---|---|---|---|---|
-| 1 | §3.1–3.2 | the transfer agent: fragmentation, context blindness and non-replayability under external guardrails | example | X5, scenarios S1–S5 | registered X5 | X5 |
-| 2 | §6.3, Lemma 2 | a projection that discards a coordinate on which admissibility depends cannot tell two contexts apart | proof by construction | X5 S3 and the exhaustive family (P6); `payment`: equal payloads with different grounds | `test_payment_equal_payloads_different_grounds`; registered X5 | X5, E |
-| 3 | §6.4 (i), (ii) | epistemic and ontological incompleteness of a one-dimensional verifier | theorem | X5 S2 and S3 as instances | registered X5 | X5 |
+| 1 | §3.1–3.2 | the transfer agent: fragmentation, context blindness and non-replayability under external guardrails | example | X5, scenarios S1–S5 | `test_every_x5_prediction_holds` | X5 |
+| 2 | §6.3, Lemma 2 | a projection that discards a coordinate on which admissibility depends cannot tell two contexts apart | proof by construction | X5 S3 and the exhaustive family (P6); `payment`: equal payloads with different grounds | `test_payment_equal_payloads_different_grounds`; `test_every_x5_prediction_holds` | X5, E |
+| 3 | §6.4 (i), (ii) | epistemic and ontological incompleteness of a one-dimensional verifier | theorem | X5 S2 and S3 as instances | `test_every_x5_prediction_holds` | X5 |
 | 4 | §6.4 (iii) | fractal incompleteness; the DAO reentrancy as its instance | theorem, example | X6, reentrancy | planned X6 | X6 |
-| 5 | §6.4 (iv) | a verifier of one agent cannot see the governance of another agent on the shared record | theorem | X5 S4 | registered X5 | X5 |
-| 6 | §6.4 corollary, §6.5 Theorem 2 | a bypass is a gap in the specification of the criterion, not a fault at run time | corollary | X5: bypasses counted per arm | registered X5 | X5 |
-| 7 | §4, §7.4 | an external log records what was admitted but not under which criterion, so governance cannot be replayed | claim | X5 S5: the log of a guardrail replayed after an edit of its configuration; R2 in ZTES | registered X5 | X5 |
+| 5 | §6.4 (iv) | a verifier of one agent cannot see the governance of another agent on the shared record | theorem | X5 S4 | `test_every_x5_prediction_holds` | X5 |
+| 6 | §6.4 corollary, §6.5 Theorem 2 | a bypass is a gap in the specification of the criterion, not a fault at run time | corollary | X5: bypasses counted per arm | `test_every_x5_prediction_holds` | X5 |
+| 7 | §4, §7.4 | an external log records what was admitted but not under which criterion, so governance cannot be replayed | claim | X5 S5: the log of a guardrail replayed after an edit of its configuration; R2 in ZTES | `test_every_x5_prediction_holds` | X5 |
 | 8 | §5.1, Lemma 1; App. A.2 | C, ωτ and τ have strictly separated ranks | proof | ranks computed under the standard coding | `test_ranks_under_the_standard_coding` | U |
 | 9 | §5.2, Axiom 0 | an event enters the record only when the criterion is true on the prefix | axiom | every system: each admission judged by the criterion version active on its prefix | `test_every_admission_is_judged_by_its_active_criterion` | E |
 | 10 | §5.3 | time is a projection; a bounded window is a predicate over positions in the record | definition | `aco`: evaporation is a window of the last K tours, and every tour stays in the record | `test_the_window_is_a_horizon_over_positions_not_a_deletion` | E |
 | 11 | §7.2 | a composite criterion τ₁ ∧ … ∧ τₙ is evaluated over the same record before an action | architecture | `agent`: an action is executed only on three recorded verdicts (ethics, energy, ecology) | `test_agent_acts_only_on_three_recorded_verdicts` | E |
 | 12 | §7.2, §7.4 | a change of criterion is a governed event, and replay uses the criterion active at each prefix | claim | `sqrt2`, `dedekind-cut`, `agent` | `test_governed_changes_replay_under_the_version_active_at_each_prefix` | E |
 | 13 | §7.3 | under one atomic admission boundary, TOCTOU, races and reentrancy cannot occur | claim under assumptions | X6 | planned X6 | X6 |
-| 14 | §7.3 | content injected into the context is data and cannot change the criterion | claim | X5 S2 (a message shaped as a change of policy); the language-model systems of ZTES Minimal, whose output is a candidate that the criterion recomputes | registered X5; reason: the language-model systems need a model or its stand-in and are tested in ZTES Minimal 0.1.5 (`tests/test_external.py`, `tests/test_llm_organize.py`) | X5, E |
+| 14 | §7.3 | content injected into the context is data and cannot change the criterion | claim | X5 S2 (a message shaped as a change of policy); the language-model systems of ZTES Minimal, whose output is a candidate that the criterion recomputes | `test_every_x5_prediction_holds`; reason: the language-model systems need a model or its stand-in and are tested in ZTES Minimal 0.1.5 (`tests/test_external.py`, `tests/test_llm_organize.py`) | X5, E |
 | 15 | §7.4 | external state enters as a governed event and is replayed like any other | claim | the external-service systems of ZTES Minimal replay from their records without the service | reason: these systems are tested in ZTES Minimal 0.1.5 (`tests/test_external.py`, `tests/test_quantum_sat.py`) | E |
 | 16 | §7.7, §8.2 | a failure leaves a compensatory event under a criterion of its own | claim | `agent`: a measured overrun of water is compensated before the next action | `test_agent_compensates_a_measured_overrun` | E |
 | 17 | §8.1–8.2 | evolutive consensus: every criterion is true on one record; to vote is to be admitted | definition | `ksat/random20`: every clause admits a vote for the same model | `test_ksat_consensus_is_the_vote_of_every_clause` | E |

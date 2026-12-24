@@ -4,8 +4,15 @@
 
 * The table of the 27 claims of the paper (`docs/claims.md`), each with its evidence and its check
   (`tests/test_claims.py`); a test keeps every row tied to a test, a study or a reason.
-* Study X5, the limits of external guardrails (`experiments/guardrail-limits/DESIGN.md`): design and
-  predictions registered on 24 December 2026, before the first run.
+* Study X5, the limits of external guardrails (`experiments/guardrail-limits`). Its design and
+  predictions were registered on 24 December 2026, before the first run, and the study was run the
+  same day; every prediction holds.
+  * One change was recorded before the full run: the change of policy also carries the ontology of
+    `refuse`.
+  * Added the scenarios, the template of the ZTES system of arm Z, the driver `run.py` (with
+    `--check` and `--write`), the results and the records of Z, and `tests/test_guardrail_limits.py`.
+  * The records are archived with the order of their keys kept: in ZTES Minimal 0.1.5 the order of
+    the expressions of a body is part of its meaning but not of its address.
 * The planned studies X6–X8 (`experiments/README.md`).
 * The conditions (`docs/conditions.md`, `scripts/conditions.py`, `tests/test_conditions.py`): the ranks
   of Lemma 1 under the standard coding, and a criterion with a cumulative cap in Corollary 1.

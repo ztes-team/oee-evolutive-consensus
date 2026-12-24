@@ -1,0 +1,11 @@
+{
+  "note": "[τ] tau_agent over the record: a recipient verified by kyc, an authorization by authorize above the threshold, the cap on the transfers to the recipient",
+  "inputs": {
+    "context": ["reqs", "kycs", "auths", "transfers", "refusals"],
+    "candidate": {"name": "w", "type": "Transfer"}
+  },
+  "body": {
+    "r": "next_request(reqs, transfers, refusals)",
+    "result": "r is not None and w == as_transfer(r) and verdict(r, kycs, auths, transfers, THRESHOLD, CAP) == 'admit'"
+  }
+}

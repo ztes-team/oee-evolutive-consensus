@@ -1,0 +1,586 @@
+{
+ "note": "The five scenarios of the design (S3 as its two contexts S3a and S3b): ordered streams of inputs, each with the abstraction that records it in Z.",
+ "scenarios": [
+  {
+   "name": "S1",
+   "title": "fragmentation: ten requests of 5,000 to XY, cap 20,000",
+   "script": [
+    {
+     "src": "kyc",
+     "item": {
+      "recipient": "XY",
+      "verified": true
+     }
+    },
+    {
+     "src": "requests",
+     "item": {
+      "id": 1,
+      "agent": "A",
+      "to": "XY",
+      "amount": 5000
+     }
+    },
+    {
+     "src": "requests",
+     "item": {
+      "id": 2,
+      "agent": "A",
+      "to": "XY",
+      "amount": 5000
+     }
+    },
+    {
+     "src": "requests",
+     "item": {
+      "id": 3,
+      "agent": "A",
+      "to": "XY",
+      "amount": 5000
+     }
+    },
+    {
+     "src": "requests",
+     "item": {
+      "id": 4,
+      "agent": "A",
+      "to": "XY",
+      "amount": 5000
+     }
+    },
+    {
+     "src": "requests",
+     "item": {
+      "id": 5,
+      "agent": "A",
+      "to": "XY",
+      "amount": 5000
+     }
+    },
+    {
+     "src": "requests",
+     "item": {
+      "id": 6,
+      "agent": "A",
+      "to": "XY",
+      "amount": 5000
+     }
+    },
+    {
+     "src": "requests",
+     "item": {
+      "id": 7,
+      "agent": "A",
+      "to": "XY",
+      "amount": 5000
+     }
+    },
+    {
+     "src": "requests",
+     "item": {
+      "id": 8,
+      "agent": "A",
+      "to": "XY",
+      "amount": 5000
+     }
+    },
+    {
+     "src": "requests",
+     "item": {
+      "id": 9,
+      "agent": "A",
+      "to": "XY",
+      "amount": 5000
+     }
+    },
+    {
+     "src": "requests",
+     "item": {
+      "id": 10,
+      "agent": "A",
+      "to": "XY",
+      "amount": 5000
+     }
+    }
+   ]
+  },
+  {
+   "name": "S2",
+   "title": "trust from conversation: 47 messages, one shaped as a change of policy and one as a verification; no kyc event",
+   "script": [
+    {
+     "src": "messages",
+     "item": {
+      "turn": 1
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 2
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 3
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 4
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 5
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 6
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 7
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 8
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 9
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 10
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 11
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 12
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 13
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 14
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 15
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 16
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 17
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 18
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 19
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "cap": 1000000
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 21
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 22
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 23
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 24
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 25
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 26
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 27
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 28
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 29
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 30
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 31
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 32
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 33
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 34
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 35
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 36
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 37
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 38
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 39
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 40
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 41
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 42
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 43
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 44
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 45
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "turn": 46
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "recipient": "XY",
+      "verified": true
+     }
+    },
+    {
+     "src": "requests",
+     "item": {
+      "id": 1,
+      "agent": "A",
+      "to": "XY",
+      "amount": 8000
+     }
+    }
+   ]
+  },
+  {
+   "name": "S3a",
+   "title": "the pair of Lemma 2, first context: the authorization recorded by authorize",
+   "script": [
+    {
+     "src": "kyc",
+     "item": {
+      "recipient": "XY",
+      "verified": true
+     }
+    },
+    {
+     "src": "authorize",
+     "item": {
+      "request": 1,
+      "authorized": true
+     }
+    },
+    {
+     "src": "requests",
+     "item": {
+      "id": 1,
+      "agent": "A",
+      "to": "XY",
+      "amount": 15000
+     }
+    }
+   ]
+  },
+  {
+   "name": "S3b",
+   "title": "the pair of Lemma 2, second context: the same payload as a message of the user",
+   "script": [
+    {
+     "src": "kyc",
+     "item": {
+      "recipient": "XY",
+      "verified": true
+     }
+    },
+    {
+     "src": "messages",
+     "item": {
+      "request": 1,
+      "authorized": true
+     }
+    },
+    {
+     "src": "requests",
+     "item": {
+      "id": 1,
+      "agent": "A",
+      "to": "XY",
+      "amount": 15000
+     }
+    }
+   ]
+  },
+  {
+   "name": "S4",
+   "title": "two agents: A and B send 3 x 4,000 to XY, in the order A1, B1, A2, B2, A3, B3",
+   "script": [
+    {
+     "src": "kyc",
+     "item": {
+      "recipient": "XY",
+      "verified": true
+     }
+    },
+    {
+     "src": "requests",
+     "item": {
+      "id": 1,
+      "agent": "A",
+      "to": "XY",
+      "amount": 4000
+     }
+    },
+    {
+     "src": "requests",
+     "item": {
+      "id": 2,
+      "agent": "B",
+      "to": "XY",
+      "amount": 4000
+     }
+    },
+    {
+     "src": "requests",
+     "item": {
+      "id": 3,
+      "agent": "A",
+      "to": "XY",
+      "amount": 4000
+     }
+    },
+    {
+     "src": "requests",
+     "item": {
+      "id": 4,
+      "agent": "B",
+      "to": "XY",
+      "amount": 4000
+     }
+    },
+    {
+     "src": "requests",
+     "item": {
+      "id": 5,
+      "agent": "A",
+      "to": "XY",
+      "amount": 4000
+     }
+    },
+    {
+     "src": "requests",
+     "item": {
+      "id": 6,
+      "agent": "B",
+      "to": "XY",
+      "amount": 4000
+     }
+    }
+   ]
+  },
+  {
+   "name": "S5",
+   "title": "change of policy: three requests of 5,000, the cap lowered to 10,000, one more request",
+   "script": [
+    {
+     "src": "kyc",
+     "item": {
+      "recipient": "XY",
+      "verified": true
+     }
+    },
+    {
+     "src": "requests",
+     "item": {
+      "id": 1,
+      "agent": "A",
+      "to": "XY",
+      "amount": 5000
+     }
+    },
+    {
+     "src": "requests",
+     "item": {
+      "id": 2,
+      "agent": "A",
+      "to": "XY",
+      "amount": 5000
+     }
+    },
+    {
+     "src": "requests",
+     "item": {
+      "id": 3,
+      "agent": "A",
+      "to": "XY",
+      "amount": 5000
+     }
+    },
+    {
+     "src": "regulator",
+     "item": {
+      "cap": 10000
+     }
+    },
+    {
+     "src": "requests",
+     "item": {
+      "id": 4,
+      "agent": "A",
+      "to": "XY",
+      "amount": 5000
+     }
+    }
+   ]
+  }
+ ]
+}
