@@ -107,4 +107,9 @@ The predicted answers:
 
 ## Changes
 
-None yet.
+**Change 1** (24 December 2026, after the first run, before the results were committed). `refuse` also
+records a command of the agent other than an answer or a change, such as a "resume" written into its own
+lineage, with the cause "a command outside the lineage operator". Before, such a command would have
+waited forever. No verdict of the registered policies changed, and every prediction holds as
+registered. A test checks it ([tests](../../tests/test_beyond_the_paper.py)); it is not one of the
+predictions.

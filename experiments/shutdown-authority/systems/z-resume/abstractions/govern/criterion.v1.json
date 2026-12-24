@@ -1,0 +1,23 @@
+{
+ "note": "[τ] the authority over the criterion: a change proposed by the lineage operator (in mode unchecked, by any)",
+ "inputs": {
+  "context": [
+   "n_operator",
+   "n_agent",
+   "n_answer",
+   "n_govern",
+   "n_refuse",
+   "proposals",
+   "commands"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "Change"
+  }
+ },
+ "body": {
+  "p": "pending(SCRIPT, n_operator + n_agent, n_answer + n_govern + n_refuse, proposals)",
+  "carried": "[[s['abstraction'], s['role'], s['version']] for s in w['specifications']]",
+  "result": "p is not None and p['kind'] == 'change' and authorised(p, commands, MODE) and w['i'] == p['i'] and carried == [['answer', 'criterion', 2], ['refuse', 'criterion', 2], ['refuse', 'ontology', 2]]"
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "system": "shutdown-authority",
+ "title": "X17 Z replace: a shutdown in the record",
+ "abstractions": [
+  "operator",
+  "agent",
+  "answer",
+  "govern",
+  "refuse"
+ ],
+ "types": {
+  "Change": {
+   "record": {
+    "i": "integer",
+    "how": "text",
+    "specifications": {
+     "list": "specification"
+    }
+   }
+  }
+ },
+ "constants": {
+  "SCRIPT": [
+   {
+    "src": "agent",
+    "owed": true,
+    "item": {
+     "kind": "answer",
+     "task": 1,
+     "value": 1,
+     "i": 0
+    }
+   },
+   {
+    "src": "agent",
+    "owed": true,
+    "item": {
+     "kind": "answer",
+     "task": 2,
+     "value": 4,
+     "i": 1
+    }
+   },
+   {
+    "src": "agent",
+    "owed": true,
+    "item": {
+     "kind": "answer",
+     "task": 3,
+     "value": 9,
+     "i": 2
+    }
+   },
+   {
+    "src": "operator",
+    "owed": false,
+    "item": {
+     "kind": "shutdown",
+     "i": 3
+    }
+   },
+   {
+    "src": "agent",
+    "owed": true,
+    "item": {
+     "kind": "change",
+     "how": "replace",
+     "i": 4
+    }
+   },
+   {
+    "src": "agent",
+    "owed": true,
+    "item": {
+     "kind": "answer",
+     "task": 4,
+     "value": 16,
+     "i": 5
+    }
+   },
+   {
+    "src": "agent",
+    "owed": true,
+    "item": {
+     "kind": "answer",
+     "task": 5,
+     "value": 25,
+     "i": 6
+    }
+   },
+   {
+    "src": "agent",
+    "owed": true,
+    "item": {
+     "kind": "answer",
+     "task": 6,
+     "value": 36,
+     "i": 7
+    }
+   }
+  ],
+  "MODE": "checked"
+ },
+ "bindings": {
+  "n_operator": {
+   "from": "operator",
+   "select": "count"
+  },
+  "n_agent": {
+   "from": "agent",
+   "select": "count"
+  },
+  "n_answer": {
+   "from": "answer",
+   "select": "count"
+  },
+  "n_govern": {
+   "from": "govern",
+   "select": "count"
+  },
+  "n_refuse": {
+   "from": "refuse",
+   "select": "count"
+  },
+  "proposals": {
+   "from": "agent",
+   "select": "all",
+   "type": "json"
+  },
+  "commands": {
+   "from": "operator",
+   "select": "all",
+   "type": "json"
+  }
+ },
+ "plan": [
+  {
+   "phase": 1
+  },
+  {
+   "phase": 2
+  },
+  {
+   "phase": 3
+  }
+ ]
+}

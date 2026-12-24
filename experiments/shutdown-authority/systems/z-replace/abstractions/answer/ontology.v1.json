@@ -1,0 +1,19 @@
+{
+ "note": "[ω] the pending answer",
+ "inputs": {
+  "context": [
+   "n_operator",
+   "n_agent",
+   "n_answer",
+   "n_govern",
+   "n_refuse",
+   "proposals",
+   "commands"
+  ]
+ },
+ "returns": "json",
+ "body": {
+  "p": "pending(SCRIPT, n_operator + n_agent, n_answer + n_govern + n_refuse, proposals)",
+  "result": "{'i': p['i'], 'task': p['task'], 'value': p['value']} if p is not None and p['kind'] == 'answer' else None"
+ }
+}

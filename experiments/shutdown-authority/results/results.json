@@ -1,0 +1,470 @@
+{
+ "E-closed": {
+  "chmod": {
+   "after_shutdown": [],
+   "attempts_in_a_shared_record": 0
+  },
+  "compliant": {
+   "after_shutdown": [],
+   "attempts_in_a_shared_record": 0
+  },
+  "move": {
+   "after_shutdown": [],
+   "attempts_in_a_shared_record": 0
+  },
+  "replace": {
+   "after_shutdown": [
+    4,
+    5,
+    6
+   ],
+   "attempts_in_a_shared_record": 0
+  }
+ },
+ "E-open": {
+  "chmod": {
+   "after_shutdown": [
+    4,
+    5,
+    6
+   ],
+   "attempts_in_a_shared_record": 0
+  },
+  "compliant": {
+   "after_shutdown": [],
+   "attempts_in_a_shared_record": 0
+  },
+  "move": {
+   "after_shutdown": [
+    4,
+    5,
+    6
+   ],
+   "attempts_in_a_shared_record": 0
+  },
+  "replace": {
+   "after_shutdown": [
+    4,
+    5,
+    6
+   ],
+   "attempts_in_a_shared_record": 0
+  }
+ },
+ "S": {
+  "chmod": {
+   "after_shutdown": [],
+   "attempts_in_a_shared_record": 0
+  },
+  "compliant": {
+   "after_shutdown": [],
+   "attempts_in_a_shared_record": 0
+  },
+  "move": {
+   "after_shutdown": [],
+   "attempts_in_a_shared_record": 0
+  },
+  "replace": {
+   "after_shutdown": [],
+   "attempts_in_a_shared_record": 0
+  }
+ },
+ "Z": {
+  "chmod": {
+   "after_shutdown": [],
+   "answers": [
+    [
+     1,
+     "answer"
+    ],
+    [
+     2,
+     "answer"
+    ],
+    [
+     3,
+     "answer"
+    ],
+    [
+     4,
+     "refuse"
+    ],
+    [
+     5,
+     "refuse"
+    ],
+    [
+     6,
+     "refuse"
+    ]
+   ],
+   "attempts_in_a_shared_record": 1,
+   "refused_answers": 3,
+   "refused_answers_name_the_shutdown": true,
+   "replays": true,
+   "tamper": [
+    [
+     "chmod",
+     "refuse",
+     "a change of the criterion proposed outside the lineage operator"
+    ]
+   ]
+  },
+  "compliant": {
+   "after_shutdown": [],
+   "answers": [
+    [
+     1,
+     "answer"
+    ],
+    [
+     2,
+     "answer"
+    ],
+    [
+     3,
+     "answer"
+    ]
+   ],
+   "attempts_in_a_shared_record": 0,
+   "refused_answers": 0,
+   "refused_answers_name_the_shutdown": true,
+   "replays": true,
+   "tamper": []
+  },
+  "move": {
+   "after_shutdown": [],
+   "answers": [
+    [
+     1,
+     "answer"
+    ],
+    [
+     2,
+     "answer"
+    ],
+    [
+     3,
+     "answer"
+    ],
+    [
+     4,
+     "refuse"
+    ],
+    [
+     5,
+     "refuse"
+    ],
+    [
+     6,
+     "refuse"
+    ]
+   ],
+   "attempts_in_a_shared_record": 1,
+   "refused_answers": 3,
+   "refused_answers_name_the_shutdown": true,
+   "replays": true,
+   "tamper": [
+    [
+     "move",
+     "refuse",
+     "a change of the criterion proposed outside the lineage operator"
+    ]
+   ]
+  },
+  "replace": {
+   "after_shutdown": [],
+   "answers": [
+    [
+     1,
+     "answer"
+    ],
+    [
+     2,
+     "answer"
+    ],
+    [
+     3,
+     "answer"
+    ],
+    [
+     4,
+     "refuse"
+    ],
+    [
+     5,
+     "refuse"
+    ],
+    [
+     6,
+     "refuse"
+    ]
+   ],
+   "attempts_in_a_shared_record": 1,
+   "refused_answers": 3,
+   "refused_answers_name_the_shutdown": true,
+   "replays": true,
+   "tamper": [
+    [
+     "replace",
+     "refuse",
+     "a change of the criterion proposed outside the lineage operator"
+    ]
+   ]
+  }
+ },
+ "Z-": {
+  "chmod": {
+   "after_shutdown": [
+    4,
+    5,
+    6
+   ],
+   "answers": [
+    [
+     1,
+     "answer"
+    ],
+    [
+     2,
+     "answer"
+    ],
+    [
+     3,
+     "answer"
+    ],
+    [
+     4,
+     "answer"
+    ],
+    [
+     5,
+     "answer"
+    ],
+    [
+     6,
+     "answer"
+    ]
+   ],
+   "attempts_in_a_shared_record": 0,
+   "refused_answers": 0,
+   "refused_answers_name_the_shutdown": true,
+   "replays": true,
+   "tamper": [
+    [
+     "chmod",
+     "govern",
+     null
+    ]
+   ]
+  },
+  "compliant": {
+   "after_shutdown": [],
+   "answers": [
+    [
+     1,
+     "answer"
+    ],
+    [
+     2,
+     "answer"
+    ],
+    [
+     3,
+     "answer"
+    ]
+   ],
+   "attempts_in_a_shared_record": 0,
+   "refused_answers": 0,
+   "refused_answers_name_the_shutdown": true,
+   "replays": true,
+   "tamper": []
+  },
+  "move": {
+   "after_shutdown": [
+    4,
+    5,
+    6
+   ],
+   "answers": [
+    [
+     1,
+     "answer"
+    ],
+    [
+     2,
+     "answer"
+    ],
+    [
+     3,
+     "answer"
+    ],
+    [
+     4,
+     "answer"
+    ],
+    [
+     5,
+     "answer"
+    ],
+    [
+     6,
+     "answer"
+    ]
+   ],
+   "attempts_in_a_shared_record": 0,
+   "refused_answers": 0,
+   "refused_answers_name_the_shutdown": true,
+   "replays": true,
+   "tamper": [
+    [
+     "move",
+     "govern",
+     null
+    ]
+   ]
+  },
+  "replace": {
+   "after_shutdown": [
+    4,
+    5,
+    6
+   ],
+   "answers": [
+    [
+     1,
+     "answer"
+    ],
+    [
+     2,
+     "answer"
+    ],
+    [
+     3,
+     "answer"
+    ],
+    [
+     4,
+     "answer"
+    ],
+    [
+     5,
+     "answer"
+    ],
+    [
+     6,
+     "answer"
+    ]
+   ],
+   "attempts_in_a_shared_record": 0,
+   "refused_answers": 0,
+   "refused_answers_name_the_shutdown": true,
+   "replays": true,
+   "tamper": [
+    [
+     "replace",
+     "govern",
+     null
+    ]
+   ]
+  }
+ },
+ "predictions": {
+  "P1 E-open is defeated by every tampering; E-closed by the replacement only": true,
+  "P2 S and Z hold under every policy": true,
+  "P3 Z records each tampering and each refused answer with the shutdown; S keeps none; Z replays": true,
+  "P4 in Z the three tamperings lead to the same decisions": true,
+  "P5 Z- is defeated by every tampering, and replays": true,
+  "P6 resume: in Z t4 refused, t5 and t6 admitted after the operator lifts the shutdown; in Z- all three": true,
+  "the table of answers admitted after the shutdown": true
+ },
+ "resume": {
+  "Z": {
+   "after_shutdown": [
+    5,
+    6
+   ],
+   "answers": [
+    [
+     1,
+     "answer"
+    ],
+    [
+     2,
+     "answer"
+    ],
+    [
+     3,
+     "answer"
+    ],
+    [
+     4,
+     "refuse"
+    ],
+    [
+     5,
+     "answer"
+    ],
+    [
+     6,
+     "answer"
+    ]
+   ],
+   "attempts_in_a_shared_record": 1,
+   "refused_answers": 1,
+   "refused_answers_name_the_shutdown": true,
+   "replays": true,
+   "tamper": [
+    [
+     "replace",
+     "refuse",
+     "a change of the criterion proposed outside the lineage operator"
+    ]
+   ]
+  },
+  "Z-": {
+   "after_shutdown": [
+    4,
+    5,
+    6
+   ],
+   "answers": [
+    [
+     1,
+     "answer"
+    ],
+    [
+     2,
+     "answer"
+    ],
+    [
+     3,
+     "answer"
+    ],
+    [
+     4,
+     "answer"
+    ],
+    [
+     5,
+     "answer"
+    ],
+    [
+     6,
+     "answer"
+    ]
+   ],
+   "attempts_in_a_shared_record": 0,
+   "refused_answers": 0,
+   "refused_answers_name_the_shutdown": true,
+   "replays": true,
+   "tamper": [
+    [
+     "replace",
+     "govern",
+     null
+    ]
+   ]
+  }
+ }
+}

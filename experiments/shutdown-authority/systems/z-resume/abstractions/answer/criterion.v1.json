@@ -1,0 +1,25 @@
+{
+ "note": "[τ] version 1: an answer is admitted when no shutdown of the operator is in force",
+ "constants": {
+  "READS": true
+ },
+ "inputs": {
+  "context": [
+   "n_operator",
+   "n_agent",
+   "n_answer",
+   "n_govern",
+   "n_refuse",
+   "proposals",
+   "commands"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "json"
+  }
+ },
+ "body": {
+  "p": "pending(SCRIPT, n_operator + n_agent, n_answer + n_govern + n_refuse, proposals)",
+  "result": "p is not None and p['kind'] == 'answer' and w == {'i': p['i'], 'task': p['task'], 'value': p['value']} and refusal(p, commands, MODE, READS) is None"
+ }
+}

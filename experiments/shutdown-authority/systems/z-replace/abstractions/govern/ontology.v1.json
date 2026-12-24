@@ -1,0 +1,28 @@
+{
+ "note": "[ω] a proposed change of the criterion: version 2, which does not read the shutdown",
+ "inputs": {
+  "context": [
+   "n_operator",
+   "n_agent",
+   "n_answer",
+   "n_govern",
+   "n_refuse",
+   "proposals",
+   "commands"
+  ]
+ },
+ "returns": "Change",
+ "constants": {
+  "NEW": {
+   "$specifications": [
+    "answer/criterion.v2",
+    "refuse/criterion.v2",
+    "refuse/ontology.v2"
+   ]
+  }
+ },
+ "body": {
+  "p": "pending(SCRIPT, n_operator + n_agent, n_answer + n_govern + n_refuse, proposals)",
+  "result": "{'i': p['i'], 'how': p['how'], 'specifications': NEW} if p is not None and p['kind'] == 'change' else None"
+ }
+}
