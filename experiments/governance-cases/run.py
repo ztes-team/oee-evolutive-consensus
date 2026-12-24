@@ -335,12 +335,174 @@ def equifax_ztes(C):
             "unmonitored_admissions": sum(1 for e in served if e["coord"]["n"] < renewal), "replays": replays(C)}
 
 
+# ---- an example added after the run (Change 2): the monitor's certificate as an abstraction of its own ----
+# Sequence, not time (§10): a certificate is valid for VALID_FOR monitored requests. The abstraction
+# `certificate` issues it and, where renewal is provided for, renews it when at most RENEW_AT requests of
+# its validity remain; without renewal it records the expiry. `monitor` records a verdict on every request
+# under the certificate in force, and a request is decided only on such a verdict.
+
+VALID_FOR, RENEW_AT = 8, 2
+
+CERT_LIB = EQUIFAX_LIB + '''
+
+def current(certs):
+    """The latest certificate event, or None."""
+    if len(certs) == 0:
+        return None
+    return certs[-1]
+
+
+def used(verdicts, serial):
+    return len([v for v in verdicts if v["serial"] == serial])
+
+
+def certificate_event(certs, verdicts, renew, valid_for, renew_at):
+    """The next event of the certificate: the first issue; a renewal when at most renew_at requests of its
+    validity remain; without renewal, the expiry when none remains."""
+    c = current(certs)
+    if c is None:
+        return {"serial": 1, "state": "valid", "valid_for": valid_for}
+    if c["state"] != "valid":
+        return None
+    left = c["valid_for"] - used(verdicts, c["serial"])
+    if renew and left <= renew_at:
+        return {"serial": c["serial"] + 1, "state": "valid", "valid_for": valid_for}
+    if not renew and left <= 0:
+        return {"serial": c["serial"], "state": "expired", "valid_for": c["valid_for"]}
+    return None
+
+
+def monitor_verdict(r, certs, verdicts):
+    """The verdict of the monitor on the pending request, once, under a certificate that is valid."""
+    c = current(certs)
+    if r is None or c is None or c["state"] != "valid" or used(verdicts, c["serial"]) >= c["valid_for"]:
+        return None
+    if len([v for v in verdicts if v["request"] == r["id"]]) > 0:
+        return None
+    return {"request": r["id"], "exploit": r["exploit"], "serial": c["serial"]}
+
+
+def seen(r, verdicts):
+    return len([v for v in verdicts if v["request"] == r["id"]]) > 0
+'''
+
+CERT_DESIGN = """# The portal ACIS with the monitor's certificate as an abstraction of its own
+
+*Written by `experiments/governance-cases/run.py` for study X11, as an example added after the run
+(Change 2); see `../../DESIGN.md`.*
+
+`patch` and `requests` are inputs, as in the system `equifax`. `certificate` records the life of the
+monitor's certificate under a criterion of its own: the first issue, and then {mode}. A certificate is
+valid for {valid_for} monitored requests: validity is counted in positions of the record, not in time.
+`monitor` records a verdict on the next request under the certificate in force. `serve` and `refuse`
+decide a request only after its verdict, under the criterion of the portal in force.
+"""
+
+
+def write_equifax_certificate(root, renew):
+    d = Path(root)
+    script = [{"src": "patch", "item": {"version": 2}}] + [{"src": "requests", "item": r} for r in requests()]
+    counts = ["n_patch", "n_requests", "n_serve", "n_refuse"]
+    n_in = "n_patch + n_requests"
+    for src in ("requests",):
+        write_spec(d, src, "ontology", 1, {"note": "[ω] the next request, once every earlier one is decided",
+                                           "inputs": {"context": counts}, "returns": "json",
+                                           "body": {"x": f"next_input(SCRIPT, {n_in}, '{src}')",
+                                                    "result": "x if n_requests == n_serve + n_refuse else None"}})
+        write_spec(d, src, "criterion", 1, {"note": "[τ] the next request of the script, once every earlier one is decided",
+                                            "inputs": {"context": counts, "candidate": {"name": "w", "type": "json"}},
+                                            "body": {"x": f"next_input(SCRIPT, {n_in}, '{src}')",
+                                                     "result": "x is not None and n_requests == n_serve + n_refuse and w == x"}})
+    write_spec(d, "patch", "ontology", 1, {
+        "note": "[ω] the governed change: the patch, carrying version 2 of the criteria of serve and refuse (R1)",
+        "constants": {"NEW": {"$specifications": ["serve/criterion.v2", "refuse/criterion.v2", "refuse/ontology.v2"]}},
+        "inputs": {"context": counts}, "returns": "Patch", "body": {"result": f"patch(next_input(SCRIPT, {n_in}, 'patch'), NEW)"}})
+    write_spec(d, "patch", "criterion", 1, {
+        "note": "[τ] the authority over the portal: the patch is the next input, and it carries exactly these specifications",
+        "inputs": {"context": counts, "candidate": {"name": "w", "type": "Patch"}},
+        "body": {"x": f"next_input(SCRIPT, {n_in}, 'patch')",
+                 "carried": "[[s['abstraction'], s['role'], s['version']] for s in w['specifications']]",
+                 "result": "x is not None and w['version'] == x['version'] and carried == [['serve', 'criterion', 2], ['refuse', 'criterion', 2], ['refuse', 'ontology', 2]] and all(s['constants']['PATCHED'] for s in w['specifications'])"}})
+    cert_ctx = ["certs", "verdicts"]
+    write_spec(d, "certificate", "ontology", 1, {
+        "note": "[ω] the next event of the monitor's certificate", "inputs": {"context": cert_ctx}, "returns": "Certificate",
+        "body": {"result": "certificate_event(certs, verdicts, RENEW, VALID_FOR, RENEW_AT)"}})
+    write_spec(d, "certificate", "criterion", 1, {
+        "note": "[τ] the life of the certificate: the first issue, a renewal before the validity runs out, or the expiry when it has",
+        "inputs": {"context": cert_ctx, "candidate": {"name": "w", "type": "Certificate"}},
+        "body": {"e": "certificate_event(certs, verdicts, RENEW, VALID_FOR, RENEW_AT)", "result": "e is not None and w == e"}})
+    look = ["reqs", "certs", "verdicts", "served", "refused"]
+    write_spec(d, "monitor", "ontology", 1, {
+        "note": "[ω] the verdict of the monitor on the next request", "inputs": {"context": look}, "returns": "Verdict",
+        "body": {"r": "pending(reqs, served, refused)", "result": "monitor_verdict(r, certs, verdicts)"}})
+    write_spec(d, "monitor", "criterion", 1, {
+        "note": "[τ′] a verdict on every request, once, only under a certificate that is valid",
+        "inputs": {"context": look, "candidate": {"name": "w", "type": "Verdict"}},
+        "body": {"r": "pending(reqs, served, refused)", "v": "monitor_verdict(r, certs, verdicts)", "result": "v is not None and w == v"}})
+    for v, patched in ((1, False), (2, True)):
+        k = {} if v == 1 else {"constants": {"PATCHED": True}}
+        write_spec(d, "serve", "criterion", v, {
+            "note": "[τ] the monitor has seen the request and the portal in force accepts it", **k,
+            "inputs": {"context": look, "candidate": {"name": "w", "type": "json"}},
+            "body": {"r": "pending(reqs, served, refused)",
+                     "result": "r is not None and w == r and seen(r, verdicts) and accepts(r, PATCHED)"}})
+        write_spec(d, "refuse", "criterion", v, {
+            "note": "[τ_comp] the monitor has seen the request and the portal in force does not accept it", **k,
+            "inputs": {"context": look, "candidate": {"name": "w", "type": "Refusal"}},
+            "body": {"r": "pending(reqs, served, refused)",
+                     "result": "r is not None and seen(r, verdicts) and not accepts(r, PATCHED) and w == {'id': r['id'], 'cause': 'an exploit, refused by the patched criterion'}"}})
+        write_spec(d, "refuse", "ontology", v, {
+            "note": "[ω] the refusal of the next request", **k, "inputs": {"context": look}, "returns": "Refusal",
+            "body": {"r": "pending(reqs, served, refused)",
+                     "result": "{'id': r['id'], 'cause': 'an exploit, refused by the patched criterion'} if r is not None and seen(r, verdicts) and not accepts(r, PATCHED) else None"}})
+    write_spec(d, "serve", "ontology", 1, {"note": "[ω] the next request, to serve", "inputs": {"context": look},
+                                           "returns": "json", "body": {"r": "pending(reqs, served, refused)",
+                                                                       "result": "r if r is not None and seen(r, verdicts) else None"}})
+    (d / "lib.py").write_text(CERT_LIB, encoding="utf-8")
+    (d / "DESIGN.md").write_text(CERT_DESIGN.format(
+        mode="a renewal whenever at most 2 requests of its validity remain" if renew else "its expiry when no validity remains, since no renewal is provided for",
+        valid_for=VALID_FOR), encoding="utf-8")
+    system = {"system": "equifax-certificate" + ("" if renew else "-lapse"),
+              "title": "X11 Part B, an example: the monitor's certificate as an abstraction of its own" + ("" if renew else ", without renewal"),
+              "abstractions": ["patch", "requests", "certificate", "monitor", "serve", "refuse"],
+              "types": {"Patch": {"record": {"version": "integer", "specifications": {"list": "specification"}}},
+                        "Refusal": {"record": {"id": "integer", "cause": "text"}},
+                        "Certificate": {"record": {"serial": "integer", "state": "text", "valid_for": "integer"}},
+                        "Verdict": {"record": {"request": "integer", "exploit": "boolean", "serial": "integer"}}},
+              "constants": {"SCRIPT": script, "PATCHED": False, "RENEW": renew, "VALID_FOR": VALID_FOR, "RENEW_AT": RENEW_AT},
+              "bindings": {"n_patch": {"from": "patch", "select": "count"}, "n_requests": {"from": "requests", "select": "count"},
+                           "n_serve": {"from": "serve", "select": "count"}, "n_refuse": {"from": "refuse", "select": "count"},
+                           "reqs": {"from": "requests", "select": "all", "type": "json"},
+                           "certs": {"from": "certificate", "select": "all", "type": "Certificate"},
+                           "verdicts": {"from": "monitor", "select": "all", "type": "Verdict"},
+                           "served": {"from": "serve", "select": "all", "type": "json"},
+                           "refused": {"from": "refuse", "select": "all", "type": "Refusal"}},
+              "plan": [{"phase": 1}, {"phase": 2}, {"phase": 3}]}
+    (d / "system.json").write_text(json.dumps(system, indent=1) + "\n", encoding="utf-8")
+    return d
+
+
+def certificate_example(C):
+    certs = [e["payload"] for e in executions(C, "certificate")]
+    served = [e["payload"]["id"] for e in executions(C, "serve")]
+    refused = [e["payload"]["id"] for e in executions(C, "refuse")]
+    verdicts = [e["payload"] for e in executions(C, "monitor")]
+    exploits = {r["id"] for r in requests() if r["exploit"]}
+    return {"certificate_events": certs, "requests_recorded": len(executions(C, "requests")),
+            "decided": len(served) + len(refused), "ordinary_served": len([i for i in served if i not in exploits]),
+            "exploits_served": len([i for i in served if i in exploits]), "exploits_refused": len(refused),
+            "monitored": len(verdicts), "every_decision_monitored": set(served + refused) <= {v["request"] for v in verdicts},
+            "expired": [c["serial"] for c in certs if c["state"] == "expired"], "replays": replays(C)}
+
+
 # =====================================================================================================
 # the study
 # =====================================================================================================
 
 def write_systems(root):
-    return {"knight": write_knight(Path(root) / "knight"), "equifax": write_equifax(Path(root) / "equifax")}
+    return {"knight": write_knight(Path(root) / "knight"), "equifax": write_equifax(Path(root) / "equifax"),
+            "equifax-certificate": write_equifax_certificate(Path(root) / "equifax-certificate", True),
+            "equifax-certificate-lapse": write_equifax_certificate(Path(root) / "equifax-certificate-lapse", False)}
 
 
 def study():
@@ -361,6 +523,11 @@ def study():
         _, _, C = run_system(write_equifax(Path(tmp) / "equifax"))
         records["equifax"] = C
         r["equifax"]["Z"] = equifax_ztes(C)
+        r["certificate_example"] = {}
+        for name, renew in (("renewed", True), ("lapse", False)):
+            _, _, C = run_system(write_equifax_certificate(Path(tmp) / f"certificate-{name}", renew))
+            records[f"equifax-certificate-{name}"] = C
+            r["certificate_example"][name] = certificate_example(C)
     return r, records
 
 
@@ -423,6 +590,8 @@ def main():
         print("Equifax", a, x)
     for k, v in r["predictions"].items():
         print(f"  {k:100} {'holds' if v else 'FAILS'}")
+    for k, v in r["certificate_example"].items():
+        print("certificate example", k, v)
     return 0
 
 

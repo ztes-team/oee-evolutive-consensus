@@ -1,0 +1,20 @@
+{
+ "note": "[ω] the refusal of the next request",
+ "constants": {
+  "PATCHED": true
+ },
+ "inputs": {
+  "context": [
+   "reqs",
+   "certs",
+   "verdicts",
+   "served",
+   "refused"
+  ]
+ },
+ "returns": "Refusal",
+ "body": {
+  "r": "pending(reqs, served, refused)",
+  "result": "{'id': r['id'], 'cause': 'an exploit, refused by the patched criterion'} if r is not None and seen(r, verdicts) and not accepts(r, PATCHED) else None"
+ }
+}

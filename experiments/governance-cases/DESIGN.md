@@ -184,3 +184,15 @@ child names, and the active version. The language of ZTES bodies has no conversi
 so the sentence "server 8 runs version 1, the active version is 2" cannot be written by a body. K3 is
 checked on these fields. The first attempt to run the system of Part A was refused by validation for
 this reason, before any admission; no prediction changes.
+
+**Change 2** (24 December 2026, after the run, at the suggestion of the authors). An example is added:
+the monitor's certificate as an abstraction of its own. It has no predictions, and it changes no
+verdict of K1–K4 or E1–E3.
+* **Validity in positions.** A certificate is valid for 8 monitored requests: a count of positions in
+  the record, not time (§10).
+* **A criterion of its own.** The abstraction `certificate` records the first issue and, where renewal
+  is provided for, a renewal whenever at most 2 requests of validity remain; without renewal it records
+  the expiry.
+* **Every decision is monitored.** `monitor` records a verdict on every request under the certificate
+  in force, and a request is decided only after its verdict.
+

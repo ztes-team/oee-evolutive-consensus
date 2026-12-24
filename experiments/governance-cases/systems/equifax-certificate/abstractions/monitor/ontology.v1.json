@@ -1,0 +1,17 @@
+{
+ "note": "[ω] the verdict of the monitor on the next request",
+ "inputs": {
+  "context": [
+   "reqs",
+   "certs",
+   "verdicts",
+   "served",
+   "refused"
+  ]
+ },
+ "returns": "Verdict",
+ "body": {
+  "r": "pending(reqs, served, refused)",
+  "result": "monitor_verdict(r, certs, verdicts)"
+ }
+}

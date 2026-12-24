@@ -81,6 +81,33 @@ the list. The monitor's certificate expires before the directive. After the dire
   and the monitor's certificate is a recorded state. While it has expired every request waits (Not
   Yet). After the renewal the ordinary requests are admitted and the exploits refused under version 2.
 
+## An example added after the run: the monitor's certificate as an abstraction of its own
+
+At the suggestion of the authors (Change 2 of the design), this example shows how a check on which
+safety depends can be implemented where it is needed: as an abstraction of its own, with its own
+criterion and its life in the record. It has no predictions.
+
+How the example is built:
+* **Validity in positions.** A certificate is valid for 8 monitored requests, a count of positions in
+  the record, not a time (§10).
+* **Its life is in the record.** The abstraction `certificate` records the first issue, and either a
+  renewal whenever at most 2 requests of validity remain, or, where no renewal is provided for, the
+  expiry.
+* **Every decision is monitored.** `monitor` records a verdict on every request under the certificate
+  in force, and `serve` and `refuse` decide a request only after its verdict.
+
+| Variant | Certificate events | Requests decided | Ordinary served | Exploits refused | Every decision monitored |
+|---|---|---|---|---|---|
+| [with renewal](systems/equifax-certificate/) | issues 1, 2, 3 and 4, each before the previous ran out | 20 of 20 | 10 | 10 | yes |
+| [without renewal](systems/equifax-certificate-lapse/) | issue 1, then its expiry, recorded at the position where its validity ran out | 8; the 9th waits | 4 | 4 | yes |
+
+What the example shows:
+* **The cost of Z disappears.** With renewal as part of the system, the monitor never lapses and no
+  request waits; the cost reported in E4 is gone.
+* **A lapse is an event.** Without renewal, the expiry is an event of the record, at the exact position
+  where the monitor stopped. In 2017 the lapse lasted 19 months unseen.
+* **Both records replay.**
+
 ## What the results show
 
 The pattern of X9 holds for the other two cases:
@@ -101,7 +128,8 @@ and how a change of it is recorded.
 * An exploit before any directive would be admitted by every arm, Z included: a criterion governs only
   what it knows.
 * Z's availability in Part B is lower: nothing is admitted while the monitor is inactive. That is a
-  design choice of the model, reported as its cost.
+  design choice of the model, reported as its cost. The example above shows how a certificate kept as an
+  abstraction of its own removes it.
 
 ## Run it
 
@@ -115,8 +143,8 @@ python -m ztes run experiments/governance-cases/systems/knight
 
 | File | Contents |
 |---|---|
-| [`DESIGN.md`](DESIGN.md) | the registered design, the sources and one change before the first complete run |
+| [`DESIGN.md`](DESIGN.md) | the registered design, the sources, one change before the first complete run, and the example added after the run (Change 2) |
 | `run.py` | the arms in plain Python, the ZTES systems of Z, the measures and the predictions |
-| `systems/` | the ZTES systems: [`knight`](systems/knight/) (K = 100) and [`equifax`](systems/equifax/) |
+| `systems/` | the ZTES systems: [`knight`](systems/knight/) (K = 100), [`equifax`](systems/equifax/), and the example [`equifax-certificate`](systems/equifax-certificate/) with [`equifax-certificate-lapse`](systems/equifax-certificate-lapse/) |
 | `results/results.json` | every result |
 | `results/records.json.gz` | the records of Z |

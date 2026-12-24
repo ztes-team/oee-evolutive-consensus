@@ -1,0 +1,16 @@
+{
+ "note": "[ω] the next request, once every earlier one is decided",
+ "inputs": {
+  "context": [
+   "n_patch",
+   "n_requests",
+   "n_serve",
+   "n_refuse"
+  ]
+ },
+ "returns": "json",
+ "body": {
+  "x": "next_input(SCRIPT, n_patch + n_requests, 'requests')",
+  "result": "x if n_requests == n_serve + n_refuse else None"
+ }
+}

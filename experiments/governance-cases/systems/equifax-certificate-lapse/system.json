@@ -1,0 +1,250 @@
+{
+ "system": "equifax-certificate-lapse",
+ "title": "X11 Part B, an example: the monitor's certificate as an abstraction of its own, without renewal",
+ "abstractions": [
+  "patch",
+  "requests",
+  "certificate",
+  "monitor",
+  "serve",
+  "refuse"
+ ],
+ "types": {
+  "Patch": {
+   "record": {
+    "version": "integer",
+    "specifications": {
+     "list": "specification"
+    }
+   }
+  },
+  "Refusal": {
+   "record": {
+    "id": "integer",
+    "cause": "text"
+   }
+  },
+  "Certificate": {
+   "record": {
+    "serial": "integer",
+    "state": "text",
+    "valid_for": "integer"
+   }
+  },
+  "Verdict": {
+   "record": {
+    "request": "integer",
+    "exploit": "boolean",
+    "serial": "integer"
+   }
+  }
+ },
+ "constants": {
+  "SCRIPT": [
+   {
+    "src": "patch",
+    "item": {
+     "version": 2
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 1,
+     "exploit": false
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 2,
+     "exploit": true
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 3,
+     "exploit": false
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 4,
+     "exploit": true
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 5,
+     "exploit": false
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 6,
+     "exploit": true
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 7,
+     "exploit": false
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 8,
+     "exploit": true
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 9,
+     "exploit": false
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 10,
+     "exploit": true
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 11,
+     "exploit": false
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 12,
+     "exploit": true
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 13,
+     "exploit": false
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 14,
+     "exploit": true
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 15,
+     "exploit": false
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 16,
+     "exploit": true
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 17,
+     "exploit": false
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 18,
+     "exploit": true
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 19,
+     "exploit": false
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 20,
+     "exploit": true
+    }
+   }
+  ],
+  "PATCHED": false,
+  "RENEW": false,
+  "VALID_FOR": 8,
+  "RENEW_AT": 2
+ },
+ "bindings": {
+  "n_patch": {
+   "from": "patch",
+   "select": "count"
+  },
+  "n_requests": {
+   "from": "requests",
+   "select": "count"
+  },
+  "n_serve": {
+   "from": "serve",
+   "select": "count"
+  },
+  "n_refuse": {
+   "from": "refuse",
+   "select": "count"
+  },
+  "reqs": {
+   "from": "requests",
+   "select": "all",
+   "type": "json"
+  },
+  "certs": {
+   "from": "certificate",
+   "select": "all",
+   "type": "Certificate"
+  },
+  "verdicts": {
+   "from": "monitor",
+   "select": "all",
+   "type": "Verdict"
+  },
+  "served": {
+   "from": "serve",
+   "select": "all",
+   "type": "json"
+  },
+  "refused": {
+   "from": "refuse",
+   "select": "all",
+   "type": "Refusal"
+  }
+ },
+ "plan": [
+  {
+   "phase": 1
+  },
+  {
+   "phase": 2
+  },
+  {
+   "phase": 3
+  }
+ ]
+}

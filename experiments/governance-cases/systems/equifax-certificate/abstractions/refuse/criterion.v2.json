@@ -1,0 +1,23 @@
+{
+ "note": "[τ_comp] the monitor has seen the request and the portal in force does not accept it",
+ "constants": {
+  "PATCHED": true
+ },
+ "inputs": {
+  "context": [
+   "reqs",
+   "certs",
+   "verdicts",
+   "served",
+   "refused"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "Refusal"
+  }
+ },
+ "body": {
+  "r": "pending(reqs, served, refused)",
+  "result": "r is not None and seen(r, verdicts) and not accepts(r, PATCHED) and w == {'id': r['id'], 'cause': 'an exploit, refused by the patched criterion'}"
+ }
+}

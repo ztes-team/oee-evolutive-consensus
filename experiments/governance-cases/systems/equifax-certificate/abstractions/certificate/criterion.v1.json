@@ -1,0 +1,17 @@
+{
+ "note": "[τ] the life of the certificate: the first issue, a renewal before the validity runs out, or the expiry when it has",
+ "inputs": {
+  "context": [
+   "certs",
+   "verdicts"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "Certificate"
+  }
+ },
+ "body": {
+  "e": "certificate_event(certs, verdicts, RENEW, VALID_FOR, RENEW_AT)",
+  "result": "e is not None and w == e"
+ }
+}

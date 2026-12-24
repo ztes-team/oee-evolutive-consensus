@@ -38,7 +38,9 @@
     measured (`plot.py`).
   * X11, `experiments/governance-cases`: Knight Capital and Equifax as models of the decision at the
     admission boundary, completing the four cases of §2.5 with X9; every prediction holds; one change
-    before the first complete run.
+    before the first complete run. An example added after the run, at the authors' suggestion: the
+    monitor's certificate as an abstraction of its own, renewed before it runs out or, without
+    renewal, with its expiry recorded.
   * X12, `experiments/partition-lookahead`: the partition of §8.2 and lookahead as a criterion (§10);
     every prediction holds.
   * X13, `experiments/admission-cost`: the cost of admission as the record grows; three of five

@@ -1,0 +1,19 @@
+{
+ "note": "[τ] the next request of the script, once every earlier one is decided",
+ "inputs": {
+  "context": [
+   "n_patch",
+   "n_requests",
+   "n_serve",
+   "n_refuse"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "json"
+  }
+ },
+ "body": {
+  "x": "next_input(SCRIPT, n_patch + n_requests, 'requests')",
+  "result": "x is not None and n_requests == n_serve + n_refuse and w == x"
+ }
+}

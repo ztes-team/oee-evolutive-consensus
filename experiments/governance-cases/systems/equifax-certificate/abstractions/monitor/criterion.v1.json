@@ -1,0 +1,21 @@
+{
+ "note": "[τ′] a verdict on every request, once, only under a certificate that is valid",
+ "inputs": {
+  "context": [
+   "reqs",
+   "certs",
+   "verdicts",
+   "served",
+   "refused"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "Verdict"
+  }
+ },
+ "body": {
+  "r": "pending(reqs, served, refused)",
+  "v": "monitor_verdict(r, certs, verdicts)",
+  "result": "v is not None and w == v"
+ }
+}

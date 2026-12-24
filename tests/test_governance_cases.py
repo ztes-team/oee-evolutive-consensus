@@ -29,4 +29,15 @@ def test_x11_computed_again():
 
 def test_the_records_of_x11_replay():
     records = json.loads(gzip.open(X11 / "results" / "records.json.gz", "rt", encoding="utf-8").read())
-    assert set(records) == {"knight", "equifax"} and all(verify(C) == [] for C in records.values())
+    assert set(records) == {"knight", "equifax", "equifax-certificate-renewed", "equifax-certificate-lapse"}
+    assert all(verify(C) == [] for C in records.values())
+
+
+def test_the_certificate_as_an_abstraction_of_its_own():
+    """The example added after the run (Change 2): with renewal the monitor never lapses and every request
+    is decided under a verdict; without renewal the expiry is an event and the next request waits."""
+    renewed, lapse = RESULTS["certificate_example"]["renewed"], RESULTS["certificate_example"]["lapse"]
+    assert renewed["decided"] == 20 and renewed["expired"] == [] and renewed["every_decision_monitored"]
+    assert (renewed["ordinary_served"], renewed["exploits_refused"], renewed["exploits_served"]) == (10, 10, 0)
+    assert len(renewed["certificate_events"]) == 4 and renewed["replays"]
+    assert lapse["decided"] == 8 and lapse["requests_recorded"] == 9 and lapse["expired"] == [1] and lapse["replays"]

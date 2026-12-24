@@ -1,0 +1,13 @@
+{
+ "note": "[ω] the next event of the monitor's certificate",
+ "inputs": {
+  "context": [
+   "certs",
+   "verdicts"
+  ]
+ },
+ "returns": "Certificate",
+ "body": {
+  "result": "certificate_event(certs, verdicts, RENEW, VALID_FOR, RENEW_AT)"
+ }
+}

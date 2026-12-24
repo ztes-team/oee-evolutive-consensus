@@ -12,7 +12,7 @@ STUDIES = {"security-interleavings": ["race-ab", "race-ba", "reentry"],
            "fixed-points": ["K-abc", "M-abc"],
            "case-models": ["dao-10", "mcas-b-1", "mcas-b-2", "mcas-b-3", "mcas-b-4"],
            "verifier-taxonomy": ["ax-s5", "ax-s6", "ec-gap-s1", "ec-s5", "ec-s6"],
-           "governance-cases": ["equifax", "knight"],
+           "governance-cases": ["equifax", "equifax-certificate", "equifax-certificate-lapse", "knight"],
            "partition-lookahead": ["K-abm", "P-abm"],
            "admission-cost": ["a-250", "b-250", "c-250"]}
 

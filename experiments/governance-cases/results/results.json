@@ -1,4 +1,64 @@
 {
+ "certificate_example": {
+  "lapse": {
+   "certificate_events": [
+    {
+     "serial": 1,
+     "state": "valid",
+     "valid_for": 8
+    },
+    {
+     "serial": 1,
+     "state": "expired",
+     "valid_for": 8
+    }
+   ],
+   "decided": 8,
+   "every_decision_monitored": true,
+   "expired": [
+    1
+   ],
+   "exploits_refused": 4,
+   "exploits_served": 0,
+   "monitored": 8,
+   "ordinary_served": 4,
+   "replays": true,
+   "requests_recorded": 9
+  },
+  "renewed": {
+   "certificate_events": [
+    {
+     "serial": 1,
+     "state": "valid",
+     "valid_for": 8
+    },
+    {
+     "serial": 2,
+     "state": "valid",
+     "valid_for": 8
+    },
+    {
+     "serial": 3,
+     "state": "valid",
+     "valid_for": 8
+    },
+    {
+     "serial": 4,
+     "state": "valid",
+     "valid_for": 8
+    }
+   ],
+   "decided": 20,
+   "every_decision_monitored": true,
+   "expired": [],
+   "exploits_refused": 10,
+   "exploits_served": 0,
+   "monitored": 20,
+   "ordinary_served": 10,
+   "replays": true,
+   "requests_recorded": 20
+  }
+ },
  "equifax": {
   "F": {
    "exploits_admitted": 0,
