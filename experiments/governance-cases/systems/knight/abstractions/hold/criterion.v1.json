@@ -1,0 +1,20 @@
+{
+ "note": "[τ_comp] a hold records the child with the cause that the record gives",
+ "inputs": {
+  "context": [
+   "proposals_",
+   "deploys",
+   "executed",
+   "held"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "Hold"
+  }
+ },
+ "body": {
+  "c": "pending(proposals_, executed, held)",
+  "why": "None if c is None else decide(c, deploys, executed, ACTIVE, QUANTITY)",
+  "result": "why is not None and w == {'child': c['child'], **why}"
+ }
+}

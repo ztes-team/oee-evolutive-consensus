@@ -1,0 +1,14 @@
+{
+ "note": "[ω] the next input of the script when it is one of requests",
+ "inputs": {
+  "context": [
+   "n_cert",
+   "n_patch",
+   "n_requests"
+  ]
+ },
+ "returns": "json",
+ "body": {
+  "result": "next_input(SCRIPT, n_cert + n_patch + n_requests, 'requests')"
+ }
+}

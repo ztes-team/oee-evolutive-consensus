@@ -1,0 +1,17 @@
+{
+ "note": "[ω] the next child, held with its cause",
+ "inputs": {
+  "context": [
+   "proposals_",
+   "deploys",
+   "executed",
+   "held"
+  ]
+ },
+ "returns": "Hold",
+ "body": {
+  "c": "pending(proposals_, executed, held)",
+  "why": "None if c is None else decide(c, deploys, executed, ACTIVE, QUANTITY)",
+  "result": "{'child': c['child'], **why} if why is not None else None"
+ }
+}

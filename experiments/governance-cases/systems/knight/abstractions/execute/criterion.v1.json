@@ -1,0 +1,19 @@
+{
+ "note": "[τ] the server runs the active version according to the record, and the fills of the parent leave room",
+ "inputs": {
+  "context": [
+   "proposals_",
+   "deploys",
+   "executed",
+   "held"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "Child"
+  }
+ },
+ "body": {
+  "c": "pending(proposals_, executed, held)",
+  "result": "c is not None and w == c and decide(c, deploys, executed, ACTIVE, QUANTITY) is None"
+ }
+}

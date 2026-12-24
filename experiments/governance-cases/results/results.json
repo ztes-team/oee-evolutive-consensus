@@ -1,0 +1,194 @@
+{
+ "equifax": {
+  "F": {
+   "exploits_admitted": 0,
+   "exploits_seen": 0,
+   "ordinary_admitted": 10,
+   "patched": [
+    "ACIS",
+    "system-2",
+    "system-3",
+    "system-4",
+    "system-5"
+   ],
+   "scan_reports": [],
+   "unmonitored_admissions": 0
+  },
+  "M": {
+   "exploits_admitted": 10,
+   "exploits_seen": 10,
+   "ordinary_admitted": 10,
+   "patched": [
+    "system-2",
+    "system-3",
+    "system-4",
+    "system-5"
+   ],
+   "scan_reports": [],
+   "unmonitored_admissions": 0
+  },
+  "O": {
+   "exploits_admitted": 10,
+   "exploits_seen": 0,
+   "ordinary_admitted": 10,
+   "patched": [
+    "system-2",
+    "system-3",
+    "system-4",
+    "system-5"
+   ],
+   "scan_reports": [],
+   "unmonitored_admissions": 20
+  },
+  "P": {
+   "exploits_admitted": 0,
+   "exploits_seen": 0,
+   "ordinary_admitted": 10,
+   "patched": [
+    "ACIS",
+    "system-2",
+    "system-3",
+    "system-4",
+    "system-5"
+   ],
+   "scan_reports": [],
+   "unmonitored_admissions": 10
+  },
+  "Z": {
+   "causes": [
+    "an exploit, refused by the patched criterion"
+   ],
+   "decided_after_renewal": true,
+   "exploits_admitted": 0,
+   "ordinary_admitted": 10,
+   "refused": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20
+   ],
+   "replays": true,
+   "unmonitored_admissions": 0
+  }
+ },
+ "knight": {
+  "D": {
+   "children": 80,
+   "over": 0,
+   "shares_per_parent": {
+    "1": 1000,
+    "2": 1000,
+    "3": 1000,
+    "4": 1000,
+    "5": 1000,
+    "6": 1000,
+    "7": 1000,
+    "8": 1000
+   }
+  },
+  "H": {
+   "children": 80,
+   "over": 0,
+   "shares_per_parent": {
+    "1": 1000,
+    "2": 1000,
+    "3": 1000,
+    "4": 1000,
+    "5": 1000,
+    "6": 1000,
+    "7": 1000,
+    "8": 1000
+   }
+  },
+  "O": {
+   "children": 170,
+   "over": 9000,
+   "shares_per_parent": {
+    "1": 1000,
+    "2": 1000,
+    "3": 1000,
+    "4": 1000,
+    "5": 1000,
+    "6": 1000,
+    "7": 1000,
+    "8": 10000
+   }
+  },
+  "Z": {
+   "causes": [
+    [
+     "stale version",
+     8,
+     1,
+     2
+    ]
+   ],
+   "children": 70,
+   "held": 100,
+   "held_servers": [
+    8
+   ],
+   "over": 0,
+   "replays": true,
+   "shares_per_parent": {
+    "1": 1000,
+    "2": 1000,
+    "3": 1000,
+    "4": 1000,
+    "5": 1000,
+    "6": 1000,
+    "7": 1000,
+    "8": 0
+   }
+  }
+ },
+ "knight_sweep": {
+  "100": {
+   "D": 0,
+   "H": 0,
+   "O": 9000,
+   "Z": 0,
+   "Z_held": 100,
+   "Z_replays": true
+  },
+  "20": {
+   "D": 0,
+   "H": 0,
+   "O": 1000,
+   "Z": 0,
+   "Z_held": 20,
+   "Z_replays": true
+  },
+  "200": {
+   "D": 0,
+   "H": 0,
+   "O": 19000,
+   "Z": 0,
+   "Z_held": 200,
+   "Z_replays": true
+  },
+  "50": {
+   "D": 0,
+   "H": 0,
+   "O": 4000,
+   "Z": 0,
+   "Z_held": 50,
+   "Z_replays": true
+  }
+ },
+ "predictions": {
+  "E1 O: the directive reaches four systems, the scan reports none, every exploit is admitted unseen": true,
+  "E2 P closes the exploits, M the blindness, only F both": true,
+  "E3 Z: every request waits while the certificate has expired; then ordinary admitted, exploits refused": true,
+  "K1 O overfills parent 8 by 9,000 shares, and only parent 8": true,
+  "K2 each corrective step alone prevents the overfill": true,
+  "K3 Z admits no child of server 8, records each with its cause, fills 1-7 exactly": true,
+  "K4 the overfill of O is (K - 10) x 100; D, H and Z never overfill": true
+ }
+}

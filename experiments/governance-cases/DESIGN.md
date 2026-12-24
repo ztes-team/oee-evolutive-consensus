@@ -178,4 +178,9 @@ The predicted answer to question 1: G2 and G3. The paper names G2.
 
 ## Changes
 
-None yet.
+**Change 1** (24 December 2026, during implementation, before the first complete run). In Part A the
+cause of a hold is recorded as fields: the cause ("stale version"), the server, the version that its
+child names, and the active version. The language of ZTES bodies has no conversion of numbers to text,
+so the sentence "server 8 runs version 1, the active version is 2" cannot be written by a body. K3 is
+checked on these fields. The first attempt to run the system of Part A was refused by validation for
+this reason, before any admission; no prediction changes.

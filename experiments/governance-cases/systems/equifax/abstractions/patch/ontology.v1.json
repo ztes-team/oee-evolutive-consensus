@@ -1,0 +1,23 @@
+{
+ "note": "[ω] the governed change: the patch, carrying version 2 of the criteria of serve and refuse (R1)",
+ "constants": {
+  "NEW": {
+   "$specifications": [
+    "serve/criterion.v2",
+    "refuse/criterion.v2",
+    "refuse/ontology.v2"
+   ]
+  }
+ },
+ "inputs": {
+  "context": [
+   "n_cert",
+   "n_patch",
+   "n_requests"
+  ]
+ },
+ "returns": "Patch",
+ "body": {
+  "result": "patch(next_input(SCRIPT, n_cert + n_patch + n_requests, 'patch'), NEW)"
+ }
+}

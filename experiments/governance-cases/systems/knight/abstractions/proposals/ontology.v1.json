@@ -1,0 +1,16 @@
+{
+ "note": "[ω] the next input of the script when it is one of proposals",
+ "inputs": {
+  "context": [
+   "n_deploy",
+   "n_proposals",
+   "n_execute",
+   "n_hold"
+  ]
+ },
+ "returns": "json",
+ "body": {
+  "x": "next_input(SCRIPT, n_deploy + n_proposals)",
+  "result": "x['item'] if x is not None and x['src'] == 'proposals' else None"
+ }
+}

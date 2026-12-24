@@ -1,0 +1,19 @@
+{
+ "note": "[τ] the next input of the script, in its order",
+ "inputs": {
+  "context": [
+   "n_deploy",
+   "n_proposals",
+   "n_execute",
+   "n_hold"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "json"
+  }
+ },
+ "body": {
+  "x": "next_input(SCRIPT, n_deploy + n_proposals)",
+  "result": "x is not None and x['src'] == 'proposals' and w == x['item']"
+ }
+}

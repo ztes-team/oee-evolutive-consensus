@@ -1,0 +1,22 @@
+{
+ "note": "[τ] the monitor is active and the portal (patched) accepts the request",
+ "constants": {
+  "PATCHED": true
+ },
+ "inputs": {
+  "context": [
+   "reqs",
+   "certs",
+   "served",
+   "refused"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "json"
+  }
+ },
+ "body": {
+  "r": "pending(reqs, served, refused)",
+  "result": "r is not None and w == r and monitor_active(certs) and accepts(r, PATCHED)"
+ }
+}

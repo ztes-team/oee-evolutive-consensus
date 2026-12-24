@@ -1,0 +1,19 @@
+{
+ "note": "[τ] the authority over the portal: the patch is the next input, and it carries exactly these specifications",
+ "inputs": {
+  "context": [
+   "n_cert",
+   "n_patch",
+   "n_requests"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "Patch"
+  }
+ },
+ "body": {
+  "x": "next_input(SCRIPT, n_cert + n_patch + n_requests, 'patch')",
+  "carried": "[[s['abstraction'], s['role'], s['version']] for s in w['specifications']]",
+  "result": "x is not None and w['version'] == x['version'] and carried == [['serve', 'criterion', 2], ['refuse', 'criterion', 2], ['refuse', 'ontology', 2]] and all(s['constants']['PATCHED'] for s in w['specifications'])"
+ }
+}

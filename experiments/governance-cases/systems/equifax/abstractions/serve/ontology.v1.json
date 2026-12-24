@@ -1,0 +1,15 @@
+{
+ "note": "[ω] the next request, to serve",
+ "inputs": {
+  "context": [
+   "reqs",
+   "certs",
+   "served",
+   "refused"
+  ]
+ },
+ "returns": "json",
+ "body": {
+  "result": "pending(reqs, served, refused)"
+ }
+}

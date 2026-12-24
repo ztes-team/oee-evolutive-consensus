@@ -1,0 +1,19 @@
+{
+ "note": "[τ_comp] the monitor is active and the portal in force does not accept the request",
+ "inputs": {
+  "context": [
+   "reqs",
+   "certs",
+   "served",
+   "refused"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "Refusal"
+  }
+ },
+ "body": {
+  "r": "pending(reqs, served, refused)",
+  "result": "r is not None and monitor_active(certs) and not accepts(r, PATCHED) and w == {'id': r['id'], 'cause': 'an exploit, refused by the patched criterion'}"
+ }
+}

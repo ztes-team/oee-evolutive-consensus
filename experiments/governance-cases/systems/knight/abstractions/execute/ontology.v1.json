@@ -1,0 +1,16 @@
+{
+ "note": "[ω] the next child, to execute",
+ "inputs": {
+  "context": [
+   "proposals_",
+   "deploys",
+   "executed",
+   "held"
+  ]
+ },
+ "returns": "Child",
+ "body": {
+  "c": "pending(proposals_, executed, held)",
+  "result": "c if c is not None and decide(c, deploys, executed, ACTIVE, QUANTITY) is None else None"
+ }
+}

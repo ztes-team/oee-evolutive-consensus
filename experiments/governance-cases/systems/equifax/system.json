@@ -1,0 +1,281 @@
+{
+ "system": "equifax",
+ "title": "X11 Part B: the portal ACIS with the patch and the monitor in the record",
+ "abstractions": [
+  "cert",
+  "patch",
+  "requests",
+  "serve",
+  "refuse"
+ ],
+ "types": {
+  "Patch": {
+   "record": {
+    "version": "integer",
+    "specifications": {
+     "list": "specification"
+    }
+   }
+  },
+  "Refusal": {
+   "record": {
+    "id": "integer",
+    "cause": "text"
+   }
+  }
+ },
+ "constants": {
+  "SCRIPT": [
+   {
+    "src": "cert",
+    "item": {
+     "state": "expired"
+    }
+   },
+   {
+    "src": "patch",
+    "item": {
+     "version": 2
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 1,
+     "exploit": false
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 2,
+     "exploit": true
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 3,
+     "exploit": false
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 4,
+     "exploit": true
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 5,
+     "exploit": false
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 6,
+     "exploit": true
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 7,
+     "exploit": false
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 8,
+     "exploit": true
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 9,
+     "exploit": false
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 10,
+     "exploit": true
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 11,
+     "exploit": false
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 12,
+     "exploit": true
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 13,
+     "exploit": false
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 14,
+     "exploit": true
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 15,
+     "exploit": false
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 16,
+     "exploit": true
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 17,
+     "exploit": false
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 18,
+     "exploit": true
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 19,
+     "exploit": false
+    }
+   },
+   {
+    "src": "requests",
+    "item": {
+     "id": 20,
+     "exploit": true
+    }
+   },
+   {
+    "src": "cert",
+    "item": {
+     "state": "valid"
+    }
+   }
+  ],
+  "PATCHED": false
+ },
+ "bindings": {
+  "n_cert": {
+   "from": "cert",
+   "select": "count"
+  },
+  "n_patch": {
+   "from": "patch",
+   "select": "count"
+  },
+  "n_requests": {
+   "from": "requests",
+   "select": "count"
+  },
+  "reqs": {
+   "from": "requests",
+   "select": "all",
+   "type": "json"
+  },
+  "certs": {
+   "from": "cert",
+   "select": "all",
+   "type": "json"
+  },
+  "served": {
+   "from": "serve",
+   "select": "all",
+   "type": "json"
+  },
+  "refused": {
+   "from": "refuse",
+   "select": "all",
+   "type": "Refusal"
+  }
+ },
+ "plan": [
+  {
+   "phase": 1
+  },
+  {
+   "phase": 2
+  },
+  {
+   "phase": 3
+  }
+ ],
+ "expect": {
+  "values": {
+   "serve": [
+    {
+     "id": 1,
+     "exploit": false
+    },
+    {
+     "id": 3,
+     "exploit": false
+    },
+    {
+     "id": 5,
+     "exploit": false
+    },
+    {
+     "id": 7,
+     "exploit": false
+    },
+    {
+     "id": 9,
+     "exploit": false
+    },
+    {
+     "id": 11,
+     "exploit": false
+    },
+    {
+     "id": 13,
+     "exploit": false
+    },
+    {
+     "id": 15,
+     "exploit": false
+    },
+    {
+     "id": 17,
+     "exploit": false
+    },
+    {
+     "id": 19,
+     "exploit": false
+    }
+   ]
+  }
+ }
+}
