@@ -1,0 +1,260 @@
+{
+ "A": {
+  "checkpoints": {
+   "1000": {
+    "changes_detected": 22,
+    "changes_tried": 22,
+    "disagreements": 0,
+    "events": 1000,
+    "frontier_bytes": 165346,
+    "frontier_events": 497,
+    "judged": 504,
+    "kept_bytes": 240472,
+    "kept_share": 0.5931,
+    "last_only_disagreements": 500,
+    "prefix_bytes": 405451,
+    "proof_lengths": [
+     8,
+     10
+    ],
+    "proofs_valid": 1000,
+    "spec_bytes": 75094,
+    "spec_events": 7,
+    "transfers_before": 496
+   },
+   "1500": {
+    "changes_detected": 32,
+    "changes_tried": 32,
+    "disagreements": 0,
+    "events": 1500,
+    "frontier_bytes": 166683,
+    "frontier_events": 501,
+    "judged": 254,
+    "kept_bytes": 241809,
+    "kept_share": 0.4244,
+    "last_only_disagreements": 254,
+    "prefix_bytes": 569745,
+    "proof_lengths": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "proofs_valid": 1500,
+    "spec_bytes": 75094,
+    "spec_events": 7,
+    "transfers_before": 500
+   },
+   "500": {
+    "changes_detected": 12,
+    "changes_tried": 12,
+    "disagreements": 0,
+    "events": 500,
+    "frontier_bytes": 82096,
+    "frontier_events": 247,
+    "judged": 754,
+    "kept_bytes": 157222,
+    "kept_share": 0.658,
+    "last_only_disagreements": 500,
+    "prefix_bytes": 238951,
+    "proof_lengths": [
+     7,
+     9
+    ],
+    "proofs_valid": 500,
+    "spec_bytes": 75094,
+    "spec_events": 7,
+    "transfers_before": 246
+   }
+  },
+  "events": 2007
+ },
+ "B": {
+  "checkpoints": {
+   "1000": {
+    "changes_detected": 22,
+    "changes_tried": 22,
+    "disagreements": 0,
+    "events": 1000,
+    "frontier_bytes": 777,
+    "frontier_events": 2,
+    "judged": 504,
+    "kept_bytes": 77155,
+    "kept_share": 0.1676,
+    "prefix_bytes": 460409,
+    "proof_lengths": [
+     8,
+     10
+    ],
+    "proofs_valid": 1000,
+    "spec_bytes": 76346,
+    "spec_events": 7,
+    "transfers_before": 496
+   },
+   "1500": {
+    "changes_detected": 32,
+    "changes_tried": 32,
+    "disagreements": 0,
+    "events": 1500,
+    "frontier_bytes": 779,
+    "frontier_events": 2,
+    "judged": 254,
+    "kept_bytes": 77157,
+    "kept_share": 0.1234,
+    "prefix_bytes": 625147,
+    "proof_lengths": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "proofs_valid": 1500,
+    "spec_bytes": 76346,
+    "spec_events": 7,
+    "transfers_before": 500
+   },
+   "500": {
+    "changes_detected": 12,
+    "changes_tried": 12,
+    "disagreements": 0,
+    "events": 500,
+    "frontier_bytes": 777,
+    "frontier_events": 2,
+    "judged": 754,
+    "kept_bytes": 77155,
+    "kept_share": 0.2899,
+    "prefix_bytes": 266159,
+    "proof_lengths": [
+     7,
+     9
+    ],
+    "proofs_valid": 500,
+    "spec_bytes": 76346,
+    "spec_events": 7,
+    "transfers_before": 246
+   }
+  },
+  "events": 2007
+ },
+ "C": {
+  "checkpoints": {
+   "1000": {
+    "changes_detected": 22,
+    "changes_tried": 22,
+    "disagreements": 0,
+    "events": 1000,
+    "frontier_bytes": 6993,
+    "frontier_events": 21,
+    "judged": 504,
+    "kept_bytes": 82261,
+    "kept_share": 0.2028,
+    "prefix_bytes": 405593,
+    "proof_lengths": [
+     8,
+     10
+    ],
+    "proofs_valid": 1000,
+    "spec_bytes": 75236,
+    "spec_events": 7,
+    "transfers_before": 496
+   },
+   "1500": {
+    "changes_detected": 32,
+    "changes_tried": 32,
+    "disagreements": 0,
+    "events": 1500,
+    "frontier_bytes": 7014,
+    "frontier_events": 21,
+    "judged": 254,
+    "kept_bytes": 82282,
+    "kept_share": 0.1437,
+    "prefix_bytes": 572593,
+    "proof_lengths": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "proofs_valid": 1500,
+    "spec_bytes": 75236,
+    "spec_events": 7,
+    "transfers_before": 746
+   },
+   "500": {
+    "changes_detected": 12,
+    "changes_tried": 12,
+    "disagreements": 0,
+    "events": 500,
+    "frontier_bytes": 6993,
+    "frontier_events": 21,
+    "judged": 754,
+    "kept_bytes": 82261,
+    "kept_share": 0.3441,
+    "prefix_bytes": 239093,
+    "proof_lengths": [
+     7,
+     9
+    ],
+    "proofs_valid": 500,
+    "spec_bytes": 75236,
+    "spec_events": 7,
+    "transfers_before": 246
+   }
+  },
+  "events": 2007
+ },
+ "post_hoc": {
+  "A-1000": {
+   "all_valid_and_detected": true,
+   "max_proof_within_ceil_log2": true,
+   "share_without_specifications": 0.4079
+  },
+  "A-1500": {
+   "all_valid_and_detected": true,
+   "max_proof_within_ceil_log2": true,
+   "share_without_specifications": 0.2926
+  },
+  "A-500": {
+   "all_valid_and_detected": true,
+   "max_proof_within_ceil_log2": true,
+   "share_without_specifications": 0.3437
+  },
+  "B-1000": {
+   "all_valid_and_detected": true,
+   "max_proof_within_ceil_log2": true,
+   "share_without_specifications": 0.0018
+  },
+  "B-1500": {
+   "all_valid_and_detected": true,
+   "max_proof_within_ceil_log2": true,
+   "share_without_specifications": 0.0013
+  },
+  "B-500": {
+   "all_valid_and_detected": true,
+   "max_proof_within_ceil_log2": true,
+   "share_without_specifications": 0.003
+  },
+  "C-1000": {
+   "all_valid_and_detected": true,
+   "max_proof_within_ceil_log2": true,
+   "share_without_specifications": 0.0173
+  },
+  "C-1500": {
+   "all_valid_and_detected": true,
+   "max_proof_within_ceil_log2": true,
+   "share_without_specifications": 0.0123
+  },
+  "C-500": {
+   "all_valid_and_detected": true,
+   "max_proof_within_ceil_log2": true,
+   "share_without_specifications": 0.0294
+  }
+ },
+ "predictions": {
+  "P1 every proof has floor or ceil log2 k hashes and verifies; every change is detected": false,
+  "P2 the frontier: B 2 events, C 21, A every transfer before k": true,
+  "P3 from its frontier every decision of the suffix is judged as recorded": true,
+  "P4 A from its latest transfer only disagrees at every k": true,
+  "P5 kept bytes at k = 1,500: under 5 % of the prefix for B and C, over 25 % for A": false
+ }
+}

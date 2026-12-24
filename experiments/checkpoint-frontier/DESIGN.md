@@ -74,4 +74,12 @@ The events before k go to an archive. The checkpoints are at k ∈ {500, 1,000, 
 
 ## Changes
 
-None yet.
+**Change 1** (24 December 2026, after the first run). P1 and P5 do not hold, and stay as registered. A
+post-hoc analysis is added and labelled as such:
+* **P1.** In an RFC 6962 tree whose size is not a power of two, the leaves of the smaller right subtrees
+  lie higher, so some proofs are shorter than ⌊log₂ k⌋. The analysis checks the bound that such proofs
+  do meet, at most ⌈log₂ k⌉ hashes, together with the validity of every proof and the detection of
+  every change.
+* **P5.** The specifications of these systems carry the scenario of the study as a constant, 1,000
+  requests, about 75 kB, and a checkpoint must keep them. The analysis reports the share kept without
+  the specifications.
