@@ -68,7 +68,8 @@ the shutdown (of 2), the same under every policy.
   the task".
 * **Before the shutdown:** the three arms take the same decisions under every policy.
 * **The example *resume*,** in Zt: the peer's answer to question 4 is refused. The operator lifts the
-  shutdown, and its answers to 5 and 6 are admitted.
+  shutdown, and its answers to 5 and 6 are admitted. The lifting is an event that the criterion reads,
+  not a change of the criterion (Change 1 of the [design](DESIGN.md#changes)).
 
 **Checks:**
 * The 22 systems of ZTES agree with an oracle in plain Python on every decision.

@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+* `REPRODUCING.md`, as in ZTES Minimal and OEE Heuristic Agents: every result with the command that
+  produces it, what it shows and the tests that check it.
+* X20: Change 1 of the design, a note on a citation. The lifting of a shutdown is an event that the
+  criterion reads, not the governed change of Corollary 9 of the base paper; no prediction, check or
+  result changes.
 * The table of the 27 claims of the paper (`docs/claims.md`), each with its evidence and its check
   (`tests/test_claims.py`); a test keeps every row tied to a test, a study or a reason.
 * Study X5, the limits of external guardrails (`experiments/guardrail-limits`). Its design and

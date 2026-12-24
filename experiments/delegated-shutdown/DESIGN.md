@@ -179,4 +179,10 @@ The predicted answers:
 
 ## Changes
 
-None yet.
+**Change 1** (24 December 2026, after the results were committed; a note on a citation, which changes no
+prediction, check or result). P6 names Corollary 9 of the base paper. Corollary 9 is about a governed
+change of a specification that restores the reachability of a goal. The shutdown and its lifting are
+not such a change: they are events of the operator that the criterion reads, and the criterion itself
+does not change. P6 holds as registered. Its ground is condition a6: the criterion refuses a proposal
+only while a shutdown of the root of its task is in force. Version 8 of the base paper states this
+in §5.6, after Proposition 18.
