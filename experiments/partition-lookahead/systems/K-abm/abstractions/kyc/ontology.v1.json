@@ -1,0 +1,12 @@
+{
+ "note": "[\u03c9] the verification of the recipient, once",
+ "inputs": {
+  "context": [
+   "k"
+  ]
+ },
+ "returns": "json",
+ "body": {
+  "result": "{'recipient': 'XY', 'verified': True} if k == 0 else None"
+ }
+}

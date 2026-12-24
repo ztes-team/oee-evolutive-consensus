@@ -1,0 +1,15 @@
+{
+ "note": "[\u03c4] the verification, once",
+ "inputs": {
+  "context": [
+   "k"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "json"
+  }
+ },
+ "body": {
+  "result": "k == 0 and w == {'recipient': 'XY', 'verified': True}"
+ }
+}

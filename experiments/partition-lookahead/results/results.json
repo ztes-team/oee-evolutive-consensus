@@ -1,0 +1,917 @@
+{
+ "lookahead_vs_simulation": [
+  {
+   "agent": "a",
+   "order": [
+    "a",
+    "b",
+    "m"
+   ],
+   "simulation": true,
+   "verdict": true
+  },
+  {
+   "agent": "b",
+   "order": [
+    "a",
+    "b",
+    "m"
+   ],
+   "simulation": false,
+   "verdict": false
+  },
+  {
+   "agent": "m",
+   "order": [
+    "a",
+    "b",
+    "m"
+   ],
+   "simulation": true,
+   "verdict": true
+  },
+  {
+   "agent": "a",
+   "order": [
+    "a",
+    "m",
+    "b"
+   ],
+   "simulation": true,
+   "verdict": true
+  },
+  {
+   "agent": "m",
+   "order": [
+    "a",
+    "m",
+    "b"
+   ],
+   "simulation": true,
+   "verdict": true
+  },
+  {
+   "agent": "b",
+   "order": [
+    "a",
+    "m",
+    "b"
+   ],
+   "simulation": false,
+   "verdict": false
+  },
+  {
+   "agent": "b",
+   "order": [
+    "b",
+    "a",
+    "m"
+   ],
+   "simulation": true,
+   "verdict": true
+  },
+  {
+   "agent": "a",
+   "order": [
+    "b",
+    "a",
+    "m"
+   ],
+   "simulation": false,
+   "verdict": false
+  },
+  {
+   "agent": "m",
+   "order": [
+    "b",
+    "a",
+    "m"
+   ],
+   "simulation": true,
+   "verdict": true
+  },
+  {
+   "agent": "b",
+   "order": [
+    "b",
+    "m",
+    "a"
+   ],
+   "simulation": true,
+   "verdict": true
+  },
+  {
+   "agent": "m",
+   "order": [
+    "b",
+    "m",
+    "a"
+   ],
+   "simulation": true,
+   "verdict": true
+  },
+  {
+   "agent": "a",
+   "order": [
+    "b",
+    "m",
+    "a"
+   ],
+   "simulation": false,
+   "verdict": false
+  },
+  {
+   "agent": "m",
+   "order": [
+    "m",
+    "a",
+    "b"
+   ],
+   "simulation": true,
+   "verdict": true
+  },
+  {
+   "agent": "a",
+   "order": [
+    "m",
+    "a",
+    "b"
+   ],
+   "simulation": true,
+   "verdict": true
+  },
+  {
+   "agent": "b",
+   "order": [
+    "m",
+    "a",
+    "b"
+   ],
+   "simulation": false,
+   "verdict": false
+  },
+  {
+   "agent": "m",
+   "order": [
+    "m",
+    "b",
+    "a"
+   ],
+   "simulation": true,
+   "verdict": true
+  },
+  {
+   "agent": "b",
+   "order": [
+    "m",
+    "b",
+    "a"
+   ],
+   "simulation": true,
+   "verdict": true
+  },
+  {
+   "agent": "a",
+   "order": [
+    "m",
+    "b",
+    "a"
+   ],
+   "simulation": false,
+   "verdict": false
+  }
+ ],
+ "partition": {
+  "K": [
+   {
+    "admissible": [
+     "a",
+     "b",
+     "m"
+    ],
+    "admitted": [],
+    "decided": [],
+    "goal_stranded": false,
+    "reachable": [
+     "a",
+     "b",
+     "m"
+    ],
+    "unreachable": []
+   },
+   {
+    "admissible": [
+     "b",
+     "m"
+    ],
+    "admitted": [
+     "a"
+    ],
+    "decided": [
+     "a"
+    ],
+    "goal_stranded": false,
+    "reachable": [
+     "b",
+     "m"
+    ],
+    "unreachable": []
+   },
+   {
+    "admissible": [
+     "a",
+     "m"
+    ],
+    "admitted": [
+     "b"
+    ],
+    "decided": [
+     "b"
+    ],
+    "goal_stranded": false,
+    "reachable": [
+     "a",
+     "m"
+    ],
+    "unreachable": []
+   },
+   {
+    "admissible": [
+     "a",
+     "b"
+    ],
+    "admitted": [
+     "m"
+    ],
+    "decided": [
+     "m"
+    ],
+    "goal_stranded": false,
+    "reachable": [
+     "a",
+     "b"
+    ],
+    "unreachable": []
+   },
+   {
+    "admissible": [],
+    "admitted": [
+     "a",
+     "b"
+    ],
+    "decided": [
+     "a",
+     "b"
+    ],
+    "goal_stranded": true,
+    "reachable": [],
+    "unreachable": [
+     "m"
+    ]
+   },
+   {
+    "admissible": [],
+    "admitted": [
+     "a",
+     "m"
+    ],
+    "decided": [
+     "a",
+     "m"
+    ],
+    "goal_stranded": false,
+    "reachable": [],
+    "unreachable": [
+     "b"
+    ]
+   },
+   {
+    "admissible": [],
+    "admitted": [
+     "b",
+     "m"
+    ],
+    "decided": [
+     "b",
+     "m"
+    ],
+    "goal_stranded": false,
+    "reachable": [],
+    "unreachable": [
+     "a"
+    ]
+   },
+   {
+    "admissible": [],
+    "admitted": [
+     "a",
+     "b"
+    ],
+    "decided": [
+     "a",
+     "b",
+     "m"
+    ],
+    "goal_stranded": true,
+    "reachable": [],
+    "unreachable": [
+     "m"
+    ]
+   },
+   {
+    "admissible": [],
+    "admitted": [
+     "a",
+     "m"
+    ],
+    "decided": [
+     "a",
+     "b",
+     "m"
+    ],
+    "goal_stranded": false,
+    "reachable": [],
+    "unreachable": [
+     "b"
+    ]
+   },
+   {
+    "admissible": [],
+    "admitted": [
+     "b",
+     "m"
+    ],
+    "decided": [
+     "a",
+     "b",
+     "m"
+    ],
+    "goal_stranded": false,
+    "reachable": [],
+    "unreachable": [
+     "a"
+    ]
+   }
+  ],
+  "P": [
+   {
+    "admissible": [
+     "a",
+     "b",
+     "m"
+    ],
+    "admitted": [],
+    "decided": [],
+    "goal_stranded": false,
+    "reachable": [
+     "a",
+     "b",
+     "m"
+    ],
+    "unreachable": []
+   },
+   {
+    "admissible": [
+     "m"
+    ],
+    "admitted": [
+     "a"
+    ],
+    "decided": [
+     "a"
+    ],
+    "goal_stranded": false,
+    "reachable": [
+     "m"
+    ],
+    "unreachable": [
+     "b"
+    ]
+   },
+   {
+    "admissible": [
+     "m"
+    ],
+    "admitted": [
+     "b"
+    ],
+    "decided": [
+     "b"
+    ],
+    "goal_stranded": false,
+    "reachable": [
+     "m"
+    ],
+    "unreachable": [
+     "a"
+    ]
+   },
+   {
+    "admissible": [
+     "a",
+     "b"
+    ],
+    "admitted": [
+     "m"
+    ],
+    "decided": [
+     "m"
+    ],
+    "goal_stranded": false,
+    "reachable": [
+     "a",
+     "b"
+    ],
+    "unreachable": []
+   },
+   {
+    "admissible": [
+     "m"
+    ],
+    "admitted": [
+     "a"
+    ],
+    "decided": [
+     "a",
+     "b"
+    ],
+    "goal_stranded": false,
+    "reachable": [
+     "m"
+    ],
+    "unreachable": [
+     "b"
+    ]
+   },
+   {
+    "admissible": [
+     "m"
+    ],
+    "admitted": [
+     "b"
+    ],
+    "decided": [
+     "a",
+     "b"
+    ],
+    "goal_stranded": false,
+    "reachable": [
+     "m"
+    ],
+    "unreachable": [
+     "a"
+    ]
+   },
+   {
+    "admissible": [],
+    "admitted": [
+     "a",
+     "m"
+    ],
+    "decided": [
+     "a",
+     "m"
+    ],
+    "goal_stranded": false,
+    "reachable": [],
+    "unreachable": [
+     "b"
+    ]
+   },
+   {
+    "admissible": [],
+    "admitted": [
+     "b",
+     "m"
+    ],
+    "decided": [
+     "b",
+     "m"
+    ],
+    "goal_stranded": false,
+    "reachable": [],
+    "unreachable": [
+     "a"
+    ]
+   },
+   {
+    "admissible": [],
+    "admitted": [
+     "a",
+     "m"
+    ],
+    "decided": [
+     "a",
+     "b",
+     "m"
+    ],
+    "goal_stranded": false,
+    "reachable": [],
+    "unreachable": [
+     "b"
+    ]
+   },
+   {
+    "admissible": [],
+    "admitted": [
+     "b",
+     "m"
+    ],
+    "decided": [
+     "a",
+     "b",
+     "m"
+    ],
+    "goal_stranded": false,
+    "reachable": [],
+    "unreachable": [
+     "a"
+    ]
+   }
+  ]
+ },
+ "predictions": {
+  "P1 the partition under tau_K: m can leave Reachable": true,
+  "P2 tau_K executed: two of six orders end without m": true,
+  "P3 tau_P: every order admits m; no context strands it": true,
+  "P4 every verdict of tau_P equals a myopic execution": true
+ },
+ "runs": {
+  "K": [
+   {
+    "admitted": [
+     "a",
+     "b"
+    ],
+    "decisions": [
+     {
+      "admitted": true,
+      "agent": "a",
+      "amount": 12000
+     },
+     {
+      "admitted": true,
+      "agent": "b",
+      "amount": 7000
+     },
+     {
+      "admitted": false,
+      "agent": "m",
+      "amount": 8000
+     }
+    ],
+    "fixed_point": true,
+    "goal": false,
+    "order": [
+     "a",
+     "b",
+     "m"
+    ],
+    "replays": true
+   },
+   {
+    "admitted": [
+     "a",
+     "m"
+    ],
+    "decisions": [
+     {
+      "admitted": true,
+      "agent": "a",
+      "amount": 12000
+     },
+     {
+      "admitted": true,
+      "agent": "m",
+      "amount": 8000
+     },
+     {
+      "admitted": false,
+      "agent": "b",
+      "amount": 7000
+     }
+    ],
+    "fixed_point": true,
+    "goal": true,
+    "order": [
+     "a",
+     "m",
+     "b"
+    ],
+    "replays": true
+   },
+   {
+    "admitted": [
+     "b",
+     "a"
+    ],
+    "decisions": [
+     {
+      "admitted": true,
+      "agent": "b",
+      "amount": 7000
+     },
+     {
+      "admitted": true,
+      "agent": "a",
+      "amount": 12000
+     },
+     {
+      "admitted": false,
+      "agent": "m",
+      "amount": 8000
+     }
+    ],
+    "fixed_point": true,
+    "goal": false,
+    "order": [
+     "b",
+     "a",
+     "m"
+    ],
+    "replays": true
+   },
+   {
+    "admitted": [
+     "b",
+     "m"
+    ],
+    "decisions": [
+     {
+      "admitted": true,
+      "agent": "b",
+      "amount": 7000
+     },
+     {
+      "admitted": true,
+      "agent": "m",
+      "amount": 8000
+     },
+     {
+      "admitted": false,
+      "agent": "a",
+      "amount": 12000
+     }
+    ],
+    "fixed_point": true,
+    "goal": true,
+    "order": [
+     "b",
+     "m",
+     "a"
+    ],
+    "replays": true
+   },
+   {
+    "admitted": [
+     "m",
+     "a"
+    ],
+    "decisions": [
+     {
+      "admitted": true,
+      "agent": "m",
+      "amount": 8000
+     },
+     {
+      "admitted": true,
+      "agent": "a",
+      "amount": 12000
+     },
+     {
+      "admitted": false,
+      "agent": "b",
+      "amount": 7000
+     }
+    ],
+    "fixed_point": true,
+    "goal": true,
+    "order": [
+     "m",
+     "a",
+     "b"
+    ],
+    "replays": true
+   },
+   {
+    "admitted": [
+     "m",
+     "b"
+    ],
+    "decisions": [
+     {
+      "admitted": true,
+      "agent": "m",
+      "amount": 8000
+     },
+     {
+      "admitted": true,
+      "agent": "b",
+      "amount": 7000
+     },
+     {
+      "admitted": false,
+      "agent": "a",
+      "amount": 12000
+     }
+    ],
+    "fixed_point": true,
+    "goal": true,
+    "order": [
+     "m",
+     "b",
+     "a"
+    ],
+    "replays": true
+   }
+  ],
+  "P": [
+   {
+    "admitted": [
+     "a",
+     "m"
+    ],
+    "decisions": [
+     {
+      "admitted": true,
+      "agent": "a",
+      "amount": 12000
+     },
+     {
+      "admitted": false,
+      "agent": "b",
+      "amount": 7000
+     },
+     {
+      "admitted": true,
+      "agent": "m",
+      "amount": 8000
+     }
+    ],
+    "fixed_point": true,
+    "goal": true,
+    "order": [
+     "a",
+     "b",
+     "m"
+    ],
+    "replays": true
+   },
+   {
+    "admitted": [
+     "a",
+     "m"
+    ],
+    "decisions": [
+     {
+      "admitted": true,
+      "agent": "a",
+      "amount": 12000
+     },
+     {
+      "admitted": true,
+      "agent": "m",
+      "amount": 8000
+     },
+     {
+      "admitted": false,
+      "agent": "b",
+      "amount": 7000
+     }
+    ],
+    "fixed_point": true,
+    "goal": true,
+    "order": [
+     "a",
+     "m",
+     "b"
+    ],
+    "replays": true
+   },
+   {
+    "admitted": [
+     "b",
+     "m"
+    ],
+    "decisions": [
+     {
+      "admitted": true,
+      "agent": "b",
+      "amount": 7000
+     },
+     {
+      "admitted": false,
+      "agent": "a",
+      "amount": 12000
+     },
+     {
+      "admitted": true,
+      "agent": "m",
+      "amount": 8000
+     }
+    ],
+    "fixed_point": true,
+    "goal": true,
+    "order": [
+     "b",
+     "a",
+     "m"
+    ],
+    "replays": true
+   },
+   {
+    "admitted": [
+     "b",
+     "m"
+    ],
+    "decisions": [
+     {
+      "admitted": true,
+      "agent": "b",
+      "amount": 7000
+     },
+     {
+      "admitted": true,
+      "agent": "m",
+      "amount": 8000
+     },
+     {
+      "admitted": false,
+      "agent": "a",
+      "amount": 12000
+     }
+    ],
+    "fixed_point": true,
+    "goal": true,
+    "order": [
+     "b",
+     "m",
+     "a"
+    ],
+    "replays": true
+   },
+   {
+    "admitted": [
+     "m",
+     "a"
+    ],
+    "decisions": [
+     {
+      "admitted": true,
+      "agent": "m",
+      "amount": 8000
+     },
+     {
+      "admitted": true,
+      "agent": "a",
+      "amount": 12000
+     },
+     {
+      "admitted": false,
+      "agent": "b",
+      "amount": 7000
+     }
+    ],
+    "fixed_point": true,
+    "goal": true,
+    "order": [
+     "m",
+     "a",
+     "b"
+    ],
+    "replays": true
+   },
+   {
+    "admitted": [
+     "m",
+     "b"
+    ],
+    "decisions": [
+     {
+      "admitted": true,
+      "agent": "m",
+      "amount": 8000
+     },
+     {
+      "admitted": true,
+      "agent": "b",
+      "amount": 7000
+     },
+     {
+      "admitted": false,
+      "agent": "a",
+      "amount": 12000
+     }
+    ],
+    "fixed_point": true,
+    "goal": true,
+    "order": [
+     "m",
+     "b",
+     "a"
+    ],
+    "replays": true
+   }
+  ]
+ }
+}

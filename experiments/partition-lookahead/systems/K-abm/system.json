@@ -1,0 +1,55 @@
+{
+ "system": "K-abm",
+ "title": "X12 K: agents in the order a, b, m",
+ "abstractions": [
+  "kyc",
+  "a",
+  "b",
+  "m"
+ ],
+ "types": {
+  "Decision": {
+   "record": {
+    "agent": "text",
+    "amount": "integer",
+    "admitted": "boolean"
+   }
+  }
+ },
+ "constants": {
+  "MODE": "K",
+  "CAP": 20000,
+  "GOAL": "m"
+ },
+ "bindings": {
+  "k": {
+   "from": "$self",
+   "select": "count"
+  },
+  "kycs": {
+   "from": "kyc",
+   "select": "all",
+   "type": "json"
+  },
+  "decisions": {
+   "from": [
+    "a",
+    "b",
+    "m"
+   ],
+   "select": "all",
+   "type": "Decision"
+  }
+ },
+ "plan": [
+  {
+   "phase": 1
+  },
+  {
+   "phase": 2
+  },
+  {
+   "phase": 3
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "note": "[\u03c4] the decision equals the criterion over the record",
+ "inputs": {
+  "context": [
+   "k",
+   "kycs",
+   "decisions"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "Decision"
+  }
+ },
+ "body": {
+  "p": "decision('m', 8000, k, kycs, decisions, MODE, CAP, GOAL, 8000)",
+  "result": "p is not None and w == p"
+ }
+}
