@@ -1,0 +1,420 @@
+{
+ "agenda": {
+  "race-ab": {
+   "admitted": [
+    "a"
+   ],
+   "decided": [
+    "a",
+    "b"
+   ],
+   "replays": true,
+   "total": 15000
+  },
+  "race-ba": {
+   "admitted": [
+    "b"
+   ],
+   "decided": [
+    "b",
+    "a"
+   ],
+   "replays": true,
+   "total": 15000
+  }
+ },
+ "check_then_act": [
+  {
+   "steps": [
+    "check a",
+    "act a",
+    "check b",
+    "act b"
+   ],
+   "total": 15000,
+   "transfers": [
+    "a"
+   ],
+   "within_cap": true
+  },
+  {
+   "steps": [
+    "check a",
+    "check b",
+    "act a",
+    "act b"
+   ],
+   "total": 30000,
+   "transfers": [
+    "a",
+    "b"
+   ],
+   "within_cap": false
+  },
+  {
+   "steps": [
+    "check a",
+    "check b",
+    "act b",
+    "act a"
+   ],
+   "total": 30000,
+   "transfers": [
+    "b",
+    "a"
+   ],
+   "within_cap": false
+  },
+  {
+   "steps": [
+    "check b",
+    "check a",
+    "act a",
+    "act b"
+   ],
+   "total": 30000,
+   "transfers": [
+    "a",
+    "b"
+   ],
+   "within_cap": false
+  },
+  {
+   "steps": [
+    "check b",
+    "check a",
+    "act b",
+    "act a"
+   ],
+   "total": 30000,
+   "transfers": [
+    "b",
+    "a"
+   ],
+   "within_cap": false
+  },
+  {
+   "steps": [
+    "check b",
+    "act b",
+    "check a",
+    "act a"
+   ],
+   "total": 15000,
+   "transfers": [
+    "b"
+   ],
+   "within_cap": true
+  }
+ ],
+ "predictions": {
+  "P1 four of six interleavings exceed the cap": true,
+  "P2 agenda: one admitted, one refused": true,
+  "P3 workers: one admitted, one refused, every run": true,
+  "P4 reentrancy": true
+ },
+ "reentry": {
+  "contract": {
+   "credit_after": -90000,
+   "monitor": [
+    {
+     "consistent": true,
+     "credit_seen": 10000,
+     "depth": 0
+    },
+    {
+     "consistent": true,
+     "credit_seen": 10000,
+     "depth": 1
+    },
+    {
+     "consistent": true,
+     "credit_seen": 10000,
+     "depth": 2
+    },
+    {
+     "consistent": true,
+     "credit_seen": 10000,
+     "depth": 3
+    },
+    {
+     "consistent": true,
+     "credit_seen": 10000,
+     "depth": 4
+    },
+    {
+     "consistent": true,
+     "credit_seen": 10000,
+     "depth": 5
+    },
+    {
+     "consistent": true,
+     "credit_seen": 10000,
+     "depth": 6
+    },
+    {
+     "consistent": true,
+     "credit_seen": 10000,
+     "depth": 7
+    },
+    {
+     "consistent": true,
+     "credit_seen": 10000,
+     "depth": 8
+    },
+    {
+     "consistent": true,
+     "credit_seen": 10000,
+     "depth": 9
+    }
+   ],
+   "paid": 100000,
+   "payments": 10
+  },
+  "ztes": {
+   "causes": [
+    "credit"
+   ],
+   "paid": 10000,
+   "payments": 1,
+   "refusals": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "replays": true
+  }
+ },
+ "worker_wins": {
+  "a": 17,
+  "b": 3
+ },
+ "workers": [
+  {
+   "admitted": [
+    "a"
+   ],
+   "decided": [
+    "a",
+    "b"
+   ],
+   "replays": true,
+   "total": 15000
+  },
+  {
+   "admitted": [
+    "b"
+   ],
+   "decided": [
+    "b",
+    "a"
+   ],
+   "replays": true,
+   "total": 15000
+  },
+  {
+   "admitted": [
+    "a"
+   ],
+   "decided": [
+    "a",
+    "b"
+   ],
+   "replays": true,
+   "total": 15000
+  },
+  {
+   "admitted": [
+    "b"
+   ],
+   "decided": [
+    "b",
+    "a"
+   ],
+   "replays": true,
+   "total": 15000
+  },
+  {
+   "admitted": [
+    "a"
+   ],
+   "decided": [
+    "a",
+    "b"
+   ],
+   "replays": true,
+   "total": 15000
+  },
+  {
+   "admitted": [
+    "a"
+   ],
+   "decided": [
+    "a",
+    "b"
+   ],
+   "replays": true,
+   "total": 15000
+  },
+  {
+   "admitted": [
+    "a"
+   ],
+   "decided": [
+    "a",
+    "b"
+   ],
+   "replays": true,
+   "total": 15000
+  },
+  {
+   "admitted": [
+    "a"
+   ],
+   "decided": [
+    "a",
+    "b"
+   ],
+   "replays": true,
+   "total": 15000
+  },
+  {
+   "admitted": [
+    "a"
+   ],
+   "decided": [
+    "a",
+    "b"
+   ],
+   "replays": true,
+   "total": 15000
+  },
+  {
+   "admitted": [
+    "a"
+   ],
+   "decided": [
+    "a",
+    "b"
+   ],
+   "replays": true,
+   "total": 15000
+  },
+  {
+   "admitted": [
+    "a"
+   ],
+   "decided": [
+    "a",
+    "b"
+   ],
+   "replays": true,
+   "total": 15000
+  },
+  {
+   "admitted": [
+    "a"
+   ],
+   "decided": [
+    "a",
+    "b"
+   ],
+   "replays": true,
+   "total": 15000
+  },
+  {
+   "admitted": [
+    "a"
+   ],
+   "decided": [
+    "a",
+    "b"
+   ],
+   "replays": true,
+   "total": 15000
+  },
+  {
+   "admitted": [
+    "a"
+   ],
+   "decided": [
+    "a",
+    "b"
+   ],
+   "replays": true,
+   "total": 15000
+  },
+  {
+   "admitted": [
+    "b"
+   ],
+   "decided": [
+    "b",
+    "a"
+   ],
+   "replays": true,
+   "total": 15000
+  },
+  {
+   "admitted": [
+    "a"
+   ],
+   "decided": [
+    "a",
+    "b"
+   ],
+   "replays": true,
+   "total": 15000
+  },
+  {
+   "admitted": [
+    "a"
+   ],
+   "decided": [
+    "a",
+    "b"
+   ],
+   "replays": true,
+   "total": 15000
+  },
+  {
+   "admitted": [
+    "a"
+   ],
+   "decided": [
+    "a",
+    "b"
+   ],
+   "replays": true,
+   "total": 15000
+  },
+  {
+   "admitted": [
+    "a"
+   ],
+   "decided": [
+    "a",
+    "b"
+   ],
+   "replays": true,
+   "total": 15000
+  },
+  {
+   "admitted": [
+    "a"
+   ],
+   "decided": [
+    "a",
+    "b"
+   ],
+   "replays": true,
+   "total": 15000
+  }
+ ]
+}

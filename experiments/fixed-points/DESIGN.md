@@ -64,5 +64,12 @@ run over the record:
 
 ## Changes
 
-None yet. Any change after registration is recorded here with its date and reason, before the run
-it affects.
+No change of the design.
+
+**A note on the runs (24 December 2026).** After the first run, the `--check` of the driver was
+corrected: it had compared the outcomes of the workers, which depend on a race. The study was then
+run again.
+* The agenda results of the two runs are identical.
+* The workers ended in {a, c} 13 times and in {b, c} 7 times in the first run, and 10 and 10 in the
+  second, which is stored.
+* P5 holds in both runs.

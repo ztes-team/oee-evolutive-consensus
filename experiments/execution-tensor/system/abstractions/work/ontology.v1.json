@@ -1,0 +1,6 @@
+{
+  "note": "[ω] the next work item, while fewer than P follow the last audit",
+  "inputs": {"context": ["n_work", "audits", "n_rule"]},
+  "returns": "Work",
+  "body": {"result": "{'k': n_work, 'tag': TAG} if may_work(n_work, audits, n_rule, P, SWITCH, LIMIT) else None"}
+}

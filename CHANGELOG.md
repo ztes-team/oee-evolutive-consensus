@@ -13,7 +13,20 @@
     `--check` and `--write`), the results and the records of Z, and `tests/test_guardrail_limits.py`.
   * The records are archived with the order of their keys kept: in ZTES Minimal 0.1.5 the order of
     the expressions of a body is part of its meaning but not of its address.
-* The planned studies X6–X8 (`experiments/README.md`).
+* Studies X6, X7 and X8. Their designs were registered on 24 December 2026 and run the same day;
+  every prediction holds.
+  * X6, `experiments/security-interleavings`: a race of two agents over every interleaving of check
+    and action, by the agenda and by 20 runs of parallel workers, and reentrancy of the DAO kind.
+  * X7, `experiments/fixed-points`: a criterion with a cumulative cap and a monotone control under
+    every order of the scheduler and by parallel workers, beside the set operator of Corollary 1.
+  * X8, `experiments/execution-tensor`: a metronome with a governed change of rhythm. It covers two
+    readings of Definition C.2 against Lemma C.1, the continuous spectrum, the correlation between
+    levels, phase coherence across the change, Parseval and the inverse, forensic queries, and five
+    figures (`plot.py`).
+  * `experiments/agents.py` holds the systems shared by X6 and X7; `tests/studies.py` loads the
+    driver of a study.
+* Conditions U3 (the coordinates of Definition C.2) and U4 (the spectrum and the record, OP8), from
+  X8.
 * The conditions (`docs/conditions.md`, `scripts/conditions.py`, `tests/test_conditions.py`): the ranks
   of Lemma 1 under the standard coding, and a criterion with a cumulative cap in Corollary 1.
 * The implementation contract of §9.1 mapped to ZTES Minimal 0.1.5 (`docs/contract.md`).

@@ -1,9 +1,9 @@
 # Conditions
 
-Two results of the paper hold under a condition narrower than the one stated. This page computes
-each case and says what still holds. The computations are in
+Four results of the paper hold under a condition narrower than the one stated. This page computes or
+executes each case and says what still holds. The computations of U1 and U2 are in
 [`scripts/conditions.py`](../scripts/conditions.py), plain Python, and `tests/test_conditions.py`
-checks that the tables below are their output.
+checks that their tables below are its output; U3 and U4 are results of study X8.
 
 ```bash
 python scripts/conditions.py
@@ -86,5 +86,30 @@ its fixed point is 12,000, 9,000 and 8,000, a total of 29,000, above the cap.
 * **The set operator.** It is not monotone here: F_τ(∅) is not contained in F_τ({12,000}). Its fixed
   point admits candidates that are admissible one by one but not together.
 
-For monotone criteria, as §8.4 requires, neither case arises. Study X7 (planned) executes both readings
-on systems of the substrate.
+For monotone criteria, as §8.4 requires, neither case arises.
+
+**Executed:** [study X7](../experiments/fixed-points/README.md) runs both readings on ZTES.
+* The cap reaches {12,000, 8,000} or {9,000, 8,000} according to whether 12,000 is judged before
+  9,000, in 3 of the 6 orders each, and in 20 runs by parallel workers.
+* A monotone control reaches one outcome through six different histories.
+
+## U3. The coordinates of the execution tensor (Definition C.2, Lemma C.1)
+
+Definition C.2 lets an event inherit its position at another level through its predecessors at that
+level. It does not say what an event inherits at a level that has no event yet.
+[Study X8](../experiments/execution-tensor/README.md) registered two readings:
+* **Counting the events of each level so far.** This reading is injective on every record, because
+  the coordinates sum to the position, and Lemma C.1 holds.
+* **The position of the latest event of each level, 0 if there is none,** in the range {0, …, n−1} of
+  the definition. On the executed record of 217 events, two pairs share a coordinate: the first
+  event of a level and the event before it. Lemma C.1 fails.
+
+The lemma needs the first reading, or a value outside {0, …, n−1} for a level without predecessors.
+
+## U4. The spectrum and the record (OP8)
+
+OP8 conjectures that the map from a record to its spectrum is injective, because the coordinates are
+unique. In [study X8](../experiments/execution-tensor/README.md), two records that differ only in
+payloads have the same coordinates and the same spectra. The spectrum is a faithful image of the
+coordinates, since Parseval holds and the inverse is exact. It is not an image of the record. A
+bijection between the record and its spectral representation needs the payloads beside the spectrum.

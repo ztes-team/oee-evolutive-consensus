@@ -1,0 +1,6 @@
+{
+  "note": "[ω] an audit, as soon as exactly P work items follow the last one",
+  "inputs": {"context": ["n_work", "audits"]},
+  "returns": "Audit",
+  "body": {"result": "{'after': n_work} if since(n_work, audits) == P else None"}
+}

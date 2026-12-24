@@ -1,0 +1,8 @@
+{
+  "note": "[τ] the authority over the rhythm: once, after the SWITCH-th audit, carrying exactly the four specifications with P = 5",
+  "inputs": {"context": ["audits", "n_rule"], "candidate": {"name": "w", "type": "Rule"}},
+  "body": {
+    "carried": "[[s['abstraction'], s['role'], s['version']] for s in w['specifications']]",
+    "result": "len(audits) == SWITCH and n_rule == 0 and w['P'] == 5 and carried == [['work', 'criterion', 2], ['work', 'ontology', 2], ['audit', 'criterion', 2], ['audit', 'ontology', 2]] and all(s['constants']['P'] == 5 for s in w['specifications'])"
+  }
+}

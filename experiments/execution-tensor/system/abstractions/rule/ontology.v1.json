@@ -1,0 +1,7 @@
+{
+  "note": "[ω] the governed change of the rhythm, once the SWITCH-th audit is recorded: P = 5, carried in version 2 of the specifications of work and audit (R1)",
+  "constants": {"NEW": {"$specifications": ["work/criterion.v2", "work/ontology.v2", "audit/criterion.v2", "audit/ontology.v2"]}},
+  "inputs": {"context": ["audits", "n_rule"]},
+  "returns": "Rule",
+  "body": {"result": "{'P': 5, 'specifications': NEW} if len(audits) == SWITCH and n_rule == 0 else None"}
+}

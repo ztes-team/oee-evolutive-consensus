@@ -1,0 +1,20 @@
+{
+  "note": "[τ] a work item, numbered in order, while fewer than P follow the last audit; v2, carried by rule: P = 5",
+  "constants": {
+    "P": 5
+  },
+  "inputs": {
+    "context": [
+      "n_work",
+      "audits",
+      "n_rule"
+    ],
+    "candidate": {
+      "name": "w",
+      "type": "Work"
+    }
+  },
+  "body": {
+    "result": "may_work(n_work, audits, n_rule, P, SWITCH, LIMIT) and w == {'k': n_work, 'tag': TAG}"
+  }
+}

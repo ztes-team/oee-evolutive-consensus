@@ -1,0 +1,5 @@
+{
+  "note": "[τ] an audit after exactly P work items",
+  "inputs": {"context": ["n_work", "audits"], "candidate": {"name": "w", "type": "Audit"}},
+  "body": {"result": "since(n_work, audits) == P and w == {'after': n_work}"}
+}

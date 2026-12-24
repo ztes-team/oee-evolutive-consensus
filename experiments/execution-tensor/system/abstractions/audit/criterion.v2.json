@@ -1,0 +1,19 @@
+{
+  "note": "[τ] an audit after exactly P work items; v2, carried by rule: P = 5",
+  "constants": {
+    "P": 5
+  },
+  "inputs": {
+    "context": [
+      "n_work",
+      "audits"
+    ],
+    "candidate": {
+      "name": "w",
+      "type": "Audit"
+    }
+  },
+  "body": {
+    "result": "since(n_work, audits) == P and w == {'after': n_work}"
+  }
+}

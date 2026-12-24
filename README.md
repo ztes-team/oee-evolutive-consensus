@@ -20,8 +20,9 @@ release.
 | What would you like to do? | Where to start |
 |---|---|
 | See which claim of the paper is executed, and how | [The claims and their evidence](docs/claims.md) |
-| See where external guardrails err, and where admission in ZTES does not | [Study X5: results](experiments/guardrail-limits/README.md) |
-| See the studies planned next | [Studies](experiments/README.md) |
+| See where external guardrails err, and where admission in ZTES does not | [Study X5](experiments/guardrail-limits/README.md) |
+| See the spectrum of a record and its continuous representations | [Study X8](experiments/execution-tensor/README.md) |
+| See the four registered studies, X5–X8 | [Studies](experiments/README.md) |
 | See where a result holds under a narrower condition | [Conditions](docs/conditions.md) |
 | See the systems that the checks run | [Systems](examples/README.md) |
 | See how ZTES implements the contract of §9.1 | [The implementation contract](docs/contract.md) |
@@ -32,28 +33,44 @@ release.
 ## The claims in brief
 
 The [table](docs/claims.md) lists 27 claims of the paper; a claim may appear under more than one
-heading below.
+heading below. Every prediction of the four registered studies, written down before their first run,
+holds.
 
-* **14 have evidence in existing systems**, copied here and checked by the tests:
+* **14 have evidence in existing systems,** copied here and checked by the tests:
   * equal payloads with different grounds (`payment`);
   * a composite criterion with compensation and a governed change (`agent`);
   * k-SAT as evolutive consensus and as a recorded refutation (`ksat`);
   * replay of every prefix, and the eight defective mechanisms that replay finds;
-  * a governed number-theoretic transform (`goldbach-governed-convolution`).
-* **7 are covered by study X5.** It compares four external guardrails of increasing access with
-  admission in ZTES on five scenarios of the paper's transfer agent. Every prediction, registered
-  before the first run, holds:
-  * reading the history prevents fragmentation;
-  * reading the coordinates settles the distinctions of Lemma 2;
-  * only a criterion that is part of the record follows a change of policy and replays after it.
-* **7 are covered by the planned studies X6–X8:** security under interleavings, fixed points and
-  fair orders, and the execution tensor with its forensic queries.
-* **2 hold under a narrower condition:**
+  * a governed number-theoretic transform.
+* **7 by [X5](experiments/guardrail-limits/README.md), the limits of external guardrails.**
+  * Reading the history prevents fragmentation.
+  * Reading the coordinates settles the distinctions of Lemma 2.
+  * Only a criterion that is part of the record follows a change of policy and replays after it.
+* **2 by [X6](experiments/security-interleavings/README.md), security under interleavings.**
+  * Check-then-act exceeds the cap in 4 of 6 interleavings, and a contract that pays before it
+    debits pays ten times.
+  * ZTES does neither, by its agenda and in 20 runs by parallel workers.
+* **2 by [X7](experiments/fixed-points/README.md), fixed points and fair orders.** A cap reaches one
+  of two incomparable fixed points depending on the order, while a monotone control reaches one
+  outcome through six histories.
+* **4 by [X8](experiments/execution-tensor/README.md), the execution tensor and its continuous
+  representations:**
+  * the spectrum of a governed rhythm;
+  * levels in antiphase;
+  * phase coherence that jumps at the first consequence of a governed change;
+  * forensic queries in logarithmic comparisons.
+* **3 hold under a narrower condition,** and a fourth concerns OP8 ([Conditions](docs/conditions.md)):
   * the ranks of Lemma 1 under the standard coding;
-  * a criterion with a cumulative cap in Corollary 1.
+  * a cumulative cap in Corollary 1;
+  * one of two readings of Definition C.2;
+  * the spectrum, which is injective on the coordinates of a record, not on the record.
+* **2 are out of scope:** the survey and the open problems OP1–OP7.
 
-  [Conditions](docs/conditions.md) computes both and says what still holds.
-* **2 are out of scope:** the survey and the open problems.
+![The rhythm of a governed record as a continuous spectrum (study X8)](experiments/execution-tensor/figures/spectrum.png)
+
+*Study X8: every admission leaves an imprint of modulus 1, and their sum over a window is a continuous
+function of frequency. Before a governed change the audits of the record come every 9 events, after
+it every 6, and the spectrum shows each rhythm as a comb of peaks.*
 
 ## Run it
 
@@ -62,6 +79,7 @@ pip install -r requirements.txt          # Python 3.12 or later; installs ZTES M
 python -m pytest -q                      # the copies, the claims, the conditions, the documentation (under a minute)
 python scripts/conditions.py             # the tables of the conditions
 python experiments/guardrail-limits/run.py --check   # study X5 computed again and compared (under a second)
+python experiments/execution-tensor/run.py --check    # and so for X6 (security-interleavings), X7 (fixed-points), X8
 python -m ztes run examples/ksat/random20
 ```
 
@@ -70,7 +88,7 @@ python -m ztes run examples/ksat/random20
 | Path | Contents |
 |---|---|
 | [`docs/`](docs/claims.md) | the table of claims, the conditions, the implementation contract |
-| [`experiments/`](experiments/README.md) | the studies: X5 with its design, systems, driver and results; X6–X8 planned |
+| [`experiments/`](experiments/README.md) | the four registered studies X5–X8, each with its design, systems, driver and results; `agents.py`, the systems shared by X6 and X7 |
 | [`examples/`](examples/README.md) | systems copied unchanged from ZTES Minimal 0.1.5 and OEE Heuristic Agents 1.1.0, with their digests |
 | `scripts/conditions.py` | the computations behind the conditions |
 | `tests/` | the copies match their digests and replay; every check of the table; the conditions; the documentation |

@@ -1,0 +1,550 @@
+{
+ "agenda": {
+  "K": [
+   {
+    "admitted": [
+     "a",
+     "c"
+    ],
+    "decided": [
+     "a",
+     "b",
+     "c"
+    ],
+    "events": 13,
+    "events_after_one_more_phase_3": 13,
+    "order": [
+     "a",
+     "b",
+     "c"
+    ],
+    "replays": true,
+    "total": 20000
+   },
+   {
+    "admitted": [
+     "a",
+     "c"
+    ],
+    "decided": [
+     "a",
+     "c",
+     "b"
+    ],
+    "events": 13,
+    "events_after_one_more_phase_3": 13,
+    "order": [
+     "a",
+     "c",
+     "b"
+    ],
+    "replays": true,
+    "total": 20000
+   },
+   {
+    "admitted": [
+     "b",
+     "c"
+    ],
+    "decided": [
+     "b",
+     "a",
+     "c"
+    ],
+    "events": 13,
+    "events_after_one_more_phase_3": 13,
+    "order": [
+     "b",
+     "a",
+     "c"
+    ],
+    "replays": true,
+    "total": 17000
+   },
+   {
+    "admitted": [
+     "b",
+     "c"
+    ],
+    "decided": [
+     "b",
+     "c",
+     "a"
+    ],
+    "events": 13,
+    "events_after_one_more_phase_3": 13,
+    "order": [
+     "b",
+     "c",
+     "a"
+    ],
+    "replays": true,
+    "total": 17000
+   },
+   {
+    "admitted": [
+     "a",
+     "c"
+    ],
+    "decided": [
+     "c",
+     "a",
+     "b"
+    ],
+    "events": 13,
+    "events_after_one_more_phase_3": 13,
+    "order": [
+     "c",
+     "a",
+     "b"
+    ],
+    "replays": true,
+    "total": 20000
+   },
+   {
+    "admitted": [
+     "b",
+     "c"
+    ],
+    "decided": [
+     "c",
+     "b",
+     "a"
+    ],
+    "events": 13,
+    "events_after_one_more_phase_3": 13,
+    "order": [
+     "c",
+     "b",
+     "a"
+    ],
+    "replays": true,
+    "total": 17000
+   }
+  ],
+  "M": [
+   {
+    "admitted": [
+     "a",
+     "b",
+     "c"
+    ],
+    "decided": [
+     "a",
+     "b",
+     "c"
+    ],
+    "events": 13,
+    "events_after_one_more_phase_3": 13,
+    "order": [
+     "a",
+     "b",
+     "c"
+    ],
+    "replays": true,
+    "total": 29000
+   },
+   {
+    "admitted": [
+     "a",
+     "b",
+     "c"
+    ],
+    "decided": [
+     "a",
+     "c",
+     "b"
+    ],
+    "events": 13,
+    "events_after_one_more_phase_3": 13,
+    "order": [
+     "a",
+     "c",
+     "b"
+    ],
+    "replays": true,
+    "total": 29000
+   },
+   {
+    "admitted": [
+     "a",
+     "b",
+     "c"
+    ],
+    "decided": [
+     "b",
+     "a",
+     "c"
+    ],
+    "events": 13,
+    "events_after_one_more_phase_3": 13,
+    "order": [
+     "b",
+     "a",
+     "c"
+    ],
+    "replays": true,
+    "total": 29000
+   },
+   {
+    "admitted": [
+     "a",
+     "b",
+     "c"
+    ],
+    "decided": [
+     "b",
+     "c",
+     "a"
+    ],
+    "events": 13,
+    "events_after_one_more_phase_3": 13,
+    "order": [
+     "b",
+     "c",
+     "a"
+    ],
+    "replays": true,
+    "total": 29000
+   },
+   {
+    "admitted": [
+     "a",
+     "b",
+     "c"
+    ],
+    "decided": [
+     "c",
+     "a",
+     "b"
+    ],
+    "events": 13,
+    "events_after_one_more_phase_3": 13,
+    "order": [
+     "c",
+     "a",
+     "b"
+    ],
+    "replays": true,
+    "total": 29000
+   },
+   {
+    "admitted": [
+     "a",
+     "b",
+     "c"
+    ],
+    "decided": [
+     "c",
+     "b",
+     "a"
+    ],
+    "events": 13,
+    "events_after_one_more_phase_3": 13,
+    "order": [
+     "c",
+     "b",
+     "a"
+    ],
+    "replays": true,
+    "total": 29000
+   }
+  ]
+ },
+ "predictions": {
+  "P1 every order of system.json is the order of judgment": true,
+  "P1 the end follows the order of a and b": true,
+  "P1 two ends, three orders each": true,
+  "P1 within the cap, replays": true,
+  "P2 one outcome, six records": true,
+  "P3 every end is a fixed point": true,
+  "P4 set operator": true,
+  "P5 workers end in one of the two sets": true
+ },
+ "set_operator": {
+  "K": {
+   "admitted": [
+    "a",
+    "b",
+    "c"
+   ],
+   "total": 29000
+  },
+  "M": {
+   "admitted": [
+    "a",
+    "b",
+    "c"
+   ],
+   "total": 29000
+  }
+ },
+ "worker_frequencies": {
+  "a,c": 10,
+  "b,c": 10
+ },
+ "workers": {
+  "K": [
+   {
+    "admitted": [
+     "b",
+     "c"
+    ],
+    "decided": [
+     "c",
+     "b",
+     "a"
+    ],
+    "replays": true,
+    "total": 17000
+   },
+   {
+    "admitted": [
+     "b",
+     "c"
+    ],
+    "decided": [
+     "b",
+     "a",
+     "c"
+    ],
+    "replays": true,
+    "total": 17000
+   },
+   {
+    "admitted": [
+     "a",
+     "c"
+    ],
+    "decided": [
+     "a",
+     "b",
+     "c"
+    ],
+    "replays": true,
+    "total": 20000
+   },
+   {
+    "admitted": [
+     "a",
+     "c"
+    ],
+    "decided": [
+     "a",
+     "c",
+     "b"
+    ],
+    "replays": true,
+    "total": 20000
+   },
+   {
+    "admitted": [
+     "b",
+     "c"
+    ],
+    "decided": [
+     "b",
+     "a",
+     "c"
+    ],
+    "replays": true,
+    "total": 17000
+   },
+   {
+    "admitted": [
+     "b",
+     "c"
+    ],
+    "decided": [
+     "b",
+     "a",
+     "c"
+    ],
+    "replays": true,
+    "total": 17000
+   },
+   {
+    "admitted": [
+     "a",
+     "c"
+    ],
+    "decided": [
+     "a",
+     "b",
+     "c"
+    ],
+    "replays": true,
+    "total": 20000
+   },
+   {
+    "admitted": [
+     "b",
+     "c"
+    ],
+    "decided": [
+     "b",
+     "c",
+     "a"
+    ],
+    "replays": true,
+    "total": 17000
+   },
+   {
+    "admitted": [
+     "a",
+     "c"
+    ],
+    "decided": [
+     "c",
+     "a",
+     "b"
+    ],
+    "replays": true,
+    "total": 20000
+   },
+   {
+    "admitted": [
+     "b",
+     "c"
+    ],
+    "decided": [
+     "b",
+     "a",
+     "c"
+    ],
+    "replays": true,
+    "total": 17000
+   },
+   {
+    "admitted": [
+     "a",
+     "c"
+    ],
+    "decided": [
+     "c",
+     "a",
+     "b"
+    ],
+    "replays": true,
+    "total": 20000
+   },
+   {
+    "admitted": [
+     "a",
+     "c"
+    ],
+    "decided": [
+     "a",
+     "c",
+     "b"
+    ],
+    "replays": true,
+    "total": 20000
+   },
+   {
+    "admitted": [
+     "b",
+     "c"
+    ],
+    "decided": [
+     "b",
+     "c",
+     "a"
+    ],
+    "replays": true,
+    "total": 17000
+   },
+   {
+    "admitted": [
+     "a",
+     "c"
+    ],
+    "decided": [
+     "a",
+     "b",
+     "c"
+    ],
+    "replays": true,
+    "total": 20000
+   },
+   {
+    "admitted": [
+     "b",
+     "c"
+    ],
+    "decided": [
+     "b",
+     "c",
+     "a"
+    ],
+    "replays": true,
+    "total": 17000
+   },
+   {
+    "admitted": [
+     "b",
+     "c"
+    ],
+    "decided": [
+     "b",
+     "a",
+     "c"
+    ],
+    "replays": true,
+    "total": 17000
+   },
+   {
+    "admitted": [
+     "b",
+     "c"
+    ],
+    "decided": [
+     "b",
+     "a",
+     "c"
+    ],
+    "replays": true,
+    "total": 17000
+   },
+   {
+    "admitted": [
+     "a",
+     "c"
+    ],
+    "decided": [
+     "a",
+     "b",
+     "c"
+    ],
+    "replays": true,
+    "total": 20000
+   },
+   {
+    "admitted": [
+     "a",
+     "c"
+    ],
+    "decided": [
+     "a",
+     "b",
+     "c"
+    ],
+    "replays": true,
+    "total": 20000
+   },
+   {
+    "admitted": [
+     "a",
+     "c"
+    ],
+    "decided": [
+     "a",
+     "c",
+     "b"
+    ],
+    "replays": true,
+    "total": 20000
+   }
+  ]
+ }
+}

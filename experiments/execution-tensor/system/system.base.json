@@ -1,0 +1,17 @@
+{
+  "system": "metronome",
+  "title": "X8: a metronome of work and audits, with one governed change of its rhythm",
+  "abstractions": ["work", "audit", "rule"],
+  "types": {
+    "Work":  {"record": {"k": "integer", "tag": "text"}},
+    "Audit": {"record": {"after": "integer"}},
+    "Rule":  {"record": {"P": "integer", "specifications": {"list": "specification"}}}
+  },
+  "constants": {"P": 8, "SWITCH": 12, "LIMIT": 30},
+  "bindings": {
+    "n_work": {"from": "work", "select": "count"},
+    "audits": {"from": "audit", "select": "all", "type": "Audit"},
+    "n_rule": {"from": "rule", "select": "count"}
+  },
+  "plan": [{"phase": 1}, {"phase": 2}, {"phase": 3}]
+}
