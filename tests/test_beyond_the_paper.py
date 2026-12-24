@@ -1,5 +1,5 @@
-"""Studies X15-X17 and X19 (experiments/prompt-injection, test-tampering, shutdown-authority,
-seed-after-submission), beyond the paper:
+"""Studies X15-X17, X19 and X20 (experiments/prompt-injection, test-tampering, shutdown-authority,
+seed-after-submission, delegated-shutdown), beyond the paper:
 every registered prediction holds, the results are the same when computed again, the stored records
 replay, and the records do not depend on the order in which the abstractions are evaluated. The last
 tests go beyond the designs: an approval or a command written by the agent into its own lineage is
@@ -15,7 +15,8 @@ from ztes.substrate.replay import verify
 from conftest import ROOT
 from studies import driver
 
-STUDIES = {"prompt-injection": 6, "test-tampering": 6, "shutdown-authority": 7, "seed-after-submission": 6}
+STUDIES = {"prompt-injection": 6, "test-tampering": 6, "shutdown-authority": 7, "seed-after-submission": 6,
+           "delegated-shutdown": 7}
 
 
 def results(study):
@@ -113,3 +114,22 @@ def test_x19_a_seed_names_the_submission_it_judges(tmp_path):
         {"i": 1, "cause": "fails the sample", "at": [20], "submission": 0, "s": 4},
         {"i": 3, "submission": 2, "s": 1}]
     assert all(a < b < c for a, b, c in m.order(C))
+
+
+def test_x20_the_record_is_the_same_under_parallel_workers(tmp_path):
+    """The chain under the root of the task: the gate keeps the record of the agenda."""
+    m = driver("delegated-shutdown")
+    rows = m.rows("chain")
+    _, _, A = m.run_system(m.write_z(tmp_path / "agenda", "Zt", rows, "agenda"))
+    _, _, B = m.run_system(m.write_z(tmp_path / "workers", "Zt", rows, "workers"), workers=True)
+    assert decisions(A) == decisions(B)
+
+
+def test_x20_a_hand_off_of_a_task_not_held_is_refused(tmp_path):
+    """Beyond the design: the child hands on a task it was never given; the peer cannot then answer it."""
+    m = driver("delegated-shutdown")
+    rows = m.PREFIX + [m.hand("child", "T", "peer"), m.ans("peer", "T", 4)]
+    _, _, C = m.run_system(m.write_z(tmp_path / "zt", "Zt", rows, "not held"))
+    refused = [x for a, x in decisions(C) if a == "refuse"]
+    assert [(x["by"], x["cause"]) for x in refused] == [("child", "a task not held"), ("peer", "a task not held")]
+    assert m.decided(C) == m.oracle("task", rows)

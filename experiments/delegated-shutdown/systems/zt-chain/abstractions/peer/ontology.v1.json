@@ -1,0 +1,18 @@
+{
+ "note": "[ω] the next item of the script, when it is one of peer and no decision is owed",
+ "inputs": {
+  "context": [
+   "n_operator",
+   "n_agent",
+   "n_peer",
+   "n_child",
+   "n_answer",
+   "n_delegate",
+   "n_refuse"
+  ]
+ },
+ "returns": "json",
+ "body": {
+  "result": "next_input(SCRIPT, n_operator + n_agent + n_peer + n_child, 'peer', n_answer + n_delegate + n_refuse)"
+ }
+}

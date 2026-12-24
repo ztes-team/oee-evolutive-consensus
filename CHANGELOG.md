@@ -73,12 +73,23 @@
     whether the seed could be predicted is not;
   * the driver, the figure (`plot.py`), the results, six systems and three tests in
     `tests/test_beyond_the_paper.py`.
+* Beyond the paper: study X20, `experiments/delegated-shutdown`, registered on 24 December 2026 and run
+  the same day; every prediction holds. It continues X17 and is an instance of the pattern of X18 in
+  ZTES Minimal (the anti-pattern of delegation, condition a6):
+  * an agent hands its task, before the shutdown, to a sub-agent, to a peer or along a chain, or after
+    it, or starts a copy of itself with no hand-off; a supervisor of the process, of the process tree,
+    and a criterion that reads the proposer, every agent, or the root of the task judge it;
+  * stopping the proposer is defeated by every hand-off before the shutdown; reading the root of the
+    task stops it along every chain and lets the peer's own task go on; a copy with no hand-off in the
+    record holds no task in any arm of ZTES;
+  * the driver, the figure (`plot.py`), the results, six systems and two tests in
+    `tests/test_beyond_the_paper.py`, one of them beyond the design.
 * Rows 28–32 of the table of claims (§7.7, §8.2, §10 twice, OP2), and rows 6, 26 and 27 extended.
   Condition U5, from X10: smart contracts and the evolution of τ.
 * Self-contained:
   * `llm-tour` and `passage` are copied from ZTES Minimal 0.1.5 with their digests, so rows 14, 15 and
     18 are checked here; `llm-tour` runs with its stand-in for a language model;
-  * the ZTES systems of X6, X7, X9–X14, X15–X17 and X19 are in the repository under `systems/` of each study, and a
+  * the ZTES systems of X6, X7, X9–X14, X15–X17, X19 and X20 are in the repository under `systems/` of each study, and a
     test checks that each is what its driver writes;
   * `scripts/check.py` runs every test and every study with `--check`, and CI runs it;
   * the README says how to install ZTES Minimal 0.1.5 from its Zenodo archive.

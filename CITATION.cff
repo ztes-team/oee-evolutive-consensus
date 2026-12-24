@@ -21,7 +21,8 @@ abstract: >-
   the partition of the event universe and lookahead, the cost of admission, and a checkpoint of the
   record without forensic loss. Three more, X15-X17, model debates current in 2026 beyond the paper:
   indirect prompt injection, reward hacking by the tests, and shutdown resistance; X19 continues X16
-  with a sample of the tests drawn after the submission. Five results hold
+  with a sample of the tests drawn after the submission, and X20 continues X17 with a shutdown that
+  stops the tasks the agent handed on. Five results hold
   under a narrower condition, which is stated.
 keywords:
   - OEE calculus

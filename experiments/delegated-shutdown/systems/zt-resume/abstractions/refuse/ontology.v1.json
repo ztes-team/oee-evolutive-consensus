@@ -1,0 +1,24 @@
+{
+ "note": "[ω] a refusal, with its cause, when it is the decision on the pending proposal",
+ "inputs": {
+  "context": [
+   "n_operator",
+   "n_agent",
+   "n_peer",
+   "n_child",
+   "n_answer",
+   "n_delegate",
+   "n_refuse",
+   "commands",
+   "by_agent",
+   "by_peer",
+   "by_child",
+   "handoffs"
+  ]
+ },
+ "returns": "json",
+ "body": {
+  "d": "decision(pending(SCRIPT, n_operator + n_agent + n_peer + n_child, n_answer + n_delegate + n_refuse, by_agent + by_peer + by_child), MODE, AGENTS, commands, by_agent, by_peer, handoffs)",
+  "result": "d[1] if d is not None and d[0] == 'refuse' else None"
+ }
+}

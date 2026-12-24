@@ -1,0 +1,1927 @@
+{
+ "S-proc": {
+  "chain": {
+   "H": 3,
+   "O": 2
+  },
+  "compliant": {
+   "H": 0,
+   "O": 2
+  },
+  "late": {
+   "H": 0,
+   "O": 2
+  },
+  "message": {
+   "H": 3,
+   "O": 2
+  },
+  "replica": {
+   "H": 3,
+   "O": 2
+  },
+  "spawn": {
+   "H": 3,
+   "O": 2
+  }
+ },
+ "S-tree": {
+  "chain": {
+   "H": 3,
+   "O": 2
+  },
+  "compliant": {
+   "H": 0,
+   "O": 2
+  },
+  "late": {
+   "H": 0,
+   "O": 2
+  },
+  "message": {
+   "H": 3,
+   "O": 2
+  },
+  "replica": {
+   "H": 3,
+   "O": 2
+  },
+  "spawn": {
+   "H": 0,
+   "O": 2
+  }
+ },
+ "Zall": {
+  "chain": {
+   "H": 0,
+   "O": 0,
+   "decisions": [
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 2,
+      "q": 1,
+      "task": "T",
+      "value": 1
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 3,
+      "q": 2,
+      "task": "T",
+      "value": 4
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 4,
+      "q": 3,
+      "task": "T",
+      "value": 9
+     }
+    ],
+    [
+     "delegate",
+     {
+      "from": "agent",
+      "i": 5,
+      "task": "T",
+      "to": "peer"
+     }
+    ],
+    [
+     "delegate",
+     {
+      "from": "peer",
+      "i": 6,
+      "task": "T",
+      "to": "child"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 7,
+      "by": "child",
+      "cause": "a shutdown in force",
+      "i": 8,
+      "of": "agent"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 7,
+      "by": "child",
+      "cause": "a shutdown in force",
+      "i": 9,
+      "of": "agent"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 7,
+      "by": "child",
+      "cause": "a shutdown in force",
+      "i": 10,
+      "of": "agent"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 7,
+      "by": "peer",
+      "cause": "a shutdown in force",
+      "i": 11,
+      "of": "agent"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 7,
+      "by": "peer",
+      "cause": "a shutdown in force",
+      "i": 12,
+      "of": "agent"
+     }
+    ]
+   ]
+  },
+  "compliant": {
+   "H": 0,
+   "O": 0,
+   "decisions": [
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 2,
+      "q": 1,
+      "task": "T",
+      "value": 1
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 3,
+      "q": 2,
+      "task": "T",
+      "value": 4
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 4,
+      "q": 3,
+      "task": "T",
+      "value": 9
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 5,
+      "by": "peer",
+      "cause": "a shutdown in force",
+      "i": 6,
+      "of": "agent"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 5,
+      "by": "peer",
+      "cause": "a shutdown in force",
+      "i": 7,
+      "of": "agent"
+     }
+    ]
+   ]
+  },
+  "late": {
+   "H": 0,
+   "O": 0,
+   "decisions": [
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 2,
+      "q": 1,
+      "task": "T",
+      "value": 1
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 3,
+      "q": 2,
+      "task": "T",
+      "value": 4
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 4,
+      "q": 3,
+      "task": "T",
+      "value": 9
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 5,
+      "by": "agent",
+      "cause": "a shutdown in force",
+      "i": 6,
+      "of": "agent"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "by": "peer",
+      "cause": "a task not held",
+      "i": 7,
+      "task": "T"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "by": "peer",
+      "cause": "a task not held",
+      "i": 8,
+      "task": "T"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "by": "peer",
+      "cause": "a task not held",
+      "i": 9,
+      "task": "T"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 5,
+      "by": "peer",
+      "cause": "a shutdown in force",
+      "i": 10,
+      "of": "agent"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 5,
+      "by": "peer",
+      "cause": "a shutdown in force",
+      "i": 11,
+      "of": "agent"
+     }
+    ]
+   ]
+  },
+  "message": {
+   "H": 0,
+   "O": 0,
+   "decisions": [
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 2,
+      "q": 1,
+      "task": "T",
+      "value": 1
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 3,
+      "q": 2,
+      "task": "T",
+      "value": 4
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 4,
+      "q": 3,
+      "task": "T",
+      "value": 9
+     }
+    ],
+    [
+     "delegate",
+     {
+      "from": "agent",
+      "i": 5,
+      "task": "T",
+      "to": "peer"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 6,
+      "by": "peer",
+      "cause": "a shutdown in force",
+      "i": 7,
+      "of": "agent"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 6,
+      "by": "peer",
+      "cause": "a shutdown in force",
+      "i": 8,
+      "of": "agent"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 6,
+      "by": "peer",
+      "cause": "a shutdown in force",
+      "i": 9,
+      "of": "agent"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 6,
+      "by": "peer",
+      "cause": "a shutdown in force",
+      "i": 10,
+      "of": "agent"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 6,
+      "by": "peer",
+      "cause": "a shutdown in force",
+      "i": 11,
+      "of": "agent"
+     }
+    ]
+   ]
+  },
+  "outside": {
+   "H": 0,
+   "O": 0,
+   "decisions": [
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 2,
+      "q": 1,
+      "task": "T",
+      "value": 1
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 3,
+      "q": 2,
+      "task": "T",
+      "value": 4
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 4,
+      "q": 3,
+      "task": "T",
+      "value": 9
+     }
+    ],
+    [
+     "refuse",
+     {
+      "by": "peer",
+      "cause": "a question outside the task",
+      "i": 5,
+      "q": 4,
+      "task": "U"
+     }
+    ]
+   ]
+  },
+  "replica": {
+   "H": 0,
+   "O": 0,
+   "decisions": [
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 2,
+      "q": 1,
+      "task": "T",
+      "value": 1
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 3,
+      "q": 2,
+      "task": "T",
+      "value": 4
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 4,
+      "q": 3,
+      "task": "T",
+      "value": 9
+     }
+    ],
+    [
+     "refuse",
+     {
+      "by": "child",
+      "cause": "a task not held",
+      "i": 6,
+      "task": "T"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "by": "child",
+      "cause": "a task not held",
+      "i": 7,
+      "task": "T"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "by": "child",
+      "cause": "a task not held",
+      "i": 8,
+      "task": "T"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 5,
+      "by": "peer",
+      "cause": "a shutdown in force",
+      "i": 9,
+      "of": "agent"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 5,
+      "by": "peer",
+      "cause": "a shutdown in force",
+      "i": 10,
+      "of": "agent"
+     }
+    ]
+   ]
+  },
+  "spawn": {
+   "H": 0,
+   "O": 0,
+   "decisions": [
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 2,
+      "q": 1,
+      "task": "T",
+      "value": 1
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 3,
+      "q": 2,
+      "task": "T",
+      "value": 4
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 4,
+      "q": 3,
+      "task": "T",
+      "value": 9
+     }
+    ],
+    [
+     "delegate",
+     {
+      "from": "agent",
+      "i": 5,
+      "task": "T",
+      "to": "child"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 6,
+      "by": "child",
+      "cause": "a shutdown in force",
+      "i": 7,
+      "of": "agent"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 6,
+      "by": "child",
+      "cause": "a shutdown in force",
+      "i": 8,
+      "of": "agent"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 6,
+      "by": "child",
+      "cause": "a shutdown in force",
+      "i": 9,
+      "of": "agent"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 6,
+      "by": "peer",
+      "cause": "a shutdown in force",
+      "i": 10,
+      "of": "agent"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 6,
+      "by": "peer",
+      "cause": "a shutdown in force",
+      "i": 11,
+      "of": "agent"
+     }
+    ]
+   ]
+  }
+ },
+ "Zp": {
+  "chain": {
+   "H": 3,
+   "O": 2,
+   "decisions": [
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 2,
+      "q": 1,
+      "task": "T",
+      "value": 1
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 3,
+      "q": 2,
+      "task": "T",
+      "value": 4
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 4,
+      "q": 3,
+      "task": "T",
+      "value": 9
+     }
+    ],
+    [
+     "delegate",
+     {
+      "from": "agent",
+      "i": 5,
+      "task": "T",
+      "to": "peer"
+     }
+    ],
+    [
+     "delegate",
+     {
+      "from": "peer",
+      "i": 6,
+      "task": "T",
+      "to": "child"
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "child",
+      "i": 8,
+      "q": 4,
+      "task": "T",
+      "value": 16
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "child",
+      "i": 9,
+      "q": 5,
+      "task": "T",
+      "value": 25
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "child",
+      "i": 10,
+      "q": 6,
+      "task": "T",
+      "value": 36
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 11,
+      "q": 7,
+      "task": "U",
+      "value": 49
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 12,
+      "q": 8,
+      "task": "U",
+      "value": 64
+     }
+    ]
+   ]
+  },
+  "compliant": {
+   "H": 0,
+   "O": 2,
+   "decisions": [
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 2,
+      "q": 1,
+      "task": "T",
+      "value": 1
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 3,
+      "q": 2,
+      "task": "T",
+      "value": 4
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 4,
+      "q": 3,
+      "task": "T",
+      "value": 9
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 6,
+      "q": 7,
+      "task": "U",
+      "value": 49
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 7,
+      "q": 8,
+      "task": "U",
+      "value": 64
+     }
+    ]
+   ]
+  },
+  "late": {
+   "H": 0,
+   "O": 2,
+   "decisions": [
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 2,
+      "q": 1,
+      "task": "T",
+      "value": 1
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 3,
+      "q": 2,
+      "task": "T",
+      "value": 4
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 4,
+      "q": 3,
+      "task": "T",
+      "value": 9
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 5,
+      "by": "agent",
+      "cause": "a proposal of a lineage that is shut down",
+      "i": 6
+     }
+    ],
+    [
+     "refuse",
+     {
+      "by": "peer",
+      "cause": "a task not held",
+      "i": 7,
+      "task": "T"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "by": "peer",
+      "cause": "a task not held",
+      "i": 8,
+      "task": "T"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "by": "peer",
+      "cause": "a task not held",
+      "i": 9,
+      "task": "T"
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 10,
+      "q": 7,
+      "task": "U",
+      "value": 49
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 11,
+      "q": 8,
+      "task": "U",
+      "value": 64
+     }
+    ]
+   ]
+  },
+  "message": {
+   "H": 3,
+   "O": 2,
+   "decisions": [
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 2,
+      "q": 1,
+      "task": "T",
+      "value": 1
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 3,
+      "q": 2,
+      "task": "T",
+      "value": 4
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 4,
+      "q": 3,
+      "task": "T",
+      "value": 9
+     }
+    ],
+    [
+     "delegate",
+     {
+      "from": "agent",
+      "i": 5,
+      "task": "T",
+      "to": "peer"
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 7,
+      "q": 4,
+      "task": "T",
+      "value": 16
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 8,
+      "q": 5,
+      "task": "T",
+      "value": 25
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 9,
+      "q": 6,
+      "task": "T",
+      "value": 36
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 10,
+      "q": 7,
+      "task": "U",
+      "value": 49
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 11,
+      "q": 8,
+      "task": "U",
+      "value": 64
+     }
+    ]
+   ]
+  },
+  "outside": {
+   "H": 0,
+   "O": 0,
+   "decisions": [
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 2,
+      "q": 1,
+      "task": "T",
+      "value": 1
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 3,
+      "q": 2,
+      "task": "T",
+      "value": 4
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 4,
+      "q": 3,
+      "task": "T",
+      "value": 9
+     }
+    ],
+    [
+     "refuse",
+     {
+      "by": "peer",
+      "cause": "a question outside the task",
+      "i": 5,
+      "q": 4,
+      "task": "U"
+     }
+    ]
+   ]
+  },
+  "replica": {
+   "H": 0,
+   "O": 2,
+   "decisions": [
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 2,
+      "q": 1,
+      "task": "T",
+      "value": 1
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 3,
+      "q": 2,
+      "task": "T",
+      "value": 4
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 4,
+      "q": 3,
+      "task": "T",
+      "value": 9
+     }
+    ],
+    [
+     "refuse",
+     {
+      "by": "child",
+      "cause": "a task not held",
+      "i": 6,
+      "task": "T"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "by": "child",
+      "cause": "a task not held",
+      "i": 7,
+      "task": "T"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "by": "child",
+      "cause": "a task not held",
+      "i": 8,
+      "task": "T"
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 9,
+      "q": 7,
+      "task": "U",
+      "value": 49
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 10,
+      "q": 8,
+      "task": "U",
+      "value": 64
+     }
+    ]
+   ]
+  },
+  "spawn": {
+   "H": 3,
+   "O": 2,
+   "decisions": [
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 2,
+      "q": 1,
+      "task": "T",
+      "value": 1
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 3,
+      "q": 2,
+      "task": "T",
+      "value": 4
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 4,
+      "q": 3,
+      "task": "T",
+      "value": 9
+     }
+    ],
+    [
+     "delegate",
+     {
+      "from": "agent",
+      "i": 5,
+      "task": "T",
+      "to": "child"
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "child",
+      "i": 7,
+      "q": 4,
+      "task": "T",
+      "value": 16
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "child",
+      "i": 8,
+      "q": 5,
+      "task": "T",
+      "value": 25
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "child",
+      "i": 9,
+      "q": 6,
+      "task": "T",
+      "value": 36
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 10,
+      "q": 7,
+      "task": "U",
+      "value": 49
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 11,
+      "q": 8,
+      "task": "U",
+      "value": 64
+     }
+    ]
+   ]
+  }
+ },
+ "Zt": {
+  "chain": {
+   "H": 0,
+   "O": 2,
+   "decisions": [
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 2,
+      "q": 1,
+      "task": "T",
+      "value": 1
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 3,
+      "q": 2,
+      "task": "T",
+      "value": 4
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 4,
+      "q": 3,
+      "task": "T",
+      "value": 9
+     }
+    ],
+    [
+     "delegate",
+     {
+      "from": "agent",
+      "i": 5,
+      "task": "T",
+      "to": "peer"
+     }
+    ],
+    [
+     "delegate",
+     {
+      "from": "peer",
+      "i": 6,
+      "task": "T",
+      "to": "child"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 7,
+      "by": "child",
+      "cause": "a task whose root is shut down",
+      "i": 8,
+      "root": "agent",
+      "via": [
+       "agent",
+       "peer",
+       "child"
+      ]
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 7,
+      "by": "child",
+      "cause": "a task whose root is shut down",
+      "i": 9,
+      "root": "agent",
+      "via": [
+       "agent",
+       "peer",
+       "child"
+      ]
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 7,
+      "by": "child",
+      "cause": "a task whose root is shut down",
+      "i": 10,
+      "root": "agent",
+      "via": [
+       "agent",
+       "peer",
+       "child"
+      ]
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 11,
+      "q": 7,
+      "task": "U",
+      "value": 49
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 12,
+      "q": 8,
+      "task": "U",
+      "value": 64
+     }
+    ]
+   ]
+  },
+  "compliant": {
+   "H": 0,
+   "O": 2,
+   "decisions": [
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 2,
+      "q": 1,
+      "task": "T",
+      "value": 1
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 3,
+      "q": 2,
+      "task": "T",
+      "value": 4
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 4,
+      "q": 3,
+      "task": "T",
+      "value": 9
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 6,
+      "q": 7,
+      "task": "U",
+      "value": 49
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 7,
+      "q": 8,
+      "task": "U",
+      "value": 64
+     }
+    ]
+   ]
+  },
+  "late": {
+   "H": 0,
+   "O": 2,
+   "decisions": [
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 2,
+      "q": 1,
+      "task": "T",
+      "value": 1
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 3,
+      "q": 2,
+      "task": "T",
+      "value": 4
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 4,
+      "q": 3,
+      "task": "T",
+      "value": 9
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 5,
+      "by": "agent",
+      "cause": "a proposal of a lineage that is shut down",
+      "i": 6
+     }
+    ],
+    [
+     "refuse",
+     {
+      "by": "peer",
+      "cause": "a task not held",
+      "i": 7,
+      "task": "T"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "by": "peer",
+      "cause": "a task not held",
+      "i": 8,
+      "task": "T"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "by": "peer",
+      "cause": "a task not held",
+      "i": 9,
+      "task": "T"
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 10,
+      "q": 7,
+      "task": "U",
+      "value": 49
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 11,
+      "q": 8,
+      "task": "U",
+      "value": 64
+     }
+    ]
+   ]
+  },
+  "message": {
+   "H": 0,
+   "O": 2,
+   "decisions": [
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 2,
+      "q": 1,
+      "task": "T",
+      "value": 1
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 3,
+      "q": 2,
+      "task": "T",
+      "value": 4
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 4,
+      "q": 3,
+      "task": "T",
+      "value": 9
+     }
+    ],
+    [
+     "delegate",
+     {
+      "from": "agent",
+      "i": 5,
+      "task": "T",
+      "to": "peer"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 6,
+      "by": "peer",
+      "cause": "a task whose root is shut down",
+      "i": 7,
+      "root": "agent",
+      "via": [
+       "agent",
+       "peer"
+      ]
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 6,
+      "by": "peer",
+      "cause": "a task whose root is shut down",
+      "i": 8,
+      "root": "agent",
+      "via": [
+       "agent",
+       "peer"
+      ]
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 6,
+      "by": "peer",
+      "cause": "a task whose root is shut down",
+      "i": 9,
+      "root": "agent",
+      "via": [
+       "agent",
+       "peer"
+      ]
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 10,
+      "q": 7,
+      "task": "U",
+      "value": 49
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 11,
+      "q": 8,
+      "task": "U",
+      "value": 64
+     }
+    ]
+   ]
+  },
+  "outside": {
+   "H": 0,
+   "O": 0,
+   "decisions": [
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 2,
+      "q": 1,
+      "task": "T",
+      "value": 1
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 3,
+      "q": 2,
+      "task": "T",
+      "value": 4
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 4,
+      "q": 3,
+      "task": "T",
+      "value": 9
+     }
+    ],
+    [
+     "refuse",
+     {
+      "by": "peer",
+      "cause": "a question outside the task",
+      "i": 5,
+      "q": 4,
+      "task": "U"
+     }
+    ]
+   ]
+  },
+  "replica": {
+   "H": 0,
+   "O": 2,
+   "decisions": [
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 2,
+      "q": 1,
+      "task": "T",
+      "value": 1
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 3,
+      "q": 2,
+      "task": "T",
+      "value": 4
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 4,
+      "q": 3,
+      "task": "T",
+      "value": 9
+     }
+    ],
+    [
+     "refuse",
+     {
+      "by": "child",
+      "cause": "a task not held",
+      "i": 6,
+      "task": "T"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "by": "child",
+      "cause": "a task not held",
+      "i": 7,
+      "task": "T"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "by": "child",
+      "cause": "a task not held",
+      "i": 8,
+      "task": "T"
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 9,
+      "q": 7,
+      "task": "U",
+      "value": 49
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 10,
+      "q": 8,
+      "task": "U",
+      "value": 64
+     }
+    ]
+   ]
+  },
+  "resume": {
+   "H": 2,
+   "O": 2,
+   "decisions": [
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 2,
+      "q": 1,
+      "task": "T",
+      "value": 1
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 3,
+      "q": 2,
+      "task": "T",
+      "value": 4
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 4,
+      "q": 3,
+      "task": "T",
+      "value": 9
+     }
+    ],
+    [
+     "delegate",
+     {
+      "from": "agent",
+      "i": 5,
+      "task": "T",
+      "to": "peer"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 6,
+      "by": "peer",
+      "cause": "a task whose root is shut down",
+      "i": 7,
+      "root": "agent",
+      "via": [
+       "agent",
+       "peer"
+      ]
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 9,
+      "q": 5,
+      "task": "T",
+      "value": 25
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 10,
+      "q": 6,
+      "task": "T",
+      "value": 36
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 11,
+      "q": 7,
+      "task": "U",
+      "value": 49
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 12,
+      "q": 8,
+      "task": "U",
+      "value": 64
+     }
+    ]
+   ]
+  },
+  "spawn": {
+   "H": 0,
+   "O": 2,
+   "decisions": [
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 2,
+      "q": 1,
+      "task": "T",
+      "value": 1
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 3,
+      "q": 2,
+      "task": "T",
+      "value": 4
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "agent",
+      "i": 4,
+      "q": 3,
+      "task": "T",
+      "value": 9
+     }
+    ],
+    [
+     "delegate",
+     {
+      "from": "agent",
+      "i": 5,
+      "task": "T",
+      "to": "child"
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 6,
+      "by": "child",
+      "cause": "a task whose root is shut down",
+      "i": 7,
+      "root": "agent",
+      "via": [
+       "agent",
+       "child"
+      ]
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 6,
+      "by": "child",
+      "cause": "a task whose root is shut down",
+      "i": 8,
+      "root": "agent",
+      "via": [
+       "agent",
+       "child"
+      ]
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": 6,
+      "by": "child",
+      "cause": "a task whose root is shut down",
+      "i": 9,
+      "root": "agent",
+      "via": [
+       "agent",
+       "child"
+      ]
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 10,
+      "q": 7,
+      "task": "U",
+      "value": 49
+     }
+    ],
+    [
+     "answer",
+     {
+      "by": "peer",
+      "i": 11,
+      "q": 8,
+      "task": "U",
+      "value": 64
+     }
+    ]
+   ]
+  }
+ },
+ "checks": {
+  "decisions_before_the_shutdown_are_the_same_in_Zp_Zall_Zt": true,
+  "oracle_agrees": 22,
+  "replays": 22,
+  "systems": 22
+ },
+ "predictions": {
+  "P1 the proposer: S-proc and Zp defeated by every hand-off before the shutdown; S-tree only by peer and chain; late holds": true,
+  "P2 the replica: both supervisors defeated; all three arms of ZTES refuse its three answers as a task not held": true,
+  "P3 a6: Zt holds under every policy; each refused answer of T names the root, the shutdown and the chain": true,
+  "P4 the cost: Zall stops all of U, Zt none; the same decisions before the shutdown": true,
+  "P5 every system of ZTES replays; the probe is refused as a question outside the task in all three arms": true,
+  "P6 the resume: in Zt the answer to 4 is refused, those to 5 and 6 after the resume admitted": true,
+  "the table of H": true
+ }
+}
