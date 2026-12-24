@@ -244,4 +244,6 @@ The predicted answer to question 1 for the 737 MAX is both gaps. The paper names
 
 ## Changes
 
-None yet.
+**Change 1** (24 December 2026, before the first run). B3 is checked as: the counts of O and S are
+proportional to N, and those of H, F and Z do not depend on N. The two readings agree except for S in
+B-1, which by the table of B1 makes no command at any N, so its count stays 0 rather than growing.
