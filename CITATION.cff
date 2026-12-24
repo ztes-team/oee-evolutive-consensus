@@ -1,0 +1,103 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, and cite the paper it supplements."
+title: "OEE Evolutive Consensus: an executable supplement to \"Evolutive consensus for agentic AI\""
+type: software
+version: 0.1.0
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/ztes-team/oee-evolutive-consensus"
+authors:
+  - name: "ZTES team"
+    website: "https://github.com/ztes-team"
+abstract: >-
+  The executable supplement of the paper "Evolutive consensus for agentic AI: OEE incompleteness of
+  external guardrails and the execution calculus for safe evolutive agents" (Facta Universitatis,
+  Series: Electronics and Energetics 39(4), 2026). Every claim of the paper is listed with its
+  evidence: a system executed by ZTES Minimal, the substrate of the OEE calculus, and a check, or a
+  registered study, or the reason why nothing is executed. Study X5 compares external guardrails of
+  increasing access with admission in which the criterion is part of the record; its predictions are
+  registered before the first run. Two results are computed under the standard coding and with a
+  cumulative cap, and the conditions under which they hold are stated.
+keywords:
+  - OEE calculus
+  - Zero Tier Execution Substrate (ZTES)
+  - evolutive consensus
+  - agentic AI
+  - guardrails
+  - admissibility
+  - deterministic replay
+  - evolutive systems
+  - AI safety
+  - reproducible research
+references:
+  - type: article
+    title: "Evolutive consensus for agentic AI: OEE incompleteness of external guardrails and the execution calculus for safe evolutive agents"
+    journal: "Facta Universitatis, Series: Electronics and Energetics"
+    volume: 39
+    issue: 4
+    start: 723
+    end: 765
+    year: 2026
+    doi: "10.2298/FUEE2604723R"
+    authors:
+      - family-names: "Radenković"
+        given-names: "Miloš"
+      - family-names: "Radosavljević"
+        given-names: "Nemanja"
+      - family-names: "Labus"
+        given-names: "Aleksandra"
+      - family-names: "Prokhorov"
+        given-names: "Sergei"
+      - family-names: "Radenković"
+        given-names: "Božidar"
+    notes: "The paper this repository supplements."
+  - type: software
+    title: "ZTES: a minimal Zero Tier Execution Substrate for the OEE calculus"
+    version: 0.1.5
+    doi: "10.5281/zenodo.25577484"
+    authors:
+      - family-names: "Škarić"
+        given-names: "Milan"
+      - family-names: "Ivanović"
+        given-names: "Aleksandar"
+      - family-names: "Radenković"
+        given-names: "Miloš"
+      - family-names: "Prokhorov"
+        given-names: "Sergei"
+      - family-names: "Labus"
+        given-names: "Aleksandra"
+      - family-names: "Radenković"
+        given-names: "Božidar"
+    notes: "The substrate; eight systems in examples/ are copies of this release."
+  - type: software
+    title: "OEE heuristic agents: lifted heuristic search and k-SAT on the zero-tier execution substrate"
+    version: 1.1.0
+    doi: "10.5281/zenodo.25255924"
+    authors:
+      - family-names: "Radenković"
+        given-names: "Miloš"
+      - family-names: "Prokhorov"
+        given-names: "Sergei"
+      - family-names: "Labus"
+        given-names: "Aleksandra"
+      - family-names: "Radenković"
+        given-names: "Božidar"
+    notes: "The ksat systems in examples/ are copies of this release."
+  - type: article
+    title: "A Calculus of Execution for Interacting Binary Relations"
+    doi: "10.5281/zenodo.25579819"
+    authors:
+      - family-names: "Škarić"
+        given-names: "Milan"
+      - family-names: "Ivanović"
+        given-names: "Aleksandar"
+      - family-names: "Radenković"
+        given-names: "Miloš"
+      - family-names: "Prokhorov"
+        given-names: "Sergei"
+      - family-names: "Labus"
+        given-names: "Aleksandra"
+      - family-names: "Radenković"
+        given-names: "Božidar"
+    notes: "The base paper, version 7 of the preprint."

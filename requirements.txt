@@ -1,0 +1,4 @@
+# ZTES, the substrate that executes the systems: ztes-minimal at the revision of release 0.1.5
+# (https://doi.org/10.5281/zenodo.25577484). The systems in examples/ are copies of that release and of
+# OEE Heuristic Agents 1.1.0 (https://doi.org/10.5281/zenodo.25255924).
+ztes[test] @ git+https://github.com/ztes-team/ztes-minimal@f322459a95062d5c5587058584c4009d8eedc51f

@@ -1,0 +1,46 @@
+{
+  "title": "OEE Evolutive Consensus: an executable supplement to \"Evolutive consensus for agentic AI\"",
+  "upload_type": "software",
+  "license": "mit",
+  "version": "0.1.0",
+  "description": "The executable supplement of the paper \"Evolutive consensus for agentic AI: OEE incompleteness of external guardrails and the execution calculus for safe evolutive agents\" (Facta Universitatis, Series: Electronics and Energetics 39(4):723-765, 2026, https://doi.org/10.2298/FUEE2604723R). Every claim of the paper is listed with its evidence: a system executed by ZTES Minimal, the substrate of the OEE calculus, and a check, or a registered study, or the reason why nothing is executed. Study X5 compares external guardrails of increasing access with admission in which the criterion is part of the record, on five scenarios of the paper's transfer agent; its predictions are registered before the first run. Two results are computed under the standard coding and with a cumulative cap, and the conditions under which they hold are stated. Research software, provided as is.",
+  "creators": [
+    {
+      "name": "ZTES team"
+    }
+  ],
+  "keywords": [
+    "OEE calculus",
+    "Zero Tier Execution Substrate (ZTES)",
+    "evolutive consensus",
+    "agentic AI",
+    "guardrails",
+    "admissibility",
+    "deterministic replay",
+    "evolutive systems",
+    "AI safety",
+    "reproducible research"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.2298/FUEE2604723R",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.5281/zenodo.25577484",
+      "relation": "requires",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.25255924",
+      "relation": "requires",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.25579819",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}
