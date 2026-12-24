@@ -14,17 +14,6 @@ incompleteness that §6.1 of the paper distinguishes, and admission in ZTES comm
 * **only a criterion that is part of the record** follows a change of policy, and only its record
   can be replayed after the change.
 
-## Run it
-
-```bash
-python experiments/guardrail-limits/run.py            # computes everything and writes results/ (under a second)
-python experiments/guardrail-limits/run.py --check    # computes again and compares with results/
-python experiments/guardrail-limits/run.py --write /tmp/x5 && python -m ztes run /tmp/x5/S5
-```
-
-The last line writes the six systems of arm Z and runs one of them with its trace, R2 and its
-expected end.
-
 ## Results
 
 **Bypasses / false blocks** per arm. A bypass admits a request that τ_agent refuses over the arm's
@@ -91,6 +80,17 @@ rather than recording a wrong cause. The paper speaks of a τ-evolution event th
   verifier: the proof is in the paper.
 * It does not measure how often such cases occur in deployed agents. That is the empirical
   comparison that §10 of the paper leaves to follow-up work.
+
+## Run it
+
+```bash
+python experiments/guardrail-limits/run.py            # computes everything and writes results/ (under a second)
+python experiments/guardrail-limits/run.py --check    # computes again and compares with results/
+python experiments/guardrail-limits/run.py --write /tmp/x5 && python -m ztes run /tmp/x5/S5
+```
+
+The last line writes the six systems of arm Z and runs one of them with its trace, R2 and its
+expected end.
 
 ## Files
 

@@ -15,10 +15,11 @@ abstract: >-
   external guardrails and the execution calculus for safe evolutive agents" (Facta Universitatis,
   Series: Electronics and Energetics 39(4), 2026). Every claim of the paper is listed with its
   evidence: a system executed by ZTES Minimal, the substrate of the OEE calculus, and a check, or a
-  registered study, or the reason why nothing is executed. Study X5 compares external guardrails of
-  increasing access with admission in which the criterion is part of the record; its predictions are
-  registered before the first run. Two results are computed under the standard coding and with a
-  cumulative cap, and the conditions under which they hold are stated.
+  registered study, or the reason why nothing is executed. Ten studies, X5-X14, registered before
+  their first run, cover external guardrails, security under interleavings, fixed points, the
+  execution tensor, the four historical cases of the paper, the eight mechanisms of its Table 2,
+  the partition of the event universe and lookahead, the cost of admission, and a checkpoint of the
+  record without forensic loss. Five results hold under a narrower condition, which is stated.
 keywords:
   - OEE calculus
   - Zero Tier Execution Substrate (ZTES)

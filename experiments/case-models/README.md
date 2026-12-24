@@ -27,15 +27,6 @@ same decisions as the correction and records the cause of each refusal. The pape
 for each case: fractal incompleteness for the DAO and the identity of a sensor for the 737 MAX. Both
 hold, and the record shows a second one.
 
-## Run it
-
-```bash
-python experiments/case-models/run.py            # under a second
-python experiments/case-models/run.py --check    # computes again and compares
-python -m ztes run experiments/case-models/systems/mcas-b-1
-python experiments/case-models/plot.py           # the figure of Part B
-```
-
 ## Part A: the split of The DAO
 
 `splitDAO` moves the funds, emits the event that records the burning of the tokens, calls the
@@ -96,13 +87,32 @@ without one. In B-3 the angle falls below the threshold once and a second event 
 * **The sweep** N ∈ {1, 5, 10, 20}: the commands of O and S are proportional to N; those of H, F and
   Z do not depend on N.
 
-## What the two cases share
+## What the results show
 
 In both cases the information that tells the cases apart existed in the system, but not where the
 deciding code read: the event log of the DAO; the second sensor and the AOA DISAGREE comparison of the
 737 MAX. In the terms of Theorem 2 and its corollary, the corrections are corrections of the
 specification of τ, not fixes of a runtime error. Each made the decision read what it had not read
 before. This is an observation about two cases, not a general claim.
+
+## What the results do not show
+
+* No blockchain, aircraft, flight dynamics or crew is modelled. A count of commands or of ether moved
+  is not a measure of what happened.
+* The numbers are parameters, except where a report is quoted; no claim is made about what would have
+  happened in the accidents, and no responsibility is assessed beyond what the reports state.
+* The corrected logic was built in conventional software. The study shows that it is a criterion over
+  the history, which ZTES evaluates over its record. It does not claim that a substrate prevents
+  accidents.
+
+## Run it
+
+```bash
+python experiments/case-models/run.py            # under a second
+python experiments/case-models/run.py --check    # computes again and compares
+python -m ztes run experiments/case-models/systems/mcas-b-1
+python experiments/case-models/plot.py           # the figure of Part B
+```
 
 ## Files
 

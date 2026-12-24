@@ -59,7 +59,7 @@ def test_every_claim_has_a_check():
     """docs/claims.md: the rows are numbered 1, 2, …; every row names a test that exists here, a study
     that is registered or planned, or a reason."""
     rows = claim_rows()
-    assert [int(r[0]) for r in rows] == list(range(1, len(rows) + 1)) and len(rows) == 27
+    assert [int(r[0]) for r in rows] == list(range(1, len(rows) + 1)) and len(rows) == 32
     tests, studies = defined_tests(), (ROOT / "experiments" / "README.md").read_text(encoding="utf-8")
     for number, *_, check, status in rows:
         named = re.findall(r"`(test_\w+)`", check)

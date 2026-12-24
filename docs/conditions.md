@@ -1,9 +1,9 @@
 # Conditions
 
-Four results of the paper hold under a condition narrower than the one stated. This page computes or
+Five results of the paper hold under a condition narrower than the one stated. This page computes or
 executes each case and says what still holds. The computations of U1 and U2 are in
 [`scripts/conditions.py`](../scripts/conditions.py), plain Python, and `tests/test_conditions.py`
-checks that their tables below are its output; U3 and U4 are results of study X8.
+checks that their tables below are its output; U3 and U4 are results of study X8, U5 of study X10.
 
 ```bash
 python scripts/conditions.py
@@ -113,3 +113,17 @@ unique. In [study X8](../experiments/execution-tensor/README.md), two records th
 payloads have the same coordinates and the same spectra. The spectrum is a faithful image of the
 coordinates, since Parseval holds and the inverse is exact. It is not an image of the record. A
 bijection between the record and its spectral representation needs the payloads beside the spectrum.
+
+## U5. Smart contracts and the evolution of τ (Table 2, §2.6)
+
+Table 2 says of smart contracts that τ does not evolve and that governance cannot be replayed.
+[Study X10](../experiments/verifier-taxonomy/README.md) measured two contracts on one policy:
+* **An immutable contract (SC)** behaves as the table says. Its code is in the ledger and replays, but
+  a change of the policy does not reach it, so it admits a bypass after each change.
+* **A contract behind an upgradeable proxy (SCP)** follows both changes. The upgrade is a transaction
+  of the ledger, and replay of the ledger re-executes the code of each version, with no disagreement.
+
+The entry holds for contracts without an upgrade mechanism. What SCP still lacks is the shared
+record: each contract keeps its own storage, so a cap across two contracts is exceeded (S7 of X10). It
+is therefore not OEE-complete, as the table says.
+

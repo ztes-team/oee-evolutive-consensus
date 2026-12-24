@@ -23,14 +23,6 @@ The [design](DESIGN.md) was registered before the first run. Its limits:
 * **The cost.** In Equifax, ZTES pays for the visibility with availability: while the monitor is
   inactive, nothing is admitted.
 
-## Run it
-
-```bash
-python experiments/governance-cases/run.py            # under a second
-python experiments/governance-cases/run.py --check    # computes again and compares
-python -m ztes run experiments/governance-cases/systems/knight
-```
-
 ## Part A: Knight Capital, 1 August 2012
 
 According to the SEC order:
@@ -110,6 +102,14 @@ and how a change of it is recorded.
   what it knows.
 * Z's availability in Part B is lower: nothing is admitted while the monitor is inactive. That is a
   design choice of the model, reported as its cost.
+
+## Run it
+
+```bash
+python experiments/governance-cases/run.py            # under a second
+python experiments/governance-cases/run.py --check    # computes again and compares
+python -m ztes run experiments/governance-cases/systems/knight
+```
 
 ## Files
 

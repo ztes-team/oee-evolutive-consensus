@@ -32,6 +32,35 @@
   is checked. The case models are supplements to the paper, not intended for, nor adapted to, any
   other domain of use. Added the driver, the figure of Part B (`plot.py`), the results, the records of
   Z and `tests/test_case_models.py`.
+* Studies X10–X14, registered on 24 December 2026 and run the same day:
+  * X10, `experiments/verifier-taxonomy`: the eight mechanisms of Table 2 measured on one policy, and
+    guardrails as τ-specialisations (Tables 5 and 6); every prediction holds; a figure of Table 2 as
+    measured (`plot.py`).
+  * X11, `experiments/governance-cases`: Knight Capital and Equifax as models of the decision at the
+    admission boundary, completing the four cases of §2.5 with X9; every prediction holds; one change
+    before the first complete run.
+  * X12, `experiments/partition-lookahead`: the partition of §8.2 and lookahead as a criterion (§10);
+    every prediction holds.
+  * X13, `experiments/admission-cost`: the cost of admission as the record grows; three of five
+    predictions hold, and the two that do not are reported with their causes, found post hoc.
+  * X14, `experiments/checkpoint-frontier`: a Merkle checkpoint of the record and the frontier that
+    criteria need (OP2); three of five predictions hold, and the two that do not are reported with
+    their causes, found post hoc.
+* Rows 28–32 of the table of claims (§7.7, §8.2, §10 twice, OP2), and rows 6, 26 and 27 extended.
+  Condition U5, from X10: smart contracts and the evolution of τ.
+* Self-contained:
+  * `llm-tour` and `passage` are copied from ZTES Minimal 0.1.5 with their digests, so rows 14, 15 and
+    18 are checked here; `llm-tour` runs with its stand-in for a language model;
+  * the ZTES systems of X6, X7 and X9–X14 are in the repository under `systems/` of each study, and a
+    test checks that each is what its driver writes;
+  * `scripts/check.py` runs every test and every study with `--check`, and CI runs it;
+  * the README says how to install ZTES Minimal 0.1.5 from its Zenodo archive.
+* Readable:
+  * `docs/primer.md`, from the paper to the code, on the smallest system and its record;
+  * `docs/limitations.md`, the limitations of the paper and of the repository;
+  * the README gives reading paths and a map of the paper section by section, which a test keeps
+    complete;
+  * every study's README has the same sections, which a test checks.
 * Conditions U3 (the coordinates of Definition C.2) and U4 (the spectrum and the record, OP8), from
   X8.
 * The conditions (`docs/conditions.md`, `scripts/conditions.py`, `tests/test_conditions.py`): the ranks

@@ -73,3 +73,32 @@ def test_every_document_is_at_most_three_clicks_from_the_readme():
                 queue.append(target)
     far = [f"{d.relative_to(ROOT)}: {depth.get(d, 'unreachable')}" for d in documents() if depth.get(d, 99) > 3]
     assert not far, "\n".join(far)
+
+
+TEMPLATE = ["## What the results show", "## What the results do not show", "## Run it", "## Files"]
+
+
+def test_every_study_readme_follows_the_template():
+    """Each study's README opens with its question and answer, gives its results, and ends with the same
+    four sections in the same order."""
+    for readme in sorted((ROOT / "experiments").glob("*/README.md")):
+        text = CODE.sub("", readme.read_text(encoding="utf-8"))
+        headings = re.findall(r"(?m)^## .*$", text)
+        assert headings[-4:] == TEMPLATE, (readme.parent.name, headings)
+        assert "**Question.**" in text and "**Answer.**" in text, readme.parent.name
+
+
+def test_the_map_of_the_paper_names_every_study_and_every_claim():
+    """The map in the README links every registered study and names every row of the table of claims."""
+    text = (ROOT / "README.md").read_text(encoding="utf-8")
+    start = text.index("## The paper, section by section")
+    the_map = text[start:text.index("\n## ", start + 10)]
+    for readme in sorted((ROOT / "experiments").glob("*/README.md")):
+        assert f"experiments/{readme.parent.name}/README.md" in the_map, readme.parent.name
+    named = set()
+    for cell in re.findall(r"\| ([0-9][0-9, –]*) \|\n", the_map):
+        for part in cell.split(","):
+            a, _, b = part.strip().partition("–")
+            named |= set(range(int(a), int(b or a) + 1))
+    rows = re.findall(r"(?m)^\| (\d+) \|", (ROOT / "docs" / "claims.md").read_text(encoding="utf-8"))
+    assert named == {int(r) for r in rows}, sorted({int(r) for r in rows} - named)

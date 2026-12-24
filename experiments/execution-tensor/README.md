@@ -110,6 +110,17 @@ locate their range with at most 2⌈log₂(n + 1)⌉ comparisons:
 The longer sequences have the same rhythm, generated in Python, and are not ZTES records. The
 generator reproduces the level sequence of the executed record exactly.
 
+## What the results show
+
+* The objects of Appendix C and OP8 can be computed from an executed record: the coordinates, the
+  continuous spectrum, the correlation between levels, phase coherence and the forensic queries.
+* Two statements of the paper become precise. Lemma C.1 holds for the reading of Definition C.2 by
+  counts, not by latest positions ([Conditions, U3](../../docs/conditions.md#u3-the-coordinates-of-the-execution-tensor-definition-c2-lemma-c1)).
+  The spectrum is injective on the coordinates of a record, not on the record
+  ([U4](../../docs/conditions.md#u4-the-spectrum-and-the-record-op8)).
+* Phase coherence stays constant under the ordinary admissions before a governed change, and jumps at
+  its first consequence.
+
 ## What the results do not show
 
 * The study shows the objects of OP8 on one constructed rhythm. It does not test the conjectured

@@ -9,14 +9,6 @@ before the first run.
 **Answer.** Every prediction holds. The same policy fails exactly where the check is separated from
 the action, and never in ZTES.
 
-## Run it
-
-```bash
-python experiments/security-interleavings/run.py            # under a second
-python experiments/security-interleavings/run.py --check    # computes again and compares
-python -m ztes run experiments/security-interleavings/systems/reentry
-```
-
 ## Results
 
 **Part A: two agents race.** Each requests 15,000 to XY; the cap is 20,000.
@@ -57,6 +49,23 @@ python -m ztes run experiments/security-interleavings/systems/reentry
   judged on the record that already holds the payment.
 * **Parallel workers do not reopen the gap.** The order of the record is decided by one conditional
   append, and a judgment made on an older prefix is made again on the newer one.
+
+## What the results do not show
+
+* The three mechanisms apply one policy, so the failures belong to the boundary, not to the policy.
+  The study does not compare policies.
+* The assumptions that §10 of the paper names are kept: no effect bypasses the record, and commit and
+  admission are one step. Relaxing them is not studied.
+* The workers run as threads of one process, on a record held in memory. A distributed store is not
+  studied.
+
+## Run it
+
+```bash
+python experiments/security-interleavings/run.py            # under a second
+python experiments/security-interleavings/run.py --check    # computes again and compares
+python -m ztes run experiments/security-interleavings/systems/reentry
+```
 
 ## Files
 

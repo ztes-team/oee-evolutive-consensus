@@ -15,7 +15,7 @@ RESULTS = json.loads((X11 / "results" / "results.json").read_text(encoding="utf-
 
 
 def test_every_x11_prediction_holds():
-    """Row 26 of docs/claims.md: K1-K4 and E1-E3 of the registered design."""
+    """Rows 6 and 26 of docs/claims.md: K1-K4 and E1-E3 of the registered design."""
     assert RESULTS["predictions"] == driver("governance-cases").predictions(RESULTS)
     assert len(RESULTS["predictions"]) == 7 and all(RESULTS["predictions"].values())
     assert RESULTS["knight"]["O"]["over"] == 9_000 and RESULTS["knight"]["Z"]["held"] == 100

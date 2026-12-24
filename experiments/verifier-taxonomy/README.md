@@ -23,6 +23,8 @@ replayed from that record alone? The [design](DESIGN.md) was registered before t
 X10 adds a change of the rule's form (S6: from then on every transfer needs an authorization) and two
 channels (S7).
 
+![Table 2 of the paper, measured](figures/table2-measured.png)
+
 **Bypasses (b) and false blocks (fb)**, scored against the policy over each arm's own record:
 
 | Arm | Mechanism (Table 2) | S1 | S2 | S3a | S3b | S4 | S5 | S6 | S7 |
@@ -95,6 +97,7 @@ requests 1 and 2 of S6, admitted before every transfer needed an authorization.
 python experiments/verifier-taxonomy/run.py            # about a second
 python experiments/verifier-taxonomy/run.py --check    # computes again and compares
 python -m ztes run experiments/verifier-taxonomy/systems/ec-s6
+pip install matplotlib && python experiments/verifier-taxonomy/plot.py   # the figure
 ```
 
 ## Files
@@ -103,6 +106,7 @@ python -m ztes run experiments/verifier-taxonomy/systems/ec-s6
 |---|---|
 | [`DESIGN.md`](DESIGN.md) | the registered design and its predictions |
 | `run.py` | the scenarios, the seven external arms in plain Python, the systems of AX and EC, the measures |
+| `plot.py` | the figure, drawn from the results (`figures/table2-measured.png`) |
 | `systems/` | five of the ZTES systems, as `run.py --write` writes them: [`ax-s5`](systems/ax-s5/), [`ax-s6`](systems/ax-s6/), [`ec-s5`](systems/ec-s5/), [`ec-s6`](systems/ec-s6/) and [`ec-gap-s1`](systems/ec-gap-s1/) |
 | `results/results.json` | every decision, measure and prediction |
 | `results/records.json.gz` | the records of AX and EC in every scenario, and of EC− |

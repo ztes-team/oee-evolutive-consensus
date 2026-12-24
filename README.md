@@ -12,93 +12,78 @@ It is the executable supplement of
 > agents. *Facta Universitatis, Series: Electronics and Energetics* 39(4):723–765.
 > https://doi.org/10.2298/FUEE2604723R
 
-and runs on [ZTES Minimal](#related-repositories), the substrate of the OEE calculus, at a pinned
-release.
+It runs on [ZTES Minimal](#related-repositories), the substrate of the OEE calculus, at a pinned
+release. Everything it runs is in the repository: the systems, the registered studies and their
+records.
 
 ## Start here
 
-| What would you like to do? | Where to start |
+| You are | Read, in this order |
 |---|---|
-| See which claim of the paper is executed, and how | [The claims and their evidence](docs/claims.md) |
-| See where external guardrails err, and where admission in ZTES does not | [Study X5](experiments/guardrail-limits/README.md) |
-| See the spectrum of a record and its continuous representations | [Study X8](experiments/execution-tensor/README.md) |
-| See two cases of §2.5, The DAO and the 737 MAX, as models of the decision | [Study X9](experiments/case-models/README.md) |
-| See the five registered studies, X5–X9 | [Studies](experiments/README.md) |
-| See where a result holds under a narrower condition | [Conditions](docs/conditions.md) |
-| See the systems that the checks run | [Systems](examples/README.md) |
-| See how ZTES implements the contract of §9.1 | [The implementation contract](docs/contract.md) |
-| Run everything again | [Run it](#run-it) |
-| Find the substrate and the other applications | [Related repositories](#related-repositories) |
-| See what changed | [Changelog](CHANGELOG.md) |
+| a reviewer or an editor, with ten minutes | [the paper, section by section](#the-paper-section-by-section) below; the figure below; [study X5](experiments/guardrail-limits/README.md), where guardrails err; [study X10](experiments/verifier-taxonomy/README.md), Table 2 measured |
+| a researcher | [from the paper to the code](docs/primer.md); [the claims and their evidence](docs/claims.md); [the registered studies](experiments/README.md); [conditions](docs/conditions.md); [limitations](docs/limitations.md) |
+| a developer | [from the paper to the code](docs/primer.md); [the systems](examples/README.md); [the implementation contract](docs/contract.md); [run it](#run-it) |
 
-## The claims in brief
+![Table 2 of the paper, measured: bypasses and false blocks of eight mechanisms in seven scenarios, and the columns of the table](experiments/verifier-taxonomy/figures/table2-measured.png)
 
-The [table](docs/claims.md) lists 27 claims of the paper; a claim may appear under more than one
-heading below. Every prediction of the five registered studies, written down before their first run,
-holds.
+*[Study X10](experiments/verifier-taxonomy/README.md): the eight mechanisms of Table 2 on one policy.
+Each is sound under its own conditions and falls short where the table says. Only Axiom 0 and
+evolutive consensus are complete by every measure.*
 
-* **14 have evidence in existing systems,** copied here and checked by the tests:
-  * equal payloads with different grounds (`payment`);
-  * a composite criterion with compensation and a governed change (`agent`);
-  * k-SAT as evolutive consensus and as a recorded refutation (`ksat`);
-  * replay of every prefix, and the eight defective mechanisms that replay finds;
-  * a governed number-theoretic transform.
-* **7 by [X5](experiments/guardrail-limits/README.md), the limits of external guardrails.**
-  * Reading the history prevents fragmentation.
-  * Reading the coordinates settles the distinctions of Lemma 2.
-  * Only a criterion that is part of the record follows a change of policy and replays after it.
-* **2 by [X6](experiments/security-interleavings/README.md), security under interleavings.**
-  * Check-then-act exceeds the cap in 4 of 6 interleavings, and a contract that pays before it
-    debits pays ten times.
-  * ZTES does neither, by its agenda and in 20 runs by parallel workers.
-* **2 by [X7](experiments/fixed-points/README.md), fixed points and fair orders.** A cap reaches one
-  of two incomparable fixed points depending on the order, while a monotone control reaches one
-  outcome through six histories.
-* **4 by [X8](experiments/execution-tensor/README.md), the execution tensor and its continuous
-  representations:**
-  * the spectrum of a governed rhythm;
-  * levels in antiphase;
-  * phase coherence that jumps at the first consequence of a governed change;
-  * forensic queries in logarithmic comparisons.
-* **3 by [X9](experiments/case-models/README.md), two cases of §2.5 as models of the decision at the
-  admission boundary,** from the published reports and only as supplements to the paper:
-  * The DAO and the 737 MAX each have two gaps: the projection that the paper names, and a
-    decision that does not read what it has already admitted;
-  * the corrections that were adopted close both, and ZTES makes their decisions over its record.
-* **3 hold under a narrower condition,** and a fourth concerns OP8 ([Conditions](docs/conditions.md)):
-  * the ranks of Lemma 1 under the standard coding;
-  * a cumulative cap in Corollary 1;
-  * one of two readings of Definition C.2;
-  * the spectrum, which is injective on the coordinates of a record, not on the record.
-* **2 are out of scope:** the rest of the survey (X9 executes two of its cases) and the open
-  problems OP1–OP7.
+## The paper, section by section
 
-![The rhythm of a governed record as a continuous spectrum (study X8)](experiments/execution-tensor/figures/spectrum.png)
+Each row gives what a part of the paper states, what this repository executes for it, and its rows in
+[the table of 32 claims](docs/claims.md).
 
-*Study X8: every admission leaves an imprint of modulus 1, and their sum over a window is a continuous
-function of frequency. Before a governed change the audits of the record come every 9 events, after
-it every 6, and the spectrum shows each rhythm as a comb of peaks.*
+| Paper | What it states | Executed by | Claims |
+|---|---|---|---|
+| §1, §2.1–2.4 | the problem of verifying agentic AI; the state of the art | a survey; its cases and its taxonomy are executed under §2.5 and §2.6 | — |
+| §2.5 | four historical cases, each an instance of one dimension of incompleteness | [X9](experiments/case-models/README.md) (The DAO, the 737 MAX) and [X11](experiments/governance-cases/README.md) (Knight Capital, Equifax), from the published reports: each case has more than the one gap named | 26 |
+| §2.6–2.7 | Table 2, the taxonomy of mechanisms; Tasks 3 and 4 | [X10](experiments/verifier-taxonomy/README.md): the eight mechanisms measured; one entry holds under a condition ([U5](docs/conditions.md#u5-smart-contracts-and-the-evolution-of-τ-table-2-26)) | 26, 28 |
+| §3–§4 | the running example; why guardrails are incomplete | [X5](experiments/guardrail-limits/README.md): five scenarios, four guardrails of increasing access, and ZTES | 1, 7 |
+| §5 | rank separation, Axiom 0, time as a projection | ranks computed ([U1](docs/conditions.md#u1-rank-separation-lemma-1-51-appendix-a2)); Axiom 0 in every system; `aco` | 8, 9, 10 |
+| §6 | Lemma 2, Theorem 1 (i)–(iv), the corollary on bypass, Theorem 2 | [X5](experiments/guardrail-limits/README.md), with an exhaustive family for Lemma 2; [X6](experiments/security-interleavings/README.md) and [X9](experiments/case-models/README.md) for (iii) | 2–6 |
+| §7.1–7.4 | the composite criterion, governed change, security under one admission boundary, replay | `agent`, `sqrt2`, `dedekind-cut`, `llm-tour`; [X6](experiments/security-interleavings/README.md) for TOCTOU, races and reentrancy | 11–16 |
+| §7.5 | the execution tensor and its spectrum | [X8](experiments/execution-tensor/README.md) | 23 |
+| §7.6–7.7 | ZTES as the substrate; guardrails as τ-specialisations (Tables 5, 6) | this repository runs on ZTES; [X10](experiments/verifier-taxonomy/README.md) | 25, 28 |
+| §8.1–8.3 | evolutive consensus, the partition of the event universe, fixed points | `ksat`, `passage`; [X7](experiments/fixed-points/README.md); [X12](experiments/partition-lookahead/README.md) | 17–19, 29 |
+| §8.4 | monotone criteria as a sufficient condition | [X7](experiments/fixed-points/README.md) and [U2](docs/conditions.md#u2-monotone-criteria-and-the-fixed-point-corollary-1-8384) | 20 |
+| §9.1 | the minimal implementation contract | [the contract and ZTES Minimal](docs/contract.md) | 25 |
+| §9.2 | open problems OP1–OP8 | OP8 [X8](experiments/execution-tensor/README.md); OP1 (b) [X13](experiments/admission-cost/README.md); OP2 [X14](experiments/checkpoint-frontier/README.md); OP6 in OEE Blockchain | 27, 31, 32 |
+| §10 | limitations; predictive safety; the cost of context | [limitations](docs/limitations.md); [X12](experiments/partition-lookahead/README.md); [X13](experiments/admission-cost/README.md) | 30, 31 |
+| App. A | proof sketches: ranks, Axiom 0, projection loss, Cohen's forcing | ranks computed ([U1](docs/conditions.md#u1-rank-separation-lemma-1-51-appendix-a2)); the proofs are in the paper | 8 |
+| App. B | every event is a proof; Theorem 3 | replay of every system; the eight defective mechanisms | 21 |
+| App. C | the execution tensor, its spectrum, forensic queries | [X8](experiments/execution-tensor/README.md), [U3, U4](docs/conditions.md#u3-the-coordinates-of-the-execution-tensor-definition-c2-lemma-c1) | 22–24 |
+
+**The registered studies.** Ten studies, X5–X14, were registered before their first run.
+* In eight of them every prediction holds.
+* In X13 and X14 three of five hold. The two that do not are reported with their causes, found by an
+  analysis labelled post hoc.
 
 ## Run it
 
 ```bash
 pip install -r requirements.txt          # Python 3.12 or later; installs ZTES Minimal 0.1.5
-python -m pytest -q                      # the copies, the claims, the conditions, the documentation (under a minute)
-python scripts/conditions.py             # the tables of the conditions
-python experiments/guardrail-limits/run.py --check   # study X5 computed again and compared (under a second)
-python experiments/execution-tensor/run.py --check    # and so for X6 (security-interleavings), X7 (fixed-points), X8, X9 (case-models)
-python -m ztes run examples/ksat/random20
+python scripts/check.py                  # every test, and every study computed again and compared (a few minutes)
+python -m ztes run examples/sqrt2        # one system: its record, its replay and its expected end
 ```
+
+* **Without GitHub.** `requirements.txt` installs ZTES Minimal from GitHub at the revision of release
+  0.1.5. The same release is archived at https://doi.org/10.5281/zenodo.25577484: download its
+  archive and install it with `pip install "<archive>[test]"`.
+* **One study.** Each study runs on its own with `python experiments/<study>/run.py`, and with
+  `--check` it computes again and compares.
 
 ## What is here
 
 | Path | Contents |
 |---|---|
-| [`docs/`](docs/claims.md) | the table of claims, the conditions, the implementation contract |
-| [`experiments/`](experiments/README.md) | the five registered studies X5–X9, each with its design, systems, driver and results; `agents.py`, the systems shared by X6 and X7 |
+| [`docs/`](docs/primer.md) | from the paper to the code; the table of claims; the conditions; the limitations; the implementation contract |
+| [`experiments/`](experiments/README.md) | the ten registered studies X5–X14, each with its design, systems, driver and results; `agents.py`, the systems shared by X6 and X7 |
 | [`examples/`](examples/README.md) | systems copied unchanged from ZTES Minimal 0.1.5 and OEE Heuristic Agents 1.1.0, with their digests |
-| `scripts/conditions.py` | the computations behind the conditions |
-| `tests/` | the copies match their digests and replay; every check of the table; the conditions; the documentation |
+| `scripts/` | `check.py`, every check with one command; `conditions.py`, the computations behind the conditions |
+| `tests/` | the copies match their digests and replay; every check of the table; every study; the documentation |
+| [`CHANGELOG.md`](CHANGELOG.md) | what changed |
 
 ## Cite
 

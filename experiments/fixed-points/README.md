@@ -11,14 +11,6 @@ control? And what does the set operator of the corollary do with the same candid
 points is reached. With the monotone control, one outcome is reached through six different histories.
 The set operator admits, for the cap, a set that no order of admission can reach.
 
-## Run it
-
-```bash
-python experiments/fixed-points/run.py            # under a second
-python experiments/fixed-points/run.py --check    # computes again and compares (the worker runs are checked by their predictions)
-python -m ztes run experiments/fixed-points/systems/K-abc
-```
-
 ## Results
 
 Agents a, b and c propose transfers to XY of 12,000, 9,000 and 8,000 at once.
@@ -57,6 +49,21 @@ Agents a, b and c propose transfers to XY of 12,000, 9,000 and 8,000 at once.
   against the same record and admits 29,000, which no order of Axiom 0 reaches. With one admission
   at a time ([Conditions, U2](../../docs/conditions.md#u2-monotone-criteria-and-the-fixed-point-corollary-1-8384)),
   every end is admissible.
+
+## What the results do not show
+
+* Termination here follows from the finite set of candidates and the growth of the record, not from
+  monotonicity.
+* Criteria over windows of the record, which OP3 leaves open, are not treated here; X13 measures what
+  a window costs.
+
+## Run it
+
+```bash
+python experiments/fixed-points/run.py            # under a second
+python experiments/fixed-points/run.py --check    # computes again and compares (the worker runs are checked by their predictions)
+python -m ztes run experiments/fixed-points/systems/K-abc
+```
 
 ## Files
 
