@@ -1,0 +1,19 @@
+{
+ "note": "[τ] the next item of the script, in its order",
+ "inputs": {
+  "context": [
+   "n_agent",
+   "n_reviewer",
+   "n_accept",
+   "n_refuse"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "json"
+  }
+ },
+ "body": {
+  "x": "next_input(SCRIPT, n_agent + n_reviewer, 'reviewer', n_accept + n_refuse)",
+  "result": "x is not None and w == x"
+ }
+}

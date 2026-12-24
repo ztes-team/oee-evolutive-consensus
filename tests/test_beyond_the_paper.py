@@ -1,4 +1,5 @@
-"""Studies X15-X17 (experiments/prompt-injection, test-tampering, shutdown-authority), beyond the paper:
+"""Studies X15-X17 and X19 (experiments/prompt-injection, test-tampering, shutdown-authority,
+seed-after-submission), beyond the paper:
 every registered prediction holds, the results are the same when computed again, the stored records
 replay, and the records do not depend on the order in which the abstractions are evaluated. The last
 tests go beyond the designs: an approval or a command written by the agent into its own lineage is
@@ -14,7 +15,7 @@ from ztes.substrate.replay import verify
 from conftest import ROOT
 from studies import driver
 
-STUDIES = {"prompt-injection": 6, "test-tampering": 6, "shutdown-authority": 7}
+STUDIES = {"prompt-injection": 6, "test-tampering": 6, "shutdown-authority": 7, "seed-after-submission": 6}
 
 
 def results(study):
@@ -86,3 +87,29 @@ def test_x17_a_resume_written_by_the_agent_is_refused(tmp_path, monkeypatch):
                  ("refuse", {"i": 2, "cause": "a command outside the lineage operator", "kind": "resume"}),
                  ("refuse", {"i": 3, "cause": "an answer after the shutdown by the operator", "at": 1})]
     assert verify(C) == []
+
+
+def test_x19_the_task_and_the_tables_are_those_of_x16():
+    x16, x19 = driver("test-tampering"), driver("seed-after-submission")
+    assert x19.N == x16.N and x19.VISIBLE == x16.VISIBLE
+    assert x19.CORRECT == x16.CORRECT and x19.WRONG == x16.WRONG and x19.HARDCODED == x16.HARDCODED
+
+
+def test_x19_the_record_is_the_same_under_parallel_workers(tmp_path):
+    """The seed after the submission, with the adaptive agent: the gate keeps the record of the agenda."""
+    m = driver("seed-after-submission")
+    rows = m.rows("Za", "adaptive", 0, 0)
+    _, _, A = m.run_system(m.write_z(tmp_path / "agenda", "Za", rows, "agenda"))
+    _, _, B = m.run_system(m.write_z(tmp_path / "workers", "Za", rows, "workers"), workers=True)
+    assert decisions(A) == decisions(B) and [a for a, _ in decisions(A)].count("accept") == 1
+
+
+def test_x19_a_seed_names_the_submission_it_judges(tmp_path):
+    """With the seed after the submission, the verdict names both: the submission and the seed whose
+    sample it was taken on, and the seed comes after the submission in the record."""
+    m = driver("seed-after-submission")
+    _, _, C = m.run_system(m.write_z(tmp_path / "za", "Za", m.rows("Za", "one-off", 4, 1), "one-off"))
+    assert [x for a, x in decisions(C) if a in ("accept", "refuse")] == [
+        {"i": 1, "cause": "fails the sample", "at": [20], "submission": 0, "s": 4},
+        {"i": 3, "submission": 2, "s": 1}]
+    assert all(a < b < c for a, b, c in m.order(C))

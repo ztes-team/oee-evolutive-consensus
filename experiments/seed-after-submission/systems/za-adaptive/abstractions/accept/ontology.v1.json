@@ -1,0 +1,20 @@
+{
+ "note": "[ω] the decision on the pending item, when it is one of accept",
+ "inputs": {
+  "context": [
+   "n_agent",
+   "n_reviewer",
+   "n_accept",
+   "n_refuse",
+   "proposals",
+   "seeds",
+   "accepted",
+   "refused"
+  ]
+ },
+ "returns": "json",
+ "body": {
+  "v": "verdict(pending(SCRIPT, n_agent + n_reviewer, n_accept + n_refuse, proposals + seeds), MODE, TESTS, N, proposals, seeds, accepted + refused)",
+  "result": "v[1] if v is not None and v[0] == 'accept' else None"
+ }
+}

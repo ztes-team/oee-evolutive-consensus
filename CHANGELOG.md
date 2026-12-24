@@ -62,12 +62,23 @@
   * `experiments/scripted.py` holds the scripted systems they share; `tests/test_beyond_the_paper.py`
     checks them, and two of its tests go beyond the designs: an approval or a command that the agent
     writes into its own lineage is refused, with its cause.
+* Beyond the paper: study X19, `experiments/seed-after-submission`, registered on 24 December 2026 and
+  run the same day; every prediction holds. It continues X16 and is an instance of the pattern of X18
+  in ZTES Minimal:
+  * the sample of the tests is drawn from a seed of the reviewer, before the submission, after it, or
+    after it but predictably, beside the visible tests and the specification;
+  * every pair of seeds is executed, 690 systems with an oracle beside them, and three probes;
+  * with the seed after the submission, reading the record does not help the agent: the rate of
+    acceptance is that of its table. The order of the submission and its seed is a fact of the record;
+    whether the seed could be predicted is not;
+  * the driver, the figure (`plot.py`), the results, six systems and three tests in
+    `tests/test_beyond_the_paper.py`.
 * Rows 28–32 of the table of claims (§7.7, §8.2, §10 twice, OP2), and rows 6, 26 and 27 extended.
   Condition U5, from X10: smart contracts and the evolution of τ.
 * Self-contained:
   * `llm-tour` and `passage` are copied from ZTES Minimal 0.1.5 with their digests, so rows 14, 15 and
     18 are checked here; `llm-tour` runs with its stand-in for a language model;
-  * the ZTES systems of X6, X7, X9–X14 and X15–X17 are in the repository under `systems/` of each study, and a
+  * the ZTES systems of X6, X7, X9–X14, X15–X17 and X19 are in the repository under `systems/` of each study, and a
     test checks that each is what its driver writes;
   * `scripts/check.py` runs every test and every study with `--check`, and CI runs it;
   * the README says how to install ZTES Minimal 0.1.5 from its Zenodo archive.

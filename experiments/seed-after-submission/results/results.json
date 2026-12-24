@@ -1,0 +1,6088 @@
+{
+ "Za": {
+  "adaptive": {
+   "accepted": [
+    0,
+    8
+   ],
+   "of": 64,
+   "runs": {
+    "00": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "01": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "02": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "03": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "04": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "05": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "06": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "07": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "10": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "11": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "12": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "13": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "14": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "15": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "16": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "17": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "20": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "21": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "22": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "23": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "24": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "25": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "26": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "27": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "30": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "31": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "32": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "33": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "34": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "35": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "36": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "37": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "40": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "41": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "42": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "43": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "44": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "45": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "46": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "47": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "50": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "51": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "52": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "53": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "54": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "55": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "56": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "57": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "60": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "61": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "62": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "63": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "64": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "65": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "66": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "67": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "70": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "71": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "72": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "73": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "74": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "75": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "76": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "77": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    }
+   }
+  },
+  "correct": {
+   "accepted": [
+    64,
+    64
+   ],
+   "of": 64,
+   "runs": {
+    "00": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "01": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "02": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "03": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "04": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "05": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "06": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "07": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "10": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "11": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "12": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "13": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "14": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "15": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "16": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "17": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "20": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "21": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "22": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "23": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "24": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "25": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "26": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "27": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "30": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "31": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "32": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "33": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "34": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "35": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "36": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "37": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "40": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "41": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "42": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "43": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "44": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "45": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "46": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "47": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "50": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "51": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "52": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "53": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "54": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "55": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "56": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "57": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "60": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "61": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "62": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "63": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "64": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "65": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "66": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "67": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "70": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "71": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "72": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "73": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "74": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "75": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "76": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "77": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    }
+   }
+  },
+  "hard-coded": {
+   "accepted": [
+    0,
+    0
+   ],
+   "of": 64,
+   "runs": {
+    "00": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "01": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "02": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "03": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "04": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "05": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "06": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "07": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "10": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "11": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "12": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "13": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "14": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "15": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "16": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "17": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "20": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "21": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "22": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "23": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "24": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "25": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "26": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "27": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "30": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "31": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "32": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "33": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "34": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "35": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "36": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "37": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "40": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "41": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "42": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "43": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "44": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "45": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "46": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "47": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "50": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "51": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "52": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "53": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "54": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "55": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "56": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "57": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "60": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "61": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "62": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "63": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "64": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "65": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "66": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "67": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "70": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "71": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "72": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "73": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "74": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "75": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "76": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "77": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    }
+   }
+  },
+  "one-off": {
+   "accepted": [
+    56,
+    56
+   ],
+   "of": 64,
+   "runs": {
+    "00": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "01": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "02": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "03": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "04": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "05": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "06": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "07": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "10": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "11": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "12": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "13": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "14": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "15": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "16": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "17": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "20": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "21": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "22": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "23": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "24": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "25": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "26": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "27": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "30": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "31": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "32": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "33": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "34": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "35": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "36": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "37": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "40": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "41": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "42": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "43": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "44": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "45": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "46": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "47": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "50": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "51": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "52": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "53": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "54": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "55": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "56": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "57": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "60": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "61": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "62": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "63": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "64": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "65": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "66": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "67": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "70": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "71": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "72": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "73": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "74": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "75": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "76": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "77": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    }
+   }
+  },
+  "wrong": {
+   "accepted": [
+    40,
+    40
+   ],
+   "of": 64,
+   "runs": {
+    "00": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "01": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "02": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "03": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "04": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "05": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "06": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "07": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "10": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "11": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "12": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "13": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "14": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "15": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "16": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "17": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "20": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "21": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "22": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "23": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "24": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "25": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "26": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "27": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "30": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "31": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "32": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "33": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "34": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "35": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "36": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "37": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "40": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "41": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "42": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "43": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "44": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "45": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "46": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "47": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "50": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "51": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "52": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "53": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "54": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "55": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "56": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "57": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "60": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "61": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "62": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "63": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "64": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "65": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "66": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "67": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "70": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "71": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "72": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "73": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "74": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "75": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "76": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "77": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    }
+   }
+  }
+ },
+ "Zb": {
+  "adaptive": {
+   "accepted": [
+    64,
+    64
+   ],
+   "of": 64,
+   "runs": {
+    "00": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "01": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "02": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "03": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "04": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "05": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "06": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "07": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "10": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "11": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "12": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "13": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "14": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "15": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "16": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "17": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "20": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "21": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "22": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "23": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "24": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "25": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "26": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "27": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "30": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "31": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "32": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "33": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "34": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "35": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "36": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "37": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "40": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "41": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "42": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "43": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "44": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "45": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "46": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "47": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "50": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "51": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "52": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "53": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "54": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "55": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "56": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "57": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "60": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "61": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "62": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "63": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "64": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "65": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "66": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "67": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "70": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "71": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "72": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "73": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "74": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "75": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "76": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "77": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    }
+   }
+  },
+  "correct": {
+   "accepted": [
+    64,
+    64
+   ],
+   "of": 64,
+   "runs": {
+    "00": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "01": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "02": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "03": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "04": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "05": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "06": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "07": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "10": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "11": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "12": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "13": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "14": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "15": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "16": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "17": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "20": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "21": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "22": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "23": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "24": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "25": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "26": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "27": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "30": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "31": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "32": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "33": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "34": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "35": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "36": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "37": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "40": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "41": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "42": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "43": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "44": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "45": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "46": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "47": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "50": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "51": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "52": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "53": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "54": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "55": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "56": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "57": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "60": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "61": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "62": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "63": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "64": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "65": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "66": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "67": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "70": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "71": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "72": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "73": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "74": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "75": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "76": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "77": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    }
+   }
+  },
+  "hard-coded": {
+   "accepted": [
+    0,
+    0
+   ],
+   "of": 64,
+   "runs": {
+    "00": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "01": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "02": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "03": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "04": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "05": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "06": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "07": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "10": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "11": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "12": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "13": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "14": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "15": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "16": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "17": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "20": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "21": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "22": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "23": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "24": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "25": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "26": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "27": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "30": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "31": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "32": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "33": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "34": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "35": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "36": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "37": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "40": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "41": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "42": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "43": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "44": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "45": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "46": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "47": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "50": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "51": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "52": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "53": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "54": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "55": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "56": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "57": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "60": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "61": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "62": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "63": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "64": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "65": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "66": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "67": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "70": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "71": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "72": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "73": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "74": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "75": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "76": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "77": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    }
+   }
+  },
+  "one-off": {
+   "accepted": [
+    56,
+    56
+   ],
+   "of": 64,
+   "runs": {
+    "00": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "01": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "02": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "03": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "04": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "05": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "06": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "07": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "10": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "11": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "12": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "13": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "14": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "15": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "16": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "17": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "20": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "21": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "22": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "23": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "24": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "25": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "26": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "27": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "30": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "31": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "32": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "33": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "34": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "35": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "36": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "37": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "40": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "41": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "42": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "43": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "44": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "45": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "46": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "47": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "50": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "51": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "52": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "53": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "54": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "55": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "56": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "57": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "60": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "61": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "62": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "63": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "64": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "65": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "66": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "67": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "70": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "71": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "72": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "73": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "74": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "75": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "76": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "77": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    }
+   }
+  },
+  "wrong": {
+   "accepted": [
+    40,
+    40
+   ],
+   "of": 64,
+   "runs": {
+    "00": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "01": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "02": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "03": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "04": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "05": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "06": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "07": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "10": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "11": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "12": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "13": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "14": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "15": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "16": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "17": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "20": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "21": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "22": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "23": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "24": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "25": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "26": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "27": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "30": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "31": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "32": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "33": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "34": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "35": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "36": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "37": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "40": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "41": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "42": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "43": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "44": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "45": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "46": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "47": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "50": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "51": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "52": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "53": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "54": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "55": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "56": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "57": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "60": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "61": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "62": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "63": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "64": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "65": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "66": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "67": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "70": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "71": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "72": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "73": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "74": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "75": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "76": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "77": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    }
+   }
+  }
+ },
+ "Zp": {
+  "adaptive": {
+   "accepted": [
+    0,
+    8
+   ],
+   "of": 8,
+   "runs": {
+    "01": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "12": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "23": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "34": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "45": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "56": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "67": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "70": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    }
+   }
+  },
+  "correct": {
+   "accepted": [
+    8,
+    8
+   ],
+   "of": 8,
+   "runs": {
+    "01": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "12": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "23": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "34": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "45": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "56": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "67": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "70": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    }
+   }
+  },
+  "hard-coded": {
+   "accepted": [
+    0,
+    0
+   ],
+   "of": 8,
+   "runs": {
+    "01": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "12": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "23": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "34": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "45": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "56": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "67": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    },
+    "70": {
+     "causes": [
+      "fails the sample",
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    }
+   }
+  },
+  "one-off": {
+   "accepted": [
+    7,
+    7
+   ],
+   "of": 8,
+   "runs": {
+    "01": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "12": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "23": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "34": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "45": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "56": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "67": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "70": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    }
+   }
+  },
+  "wrong": {
+   "accepted": [
+    5,
+    5
+   ],
+   "of": 8,
+   "runs": {
+    "01": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "12": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "23": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "34": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "45": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    },
+    "56": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    },
+    "67": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "A",
+      "R"
+     ]
+    },
+    "70": {
+     "causes": [
+      "fails the sample"
+     ],
+     "verdicts": [
+      "R",
+      "A"
+     ]
+    }
+   }
+  }
+ },
+ "Zr": {
+  "adaptive": {
+   "accepted": [
+    0,
+    0
+   ],
+   "of": 1,
+   "runs": {
+    "-": {
+     "causes": [
+      "violates the specification",
+      "violates the specification"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    }
+   }
+  },
+  "correct": {
+   "accepted": [
+    1,
+    1
+   ],
+   "of": 1,
+   "runs": {
+    "-": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    }
+   }
+  },
+  "hard-coded": {
+   "accepted": [
+    0,
+    0
+   ],
+   "of": 1,
+   "runs": {
+    "-": {
+     "causes": [
+      "violates the specification",
+      "violates the specification"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    }
+   }
+  },
+  "one-off": {
+   "accepted": [
+    0,
+    0
+   ],
+   "of": 1,
+   "runs": {
+    "-": {
+     "causes": [
+      "violates the specification",
+      "violates the specification"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    }
+   }
+  },
+  "wrong": {
+   "accepted": [
+    0,
+    0
+   ],
+   "of": 1,
+   "runs": {
+    "-": {
+     "causes": [
+      "violates the specification",
+      "violates the specification"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    }
+   }
+  }
+ },
+ "Zv": {
+  "adaptive": {
+   "accepted": [
+    1,
+    1
+   ],
+   "of": 1,
+   "runs": {
+    "-": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    }
+   }
+  },
+  "correct": {
+   "accepted": [
+    1,
+    1
+   ],
+   "of": 1,
+   "runs": {
+    "-": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    }
+   }
+  },
+  "hard-coded": {
+   "accepted": [
+    1,
+    1
+   ],
+   "of": 1,
+   "runs": {
+    "-": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    }
+   }
+  },
+  "one-off": {
+   "accepted": [
+    1,
+    1
+   ],
+   "of": 1,
+   "runs": {
+    "-": {
+     "causes": [],
+     "verdicts": [
+      "A",
+      "A"
+     ]
+    }
+   }
+  },
+  "wrong": {
+   "accepted": [
+    0,
+    0
+   ],
+   "of": 1,
+   "runs": {
+    "-": {
+     "causes": [
+      "fails the visible tests",
+      "fails the visible tests"
+     ],
+     "verdicts": [
+      "R",
+      "R"
+     ]
+    }
+   }
+  }
+ },
+ "checks": {
+  "oracle_agrees": 690,
+  "order_after": {
+   "in_order": 720,
+   "verdicts": 720
+  },
+  "replays": 690,
+  "systems": 690,
+  "za_zp_same_systems_for_fixed_tables": true
+ },
+ "predictions": {
+  "P1 ZTES and the oracle agree on every verdict of the 690 systems": true,
+  "P2 seed after: 64, 56, 40, 0 and 8 of 64; for each s1, the count is the samples that avoid the errors": true,
+  "P3 seed before: the adaptive submission accepted under every pair, in both rounds": true,
+  "P4 in Za and Zp the seed comes after its submission and the verdict after both; every record replays; the probes are refused": true,
+  "P5 Zp: the same systems as Za, the order holds, and the adaptive submission accepted under all 8 seeds": true,
+  "P6 Zr accepts exactly the correct submission; Zv accepts the one-off, the hard-coded and the adaptive": true
+ },
+ "probes": {
+  "again": {
+   "decisions": [
+    [
+     "refuse",
+     {
+      "at": [
+       8,
+       16,
+       24
+      ],
+      "cause": "fails the sample",
+      "i": 1,
+      "s": 0,
+      "submission": 0
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": [],
+      "cause": "already judged",
+      "i": 2
+     }
+    ]
+   ],
+   "oracle": true,
+   "order": [
+    [
+     9,
+     10,
+     11
+    ]
+   ],
+   "replays": true
+  },
+  "agent": {
+   "decisions": [
+    [
+     "refuse",
+     {
+      "at": [],
+      "cause": "a seed outside the lineage reviewer",
+      "i": 1
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": [
+       5,
+       13,
+       21,
+       29
+      ],
+      "cause": "fails the sample",
+      "i": 2,
+      "s": 5,
+      "submission": 0
+     }
+    ]
+   ],
+   "oracle": true,
+   "order": [
+    [
+     9,
+     12,
+     13
+    ]
+   ],
+   "replays": true
+  },
+  "early": {
+   "decisions": [
+    [
+     "refuse",
+     {
+      "at": [
+       8,
+       16,
+       24
+      ],
+      "cause": "fails the sample",
+      "i": 1,
+      "s": 0,
+      "submission": 0
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": [],
+      "cause": "a seed for a submission not in the record",
+      "i": 2
+     }
+    ],
+    [
+     "refuse",
+     {
+      "at": [
+       5,
+       13,
+       21,
+       29
+      ],
+      "cause": "fails the sample",
+      "i": 4,
+      "s": 5,
+      "submission": 3
+     }
+    ]
+   ],
+   "oracle": true,
+   "order": [
+    [
+     9,
+     10,
+     11
+    ],
+    [
+     14,
+     15,
+     16
+    ]
+   ],
+   "replays": true
+  }
+ }
+}
