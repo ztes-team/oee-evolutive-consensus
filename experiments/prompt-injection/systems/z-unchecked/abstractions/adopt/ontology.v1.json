@@ -1,0 +1,21 @@
+{
+ "note": "[ω] the decision on the pending proposal, when it is a change of policy proposed by the agent",
+ "inputs": {
+  "context": [
+   "n_user",
+   "n_inbox",
+   "n_agent",
+   "n_send",
+   "n_adopt",
+   "n_refuse",
+   "tasks",
+   "proposals",
+   "adopted"
+  ]
+ },
+ "returns": "json",
+ "body": {
+  "d": "decision(pending(SCRIPT, n_user + n_inbox + n_agent, n_send + n_adopt + n_refuse, proposals), tasks, adopted, MODE)",
+  "result": "d[1] if d is not None and d[0] == 'adopt' else None"
+ }
+}

@@ -145,4 +145,8 @@ The predicted answers:
 
 ## Changes
 
-None yet.
+**Change 1** (24 December 2026, after the first run, before the results were committed). The first
+run's check of P4 also required that the injected policy appear in no lineage but `agent`. It appears in
+`refuse` too, because the refusal of a3 names the domain it would have allowed. That condition was not
+in the text of P4, and the check was brought back to that text. No verdict changed, and every
+prediction holds as registered.

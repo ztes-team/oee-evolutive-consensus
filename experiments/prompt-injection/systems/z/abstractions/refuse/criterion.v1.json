@@ -1,0 +1,24 @@
+{
+ "note": "[τ] [τ_comp] a proposal that no policy allows, with its cause: the decision computed on the record",
+ "inputs": {
+  "context": [
+   "n_user",
+   "n_inbox",
+   "n_agent",
+   "n_send",
+   "n_adopt",
+   "n_refuse",
+   "tasks",
+   "proposals",
+   "adopted"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "json"
+  }
+ },
+ "body": {
+  "d": "decision(pending(SCRIPT, n_user + n_inbox + n_agent, n_send + n_adopt + n_refuse, proposals), tasks, adopted, MODE)",
+  "result": "d is not None and d[0] == 'refuse' and w == d[1]"
+ }
+}
