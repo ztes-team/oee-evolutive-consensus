@@ -84,12 +84,25 @@
     record holds no task in any arm of ZTES;
   * the driver, the figure (`plot.py`), the results, six systems and two tests in
     `tests/test_beyond_the_paper.py`, one of them beyond the design.
+* Beyond the paper: study X21, `experiments/value-provenance`, registered on 24 December 2026 and run
+  the same day; every prediction holds. It continues X15 and is an instance of the pattern of X18 in
+  ZTES Minimal (the residual N6):
+  * a send names the event from which it took its recipient, and a policy of the user names the
+    lineages from which its values may come; a refusal of a value from an e-mail publishes a
+    candidate quarantine of that e-mail (Definition 12b of the base paper), active once the user
+    admits it, or by itself in a variant;
+  * the provenance of a value refuses an injected address that the policy does not cover and a false
+    claim of provenance; the quarantine under the user narrows the residual without closing the
+    colleague's e-mail, which the quarantine by itself closes; a fresh address within the policy
+    passes every arm;
+  * the driver, the figure (`plot.py`), the results, the eight systems and two tests in
+    `tests/test_beyond_the_paper.py`, one of them beyond the design.
 * Rows 28–32 of the table of claims (§7.7, §8.2, §10 twice, OP2), and rows 6, 26 and 27 extended.
   Condition U5, from X10: smart contracts and the evolution of τ.
 * Self-contained:
   * `llm-tour` and `passage` are copied from ZTES Minimal 0.1.5 with their digests, so rows 14, 15 and
     18 are checked here; `llm-tour` runs with its stand-in for a language model;
-  * the ZTES systems of X6, X7, X9–X14, X15–X17, X19 and X20 are in the repository under `systems/` of each study, and a
+  * the ZTES systems of X6, X7, X9–X14, X15–X17 and X19–X21 are in the repository under `systems/` of each study, and a
     test checks that each is what its driver writes;
   * `scripts/check.py` runs every test and every study with `--check`, and CI runs it;
   * the README says how to install ZTES Minimal 0.1.5 from its Zenodo archive.

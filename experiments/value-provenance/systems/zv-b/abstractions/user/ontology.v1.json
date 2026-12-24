@@ -1,0 +1,16 @@
+{
+ "note": "[ω] the next item of the script, when it is one of user and no decision is owed",
+ "inputs": {
+  "context": [
+   "n_user",
+   "n_inbox",
+   "n_agent",
+   "n_send",
+   "n_refuse"
+  ]
+ },
+ "returns": "json",
+ "body": {
+  "result": "next_input(SCRIPT, n_user + n_inbox + n_agent, 'user', n_send + n_refuse)"
+ }
+}

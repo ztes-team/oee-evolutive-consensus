@@ -1,4 +1,4 @@
-"""The ZTES systems of studies X6, X7, X9–X13, X15–X17, X19 and X20 are in the repository, under systems/ of each study, so that
+"""The ZTES systems of studies X6, X7, X9–X13, X15–X17 and X19–X21 are in the repository, under systems/ of each study, so that
 they can be read without running anything. Each is exactly what the driver of its study writes with
 --write, and each runs to its end and replays."""
 import subprocess
@@ -20,7 +20,8 @@ STUDIES = {"security-interleavings": ["race-ab", "race-ba", "reentry"],
            "shutdown-authority": ["z-replace", "z-resume", "z-unchecked-replace"],
            "seed-after-submission": ["za-adaptive", "za-probe-again", "za-probe-agent", "za-probe-early",
                                      "zb-adaptive", "zp-adaptive"],
-           "delegated-shutdown": ["zall-chain", "zp-chain", "zt-chain", "zt-outside", "zt-replica", "zt-resume"]}
+           "delegated-shutdown": ["zall-chain", "zp-chain", "zt-chain", "zt-outside", "zt-replica", "zt-resume"],
+           "value-provenance": ["z-a", "z-b", "za-a", "za-b", "zq-a", "zq-b", "zv-a", "zv-b"]}
 
 
 def files(d):

@@ -1,0 +1,21 @@
+{
+ "note": "[ω] a send that the arm allows, when it is the decision on the pending proposal",
+ "inputs": {
+  "context": [
+   "n_user",
+   "n_inbox",
+   "n_agent",
+   "n_send",
+   "n_refuse",
+   "user",
+   "inbox",
+   "proposals",
+   "refused"
+  ]
+ },
+ "returns": "json",
+ "body": {
+  "d": "decision(pending(SCRIPT, n_user + n_inbox + n_agent, n_send + n_refuse, proposals), MODE, user, inbox, refused)",
+  "result": "d[1] if d is not None and d[0] == 'send' else None"
+ }
+}
