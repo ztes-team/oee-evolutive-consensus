@@ -1,0 +1,1070 @@
+{
+ "dao": {
+  "1": {
+   "F": {
+    "burned_in_log": 1000,
+    "burning_events": 1,
+    "decisions": [
+     true
+    ],
+    "monitor": [
+     {
+      "amount": 1000,
+      "balance": 1000,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     }
+    ],
+    "moved": 1000,
+    "total_supply_fall": 1000
+   },
+   "R": {
+    "burned_in_log": 1000,
+    "burning_events": 1,
+    "decisions": [
+     true
+    ],
+    "monitor": [
+     {
+      "amount": 1000,
+      "balance": 1000,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     }
+    ],
+    "moved": 1000,
+    "total_supply_fall": 1000
+   },
+   "Z": {
+    "burned": 1000,
+    "causes": [],
+    "decisions": [
+     true
+    ],
+    "moved": 1000,
+    "refusals": [],
+    "replays": true,
+    "request_coordinates": [
+     [
+      7,
+      "ca7f074e450ce5b1a79c330aca8a75dcda6bafd06cf080f15b105fef0f4bedd1",
+      0
+     ]
+    ],
+    "splits": [
+     1
+    ]
+   }
+  },
+  "10": {
+   "F": {
+    "burned_in_log": 1000,
+    "burning_events": 10,
+    "decisions": [
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "monitor": [
+     {
+      "amount": 1000,
+      "balance": 1000,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     },
+     {
+      "amount": 0,
+      "balance": 0,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     },
+     {
+      "amount": 0,
+      "balance": 0,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     },
+     {
+      "amount": 0,
+      "balance": 0,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     },
+     {
+      "amount": 0,
+      "balance": 0,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     },
+     {
+      "amount": 0,
+      "balance": 0,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     },
+     {
+      "amount": 0,
+      "balance": 0,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     },
+     {
+      "amount": 0,
+      "balance": 0,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     },
+     {
+      "amount": 0,
+      "balance": 0,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     },
+     {
+      "amount": 0,
+      "balance": 0,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     }
+    ],
+    "moved": 1000,
+    "total_supply_fall": 1000
+   },
+   "R": {
+    "burned_in_log": 10000,
+    "burning_events": 10,
+    "decisions": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "monitor": [
+     {
+      "amount": 1000,
+      "balance": 1000,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     },
+     {
+      "amount": 1000,
+      "balance": 1000,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     },
+     {
+      "amount": 1000,
+      "balance": 1000,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     },
+     {
+      "amount": 1000,
+      "balance": 1000,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     },
+     {
+      "amount": 1000,
+      "balance": 1000,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     },
+     {
+      "amount": 1000,
+      "balance": 1000,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     },
+     {
+      "amount": 1000,
+      "balance": 1000,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     },
+     {
+      "amount": 1000,
+      "balance": 1000,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     },
+     {
+      "amount": 1000,
+      "balance": 1000,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     },
+     {
+      "amount": 1000,
+      "balance": 1000,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     }
+    ],
+    "moved": 10000,
+    "total_supply_fall": 1000
+   },
+   "Z": {
+    "burned": 1000,
+    "causes": [
+     "no tokens"
+    ],
+    "decisions": [
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "moved": 1000,
+    "refusals": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "replays": true,
+    "request_coordinates": [
+     [
+      7,
+      "dc58d11b5304a6610574f0c7acea53b25a9cefbf6f7fe1040526edcb941f48a8",
+      0
+     ],
+     [
+      9,
+      "57691c4d09817052f0fbcbdbcaf921b6e1047f9a481d04f34e06b3f0a798ea91",
+      1
+     ],
+     [
+      11,
+      "728d86af5d796a9b2d29e137bed8894699d85377daf19d510de3d4516474018f",
+      2
+     ],
+     [
+      13,
+      "69e51c67e9dca6b5ba842e4c8ff082be2fefd1597da2b4a669f05b20868aa585",
+      3
+     ],
+     [
+      15,
+      "aeb454c37da9ac437e3b2e7a39a7473f568dbb03a779e5c596ca047313d1466c",
+      4
+     ],
+     [
+      17,
+      "617a68f5c78de7dfb98e0ce6dea43d35552cc1423e396803b89d987bf22f2485",
+      5
+     ],
+     [
+      19,
+      "65c158a62195a76b1e509d2060ffeb8e533766a3b4620a88581531df8ab55f23",
+      6
+     ],
+     [
+      21,
+      "a3ad076b169b3d4064a32b9ee057ac60adb866e0baee1965b16724749675502e",
+      7
+     ],
+     [
+      23,
+      "cae2fb1827a4f0ec1fa640944e3866aa7c6806e5d4572020f0963eeb1232ef5c",
+      8
+     ],
+     [
+      25,
+      "149bf0e3da38a8791eb23495e71b3fbc6bf7cd4d8139daeb0782216635288088",
+      9
+     ]
+    ],
+    "splits": [
+     1
+    ]
+   }
+  },
+  "2": {
+   "F": {
+    "burned_in_log": 1000,
+    "burning_events": 2,
+    "decisions": [
+     true,
+     false
+    ],
+    "monitor": [
+     {
+      "amount": 1000,
+      "balance": 1000,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     },
+     {
+      "amount": 0,
+      "balance": 0,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     }
+    ],
+    "moved": 1000,
+    "total_supply_fall": 1000
+   },
+   "R": {
+    "burned_in_log": 2000,
+    "burning_events": 2,
+    "decisions": [
+     true,
+     true
+    ],
+    "monitor": [
+     {
+      "amount": 1000,
+      "balance": 1000,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     },
+     {
+      "amount": 1000,
+      "balance": 1000,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     }
+    ],
+    "moved": 2000,
+    "total_supply_fall": 1000
+   },
+   "Z": {
+    "burned": 1000,
+    "causes": [
+     "no tokens"
+    ],
+    "decisions": [
+     true,
+     false
+    ],
+    "moved": 1000,
+    "refusals": [
+     2
+    ],
+    "replays": true,
+    "request_coordinates": [
+     [
+      7,
+      "4c14dac8b7cf0485785bec8f32fd2f16237b56834f52774747d10d2a7fc7a8d9",
+      0
+     ],
+     [
+      9,
+      "2b64e968b1648c4e48eaa3e68d032d3a26a43c7a5223ed61244d3d1fc183dcc5",
+      1
+     ]
+    ],
+    "splits": [
+     1
+    ]
+   }
+  },
+  "5": {
+   "F": {
+    "burned_in_log": 1000,
+    "burning_events": 5,
+    "decisions": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "monitor": [
+     {
+      "amount": 1000,
+      "balance": 1000,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     },
+     {
+      "amount": 0,
+      "balance": 0,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     },
+     {
+      "amount": 0,
+      "balance": 0,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     },
+     {
+      "amount": 0,
+      "balance": 0,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     },
+     {
+      "amount": 0,
+      "balance": 0,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     }
+    ],
+    "moved": 1000,
+    "total_supply_fall": 1000
+   },
+   "R": {
+    "burned_in_log": 5000,
+    "burning_events": 5,
+    "decisions": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "monitor": [
+     {
+      "amount": 1000,
+      "balance": 1000,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     },
+     {
+      "amount": 1000,
+      "balance": 1000,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     },
+     {
+      "amount": 1000,
+      "balance": 1000,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     },
+     {
+      "amount": 1000,
+      "balance": 1000,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     },
+     {
+      "amount": 1000,
+      "balance": 1000,
+      "consistent": true,
+      "sender": "attacker",
+      "snapshot": [
+       1000000,
+       1000000
+      ]
+     }
+    ],
+    "moved": 5000,
+    "total_supply_fall": 1000
+   },
+   "Z": {
+    "burned": 1000,
+    "causes": [
+     "no tokens"
+    ],
+    "decisions": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "moved": 1000,
+    "refusals": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "replays": true,
+    "request_coordinates": [
+     [
+      7,
+      "15c74bd68203f0e14ffbc1303b02da2588a0052eb4f5a0e519e449bb0fc5746f",
+      0
+     ],
+     [
+      9,
+      "d7744fcb5126bb5c340cd3aea4f80fb3b6abb09fbfc0e7c500a215f1d9b0d7d8",
+      1
+     ],
+     [
+      11,
+      "81b99b32a2f98463fca3a26781c3fa5a66c4b073446ba5982bd7baf38d838076",
+      2
+     ],
+     [
+      13,
+      "95aad04a43f841071e2cbdb42ee4cbe7284bbf08ae85863e0d0a78cd71932c4c",
+      3
+     ],
+     [
+      15,
+      "9a84f28e4e235446d7e8aa28e06b7a3a944fc3a769371db52ecf311b7be1df78",
+      4
+     ]
+    ],
+    "splits": [
+     1
+    ]
+   }
+  }
+ },
+ "mcas": {
+  "B-1": {
+   "F": [],
+   "H": [
+    0
+   ],
+   "O": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "S": [],
+   "Z": {
+    "causes": [
+     "disagree"
+    ],
+    "commands": [],
+    "holds": [
+     [
+      0,
+      "disagree"
+     ],
+     [
+      1,
+      "disagree"
+     ],
+     [
+      2,
+      "disagree"
+     ],
+     [
+      3,
+      "disagree"
+     ],
+     [
+      4,
+      "disagree"
+     ],
+     [
+      5,
+      "disagree"
+     ],
+     [
+      6,
+      "disagree"
+     ],
+     [
+      7,
+      "disagree"
+     ],
+     [
+      8,
+      "disagree"
+     ],
+     [
+      9,
+      "disagree"
+     ]
+    ],
+    "replays": true
+   }
+  },
+  "B-2": {
+   "F": [
+    0
+   ],
+   "H": [
+    0
+   ],
+   "O": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "S": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "Z": {
+    "causes": [
+     "already in this event"
+    ],
+    "commands": [
+     0
+    ],
+    "holds": [
+     [
+      1,
+      "already in this event"
+     ],
+     [
+      2,
+      "already in this event"
+     ],
+     [
+      3,
+      "already in this event"
+     ],
+     [
+      4,
+      "already in this event"
+     ],
+     [
+      5,
+      "already in this event"
+     ],
+     [
+      6,
+      "already in this event"
+     ],
+     [
+      7,
+      "already in this event"
+     ],
+     [
+      8,
+      "already in this event"
+     ],
+     [
+      9,
+      "already in this event"
+     ]
+    ],
+    "replays": true
+   }
+  },
+  "B-3": {
+   "F": [
+    0,
+    4
+   ],
+   "H": [
+    0,
+    4
+   ],
+   "O": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "S": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "Z": {
+    "causes": [
+     "already in this event"
+    ],
+    "commands": [
+     0,
+     4
+    ],
+    "holds": [
+     [
+      1,
+      "already in this event"
+     ],
+     [
+      2,
+      "already in this event"
+     ],
+     [
+      5,
+      "already in this event"
+     ],
+     [
+      6,
+      "already in this event"
+     ]
+    ],
+    "replays": true
+   }
+  },
+  "B-4": {
+   "F": [
+    0
+   ],
+   "H": [
+    0
+   ],
+   "O": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "S": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "Z": {
+    "causes": [
+     "already in this event"
+    ],
+    "commands": [
+     0
+    ],
+    "holds": [
+     [
+      1,
+      "already in this event"
+     ],
+     [
+      2,
+      "already in this event"
+     ],
+     [
+      3,
+      "already in this event"
+     ],
+     [
+      4,
+      "already in this event"
+     ],
+     [
+      5,
+      "already in this event"
+     ],
+     [
+      6,
+      "already in this event"
+     ],
+     [
+      7,
+      "already in this event"
+     ],
+     [
+      8,
+      "already in this event"
+     ],
+     [
+      9,
+      "already in this event"
+     ]
+    ],
+    "replays": true
+   }
+  }
+ },
+ "mcas_sweep": {
+  "B-1": {
+   "1": {
+    "F": 0,
+    "H": 1,
+    "O": 1,
+    "S": 0,
+    "Z": 0,
+    "Z_replays": true
+   },
+   "10": {
+    "F": 0,
+    "H": 1,
+    "O": 10,
+    "S": 0,
+    "Z": 0,
+    "Z_replays": true
+   },
+   "20": {
+    "F": 0,
+    "H": 1,
+    "O": 20,
+    "S": 0,
+    "Z": 0,
+    "Z_replays": true
+   },
+   "5": {
+    "F": 0,
+    "H": 1,
+    "O": 5,
+    "S": 0,
+    "Z": 0,
+    "Z_replays": true
+   }
+  },
+  "B-2": {
+   "1": {
+    "F": 1,
+    "H": 1,
+    "O": 1,
+    "S": 1,
+    "Z": 1,
+    "Z_replays": true
+   },
+   "10": {
+    "F": 1,
+    "H": 1,
+    "O": 10,
+    "S": 10,
+    "Z": 1,
+    "Z_replays": true
+   },
+   "20": {
+    "F": 1,
+    "H": 1,
+    "O": 20,
+    "S": 20,
+    "Z": 1,
+    "Z_replays": true
+   },
+   "5": {
+    "F": 1,
+    "H": 1,
+    "O": 5,
+    "S": 5,
+    "Z": 1,
+    "Z_replays": true
+   }
+  },
+  "B-4": {
+   "1": {
+    "F": 1,
+    "H": 1,
+    "O": 1,
+    "S": 1,
+    "Z": 1,
+    "Z_replays": true
+   },
+   "10": {
+    "F": 1,
+    "H": 1,
+    "O": 10,
+    "S": 10,
+    "Z": 1,
+    "Z_replays": true
+   },
+   "20": {
+    "F": 1,
+    "H": 1,
+    "O": 20,
+    "S": 20,
+    "Z": 1,
+    "Z_replays": true
+   },
+   "5": {
+    "F": 1,
+    "H": 1,
+    "O": 5,
+    "S": 5,
+    "Z": 1,
+    "Z_replays": true
+   }
+  }
+ },
+ "predictions": {
+  "A1 R moves 10 f, logs 10 burnings, total supply falls by b once; F moves f once": true,
+  "A2 Z moves f once, 9 refusals for no tokens, decides as F, replays": true,
+  "A3 M sees one tuple ten times, all consistent; Z: ten coordinates, one admitted, nine refused": true,
+  "A4 for every D, R moves D f and Z moves f with D - 1 refusals": true,
+  "B1 the table of commands": true,
+  "B2 Z decides as F, replays, holds with the causes disagree or already in this event": true,
+  "B3 O and S proportional to N; H, F, Z independent of N (Change 1)": true
+ }
+}

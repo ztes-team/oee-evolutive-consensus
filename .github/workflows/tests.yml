@@ -17,3 +17,4 @@ jobs:
       - run: python experiments/security-interleavings/run.py --check
       - run: python experiments/fixed-points/run.py --check
       - run: python experiments/execution-tensor/run.py --check
+      - run: python experiments/case-models/run.py --check

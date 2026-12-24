@@ -25,6 +25,13 @@
     figures (`plot.py`).
   * `experiments/agents.py` holds the systems shared by X6 and X7; `tests/studies.py` loads the
     driver of a study.
+* Study X9, two cases of §2.5 as models of the decision at the admission boundary
+  (`experiments/case-models`): The DAO and the 737 MAX, from the published reports, under the logic as
+  it was, as it was corrected, and in ZTES. The design was registered on 24 December 2026 and run the
+  same day; every prediction holds. One change, recorded before the first run, states how prediction B3
+  is checked. The case models are supplements to the paper, not intended for, nor adapted to, any
+  other domain of use. Added the driver, the figure of Part B (`plot.py`), the results, the records of
+  Z and `tests/test_case_models.py`.
 * Conditions U3 (the coordinates of Definition C.2) and U4 (the spectrum and the record, OP8), from
   X8.
 * The conditions (`docs/conditions.md`, `scripts/conditions.py`, `tests/test_conditions.py`): the ranks

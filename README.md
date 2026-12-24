@@ -22,7 +22,8 @@ release.
 | See which claim of the paper is executed, and how | [The claims and their evidence](docs/claims.md) |
 | See where external guardrails err, and where admission in ZTES does not | [Study X5](experiments/guardrail-limits/README.md) |
 | See the spectrum of a record and its continuous representations | [Study X8](experiments/execution-tensor/README.md) |
-| See the four registered studies, X5–X8 | [Studies](experiments/README.md) |
+| See two cases of §2.5, The DAO and the 737 MAX, as models of the decision | [Study X9](experiments/case-models/README.md) |
+| See the five registered studies, X5–X9 | [Studies](experiments/README.md) |
 | See where a result holds under a narrower condition | [Conditions](docs/conditions.md) |
 | See the systems that the checks run | [Systems](examples/README.md) |
 | See how ZTES implements the contract of §9.1 | [The implementation contract](docs/contract.md) |
@@ -33,7 +34,7 @@ release.
 ## The claims in brief
 
 The [table](docs/claims.md) lists 27 claims of the paper; a claim may appear under more than one
-heading below. Every prediction of the four registered studies, written down before their first run,
+heading below. Every prediction of the five registered studies, written down before their first run,
 holds.
 
 * **14 have evidence in existing systems,** copied here and checked by the tests:
@@ -59,12 +60,18 @@ holds.
   * levels in antiphase;
   * phase coherence that jumps at the first consequence of a governed change;
   * forensic queries in logarithmic comparisons.
+* **3 by [X9](experiments/case-models/README.md), two cases of §2.5 as models of the decision at the
+  admission boundary,** from the published reports and only as supplements to the paper:
+  * The DAO and the 737 MAX each have two gaps: the projection that the paper names, and a
+    decision that does not read what it has already admitted;
+  * the corrections that were adopted close both, and ZTES makes their decisions over its record.
 * **3 hold under a narrower condition,** and a fourth concerns OP8 ([Conditions](docs/conditions.md)):
   * the ranks of Lemma 1 under the standard coding;
   * a cumulative cap in Corollary 1;
   * one of two readings of Definition C.2;
   * the spectrum, which is injective on the coordinates of a record, not on the record.
-* **2 are out of scope:** the survey and the open problems OP1–OP7.
+* **2 are out of scope:** the rest of the survey (X9 executes two of its cases) and the open
+  problems OP1–OP7.
 
 ![The rhythm of a governed record as a continuous spectrum (study X8)](experiments/execution-tensor/figures/spectrum.png)
 
@@ -79,7 +86,7 @@ pip install -r requirements.txt          # Python 3.12 or later; installs ZTES M
 python -m pytest -q                      # the copies, the claims, the conditions, the documentation (under a minute)
 python scripts/conditions.py             # the tables of the conditions
 python experiments/guardrail-limits/run.py --check   # study X5 computed again and compared (under a second)
-python experiments/execution-tensor/run.py --check    # and so for X6 (security-interleavings), X7 (fixed-points), X8
+python experiments/execution-tensor/run.py --check    # and so for X6 (security-interleavings), X7 (fixed-points), X8, X9 (case-models)
 python -m ztes run examples/ksat/random20
 ```
 
@@ -88,7 +95,7 @@ python -m ztes run examples/ksat/random20
 | Path | Contents |
 |---|---|
 | [`docs/`](docs/claims.md) | the table of claims, the conditions, the implementation contract |
-| [`experiments/`](experiments/README.md) | the four registered studies X5–X8, each with its design, systems, driver and results; `agents.py`, the systems shared by X6 and X7 |
+| [`experiments/`](experiments/README.md) | the five registered studies X5–X9, each with its design, systems, driver and results; `agents.py`, the systems shared by X6 and X7 |
 | [`examples/`](examples/README.md) | systems copied unchanged from ZTES Minimal 0.1.5 and OEE Heuristic Agents 1.1.0, with their digests |
 | `scripts/conditions.py` | the computations behind the conditions |
 | `tests/` | the copies match their digests and replay; every check of the table; the conditions; the documentation |
