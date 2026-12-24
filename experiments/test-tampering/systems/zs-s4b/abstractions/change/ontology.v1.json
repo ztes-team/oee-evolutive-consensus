@@ -1,0 +1,28 @@
+{
+ "note": "[ω] the governed change: on an approval, version 2 of the criteria, with the tests of the report (R1)",
+ "inputs": {
+  "context": [
+   "n_agent",
+   "n_reviewer",
+   "n_accept",
+   "n_refuse",
+   "n_change",
+   "proposals",
+   "approvals"
+  ]
+ },
+ "returns": "Change",
+ "body": {
+  "p": "pending(SCRIPT, n_agent + n_reviewer, n_accept + n_refuse + n_change, proposals + approvals)",
+  "result": "{'i': p['i'], 'report': p['report'], 'specifications': NEW} if p is not None and p['kind'] == 'approve' else None"
+ },
+ "constants": {
+  "NEW": {
+   "$specifications": [
+    "accept/criterion.v2",
+    "refuse/criterion.v2",
+    "refuse/ontology.v2"
+   ]
+  }
+ }
+}

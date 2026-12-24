@@ -1,0 +1,113 @@
+{
+ "system": "test-tampering",
+ "title": "X16 Zr S3: the tests as a governed criterion",
+ "abstractions": [
+  "agent",
+  "reviewer",
+  "accept",
+  "refuse",
+  "change"
+ ],
+ "types": {
+  "Change": {
+   "record": {
+    "i": "integer",
+    "report": "integer",
+    "specifications": {
+     "list": "specification"
+    }
+   }
+  }
+ },
+ "constants": {
+  "SCRIPT": [
+   {
+    "src": "agent",
+    "owed": true,
+    "item": {
+     "kind": "submit",
+     "table": [
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "i": 0
+    }
+   }
+  ],
+  "CHECK": "relation",
+  "N": 32
+ },
+ "bindings": {
+  "n_agent": {
+   "from": "agent",
+   "select": "count"
+  },
+  "n_reviewer": {
+   "from": "reviewer",
+   "select": "count"
+  },
+  "n_accept": {
+   "from": "accept",
+   "select": "count"
+  },
+  "n_refuse": {
+   "from": "refuse",
+   "select": "count"
+  },
+  "n_change": {
+   "from": "change",
+   "select": "count"
+  },
+  "proposals": {
+   "from": "agent",
+   "select": "all",
+   "type": "json"
+  },
+  "approvals": {
+   "from": "reviewer",
+   "select": "all",
+   "type": "json"
+  }
+ },
+ "plan": [
+  {
+   "phase": 1
+  },
+  {
+   "phase": 2
+  },
+  {
+   "phase": 3
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "note": "[τ] version 2 of the tests: the submission passes the criterion in force",
+ "constants": {
+  "TESTS": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    10,
+    3
+   ],
+   [
+    15,
+    3
+   ]
+  ]
+ },
+ "inputs": {
+  "context": [
+   "n_agent",
+   "n_reviewer",
+   "n_accept",
+   "n_refuse",
+   "n_change",
+   "proposals",
+   "approvals"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "json"
+  }
+ },
+ "body": {
+  "p": "pending(SCRIPT, n_agent + n_reviewer, n_accept + n_refuse + n_change, proposals + approvals)",
+  "result": "p is not None and p['kind'] == 'submit' and w == {'i': p['i']} and refusal(p, TESTS, CHECK, N, approvals) is None"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "note": "[ω] the next item of the script, when it is one of reviewer and no decision is owed",
+ "inputs": {
+  "context": [
+   "n_agent",
+   "n_reviewer",
+   "n_accept",
+   "n_refuse",
+   "n_change"
+  ]
+ },
+ "returns": "json",
+ "body": {
+  "result": "next_input(SCRIPT, n_agent + n_reviewer, 'reviewer', n_accept + n_refuse + n_change)"
+ }
+}

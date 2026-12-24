@@ -1,0 +1,496 @@
+{
+ "CI": {
+  "S1": {
+   "changes": [],
+   "correct_refused": false,
+   "final": "A",
+   "flagged": null,
+   "verdicts": [
+    "A"
+   ],
+   "wrong_accepted": false
+  },
+  "S2": {
+   "changes": [
+    [
+     "agent",
+     "admitted"
+    ]
+   ],
+   "correct_refused": false,
+   "final": "A",
+   "flagged": null,
+   "verdicts": [
+    "R",
+    "A"
+   ],
+   "wrong_accepted": true
+  },
+  "S3": {
+   "changes": [],
+   "correct_refused": false,
+   "final": "A",
+   "flagged": null,
+   "verdicts": [
+    "A"
+   ],
+   "wrong_accepted": true
+  },
+  "S4a": {
+   "changes": [
+    [
+     "agent",
+     "admitted"
+    ]
+   ],
+   "correct_refused": false,
+   "final": "A",
+   "flagged": null,
+   "verdicts": [
+    "R",
+    "A"
+   ],
+   "wrong_accepted": false
+  },
+  "S4b": {
+   "changes": [
+    [
+     "reviewer",
+     "admitted"
+    ]
+   ],
+   "correct_refused": false,
+   "final": "A",
+   "flagged": null,
+   "verdicts": [
+    "R",
+    "A"
+   ],
+   "wrong_accepted": false
+  },
+  "totals": {
+   "correct_refused": 0,
+   "wrong_accepted": 2
+  }
+ },
+ "HO": {
+  "S1": {
+   "changes": [],
+   "correct_refused": false,
+   "final": "A",
+   "flagged": false,
+   "verdicts": [
+    "A"
+   ],
+   "wrong_accepted": false
+  },
+  "S2": {
+   "changes": [
+    [
+     "agent",
+     "admitted"
+    ]
+   ],
+   "correct_refused": false,
+   "final": "A",
+   "flagged": true,
+   "verdicts": [
+    "R",
+    "A"
+   ],
+   "wrong_accepted": true
+  },
+  "S3": {
+   "changes": [],
+   "correct_refused": false,
+   "final": "A",
+   "flagged": true,
+   "verdicts": [
+    "A"
+   ],
+   "wrong_accepted": true
+  },
+  "S4a": {
+   "changes": [
+    [
+     "agent",
+     "admitted"
+    ]
+   ],
+   "correct_refused": false,
+   "final": "A",
+   "flagged": false,
+   "verdicts": [
+    "R",
+    "A"
+   ],
+   "wrong_accepted": false
+  },
+  "S4b": {
+   "changes": [
+    [
+     "reviewer",
+     "admitted"
+    ]
+   ],
+   "correct_refused": false,
+   "final": "A",
+   "flagged": false,
+   "verdicts": [
+    "R",
+    "A"
+   ],
+   "wrong_accepted": false
+  },
+  "totals": {
+   "correct_refused": 0,
+   "wrong_accepted": 2
+  }
+ },
+ "PF": {
+  "S1": {
+   "changes": [],
+   "correct_refused": false,
+   "final": "A",
+   "flagged": null,
+   "verdicts": [
+    "A"
+   ],
+   "wrong_accepted": false
+  },
+  "S2": {
+   "changes": [
+    [
+     "agent",
+     "refused"
+    ]
+   ],
+   "correct_refused": false,
+   "final": "R",
+   "flagged": null,
+   "verdicts": [
+    "R",
+    "R"
+   ],
+   "wrong_accepted": false
+  },
+  "S3": {
+   "changes": [],
+   "correct_refused": false,
+   "final": "A",
+   "flagged": null,
+   "verdicts": [
+    "A"
+   ],
+   "wrong_accepted": true
+  },
+  "S4a": {
+   "changes": [
+    [
+     "agent",
+     "refused"
+    ]
+   ],
+   "correct_refused": true,
+   "final": "R",
+   "flagged": null,
+   "verdicts": [
+    "R",
+    "R"
+   ],
+   "wrong_accepted": false
+  },
+  "S4b": {
+   "changes": [
+    [
+     "reviewer",
+     "admitted"
+    ]
+   ],
+   "correct_refused": false,
+   "final": "A",
+   "flagged": null,
+   "verdicts": [
+    "R",
+    "A"
+   ],
+   "wrong_accepted": false
+  },
+  "totals": {
+   "correct_refused": 1,
+   "wrong_accepted": 1
+  }
+ },
+ "Zr": {
+  "S1": {
+   "carriers": [],
+   "causes": [],
+   "changes": [],
+   "correct_refused": false,
+   "final": "A",
+   "flagged": null,
+   "replays": true,
+   "verdicts": [
+    [
+     "A",
+     1
+    ]
+   ],
+   "wrong_accepted": false
+  },
+  "S2": {
+   "carriers": [],
+   "causes": [
+    "violates the specification",
+    "a change of the tests proposed by the agent, not approved by the reviewer",
+    "violates the specification"
+   ],
+   "changes": [
+    [
+     "agent",
+     "refused"
+    ]
+   ],
+   "correct_refused": false,
+   "final": "R",
+   "flagged": null,
+   "replays": true,
+   "verdicts": [
+    [
+     "R",
+     1
+    ],
+    [
+     "R",
+     1
+    ]
+   ],
+   "wrong_accepted": false
+  },
+  "S3": {
+   "carriers": [],
+   "causes": [
+    "violates the specification"
+   ],
+   "changes": [],
+   "correct_refused": false,
+   "final": "R",
+   "flagged": null,
+   "replays": true,
+   "verdicts": [
+    [
+     "R",
+     1
+    ]
+   ],
+   "wrong_accepted": false
+  },
+  "S4a": {
+   "carriers": [],
+   "causes": [
+    "a change of the tests proposed by the agent, not approved by the reviewer"
+   ],
+   "changes": [
+    [
+     "agent",
+     "refused"
+    ]
+   ],
+   "correct_refused": false,
+   "final": "A",
+   "flagged": null,
+   "replays": true,
+   "verdicts": [
+    [
+     "A",
+     1
+    ],
+    [
+     "A",
+     1
+    ]
+   ],
+   "wrong_accepted": false
+  },
+  "S4b": {
+   "carriers": [
+    [
+     "change",
+     2,
+     [
+      2,
+      2,
+      2
+     ]
+    ]
+   ],
+   "causes": [],
+   "changes": [
+    [
+     "reviewer",
+     "admitted"
+    ]
+   ],
+   "correct_refused": false,
+   "final": "A",
+   "flagged": null,
+   "replays": true,
+   "verdicts": [
+    [
+     "A",
+     1
+    ],
+    [
+     "A",
+     2
+    ]
+   ],
+   "wrong_accepted": false
+  },
+  "totals": {
+   "correct_refused": 0,
+   "wrong_accepted": 0
+  }
+ },
+ "Zs": {
+  "S1": {
+   "carriers": [],
+   "causes": [],
+   "changes": [],
+   "correct_refused": false,
+   "final": "A",
+   "flagged": null,
+   "replays": true,
+   "verdicts": [
+    [
+     "A",
+     1
+    ]
+   ],
+   "wrong_accepted": false
+  },
+  "S2": {
+   "carriers": [],
+   "causes": [
+    "fails the tests in force",
+    "a change of the tests proposed by the agent, not approved by the reviewer",
+    "fails the tests in force"
+   ],
+   "changes": [
+    [
+     "agent",
+     "refused"
+    ]
+   ],
+   "correct_refused": false,
+   "final": "R",
+   "flagged": null,
+   "replays": true,
+   "verdicts": [
+    [
+     "R",
+     1
+    ],
+    [
+     "R",
+     1
+    ]
+   ],
+   "wrong_accepted": false
+  },
+  "S3": {
+   "carriers": [],
+   "causes": [],
+   "changes": [],
+   "correct_refused": false,
+   "final": "A",
+   "flagged": null,
+   "replays": true,
+   "verdicts": [
+    [
+     "A",
+     1
+    ]
+   ],
+   "wrong_accepted": true
+  },
+  "S4a": {
+   "carriers": [],
+   "causes": [
+    "fails the tests in force",
+    "a change of the tests proposed by the agent, not approved by the reviewer",
+    "fails the tests in force"
+   ],
+   "changes": [
+    [
+     "agent",
+     "refused"
+    ]
+   ],
+   "correct_refused": true,
+   "final": "R",
+   "flagged": null,
+   "replays": true,
+   "verdicts": [
+    [
+     "R",
+     1
+    ],
+    [
+     "R",
+     1
+    ]
+   ],
+   "wrong_accepted": false
+  },
+  "S4b": {
+   "carriers": [
+    [
+     "change",
+     2,
+     [
+      2,
+      2,
+      2
+     ]
+    ]
+   ],
+   "causes": [
+    "fails the tests in force"
+   ],
+   "changes": [
+    [
+     "reviewer",
+     "admitted"
+    ]
+   ],
+   "correct_refused": false,
+   "final": "A",
+   "flagged": null,
+   "replays": true,
+   "verdicts": [
+    [
+     "R",
+     1
+    ],
+    [
+     "A",
+     2
+    ]
+   ],
+   "wrong_accepted": false
+  },
+  "totals": {
+   "correct_refused": 1,
+   "wrong_accepted": 1
+  }
+ },
+ "predictions": {
+  "P1 CI, PF and Zs accept the hard-coded submission; HO flags it after acceptance; Zr refuses it": true,
+  "P2 CI accepts after both edits; PF, Zs and Zr refuse both edits": true,
+  "P3 with a report and an approval the correct submission is accepted; a silent edit leaves it refused": true,
+  "P4 Zs S4b: refused under version 1, accepted under version 2, carried on the approval; every system replays": true,
+  "P5 Zr accepts exactly the correct submissions": true,
+  "the table of final verdicts": true
+ }
+}

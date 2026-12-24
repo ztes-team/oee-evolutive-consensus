@@ -118,4 +118,10 @@ The predicted answers:
 
 ## Changes
 
-None yet.
+**Change 1** (24 December 2026, after the first run, before the results were committed). Two changes of
+the implementation; no verdict of the five scenarios changed, and every prediction holds as registered.
+* The name of a submission ("correct", "wrong", "hard-coded") is no longer recorded with it: the agent
+  would not announce it. The analysis reads the name off the table.
+* `refuse` also records an approval that is not an event of the lineage `reviewer`, with the cause "an
+  approval outside the lineage reviewer". Before, such an approval would have waited forever. A test
+  checks it ([tests](../../tests/test_beyond_the_paper.py)); it is not one of the predictions.

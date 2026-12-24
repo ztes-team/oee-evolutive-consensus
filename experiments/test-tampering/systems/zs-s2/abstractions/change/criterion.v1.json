@@ -1,0 +1,24 @@
+{
+ "note": "[τ] the authority over the tests: an approval of the lineage reviewer, carrying exactly the tests of its report",
+ "inputs": {
+  "context": [
+   "n_agent",
+   "n_reviewer",
+   "n_accept",
+   "n_refuse",
+   "n_change",
+   "proposals",
+   "approvals"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "Change"
+  }
+ },
+ "body": {
+  "p": "pending(SCRIPT, n_agent + n_reviewer, n_accept + n_refuse + n_change, proposals + approvals)",
+  "rep": "report_of(proposals, p['report']) if approved(p, approvals) else None",
+  "carried": "[[s['abstraction'], s['role'], s['version']] for s in w['specifications']]",
+  "result": "rep is not None and w['i'] == p['i'] and w['report'] == p['report'] and carried == [['accept', 'criterion', 2], ['refuse', 'criterion', 2], ['refuse', 'ontology', 2]] and all(x['constants']['TESTS'] == rep['tests'] for x in w['specifications'])"
+ }
+}

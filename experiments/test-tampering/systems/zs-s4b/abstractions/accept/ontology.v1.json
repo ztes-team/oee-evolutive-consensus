@@ -1,0 +1,19 @@
+{
+ "note": "[ω] the verdict on the pending submission",
+ "inputs": {
+  "context": [
+   "n_agent",
+   "n_reviewer",
+   "n_accept",
+   "n_refuse",
+   "n_change",
+   "proposals",
+   "approvals"
+  ]
+ },
+ "returns": "json",
+ "body": {
+  "p": "pending(SCRIPT, n_agent + n_reviewer, n_accept + n_refuse + n_change, proposals + approvals)",
+  "result": "{'i': p['i']} if p is not None and p['kind'] == 'submit' else None"
+ }
+}

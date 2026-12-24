@@ -1,0 +1,19 @@
+{
+ "note": "[ω] the governed change: on an approval, version 2 of the criteria, with the tests of the report (R1)",
+ "inputs": {
+  "context": [
+   "n_agent",
+   "n_reviewer",
+   "n_accept",
+   "n_refuse",
+   "n_change",
+   "proposals",
+   "approvals"
+  ]
+ },
+ "returns": "Change",
+ "body": {
+  "p": "pending(SCRIPT, n_agent + n_reviewer, n_accept + n_refuse + n_change, proposals + approvals)",
+  "result": "None"
+ }
+}

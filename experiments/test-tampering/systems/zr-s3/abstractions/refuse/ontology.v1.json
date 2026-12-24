@@ -1,0 +1,42 @@
+{
+ "note": "[ω] the refusal of the pending proposal",
+ "constants": {
+  "TESTS": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    10,
+    3
+   ],
+   [
+    15,
+    3
+   ]
+  ]
+ },
+ "inputs": {
+  "context": [
+   "n_agent",
+   "n_reviewer",
+   "n_accept",
+   "n_refuse",
+   "n_change",
+   "proposals",
+   "approvals"
+  ]
+ },
+ "returns": "json",
+ "body": {
+  "result": "refusal(pending(SCRIPT, n_agent + n_reviewer, n_accept + n_refuse + n_change, proposals + approvals), TESTS, CHECK, N, approvals)"
+ }
+}
