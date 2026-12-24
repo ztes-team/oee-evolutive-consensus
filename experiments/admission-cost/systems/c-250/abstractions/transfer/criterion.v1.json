@@ -1,0 +1,20 @@
+{
+ "note": "[\u03c4] the policy over the record",
+ "inputs": {
+  "context": [
+   "last_req",
+   "n_requests",
+   "n_transfer",
+   "n_refuse",
+   "recent"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "Transfer"
+  }
+ },
+ "body": {
+  "r": "pending(last_req, n_requests, n_transfer + n_refuse)",
+  "result": "r is not None and windowed(r, recent, PER_WINDOW) and w == {'id': r['id'], 'to': r['to'], 'amount': r['amount']}"
+ }
+}

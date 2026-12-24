@@ -31,7 +31,7 @@ Requests to ten recipients arrive in turn, 100 each. A request is judged before 
 | Writing | The policy | What the criterion reads |
 |---|---|---|
 | **A** full history | the transfers already admitted to the recipient plus this one stay within a cap of 5,000 | `all` transfers, summed in the body |
-| **B** carried aggregate | the same policy | every admitted transfer carries the total sent to its recipient after it; the criterion reads it through a `map` keyed by recipient |
+| **B** carried aggregate | the same policy | every admitted transfer carries the totals sent to every recipient after it; the criterion reads the latest transfer with `last` (Change 1) |
 | **C** bounded window | at most 3 of the last 20 admitted transfers go to the same recipient (a bounded-window condition of §10) | `all` transfers with a window of 20 |
 
 In all three the pending request is read with `last` and the inputs are counted with `count`. Sizes:
@@ -80,4 +80,16 @@ Times depend on the machine; the exponents and the comparisons are what the pred
 
 ## Changes
 
-None yet.
+**Change 1** (24 December 2026, during implementation, before the first measurement). In B the latest
+admitted transfer carries the totals sent to every recipient, and the criterion reads it with `last`.
+A `map` binding of 0.1.5 needs keys that occur once, so a map keyed by recipient over every transfer is
+refused ("key 'r0' occurs twice"). Found when the system of B at n = 250 was first validated; no time
+had been measured. B still reads an aggregate carried by the events through the index, and no
+prediction changes.
+
+**Change 2** (24 December 2026, after the first run). P2 and P4 do not hold, and stay as registered.
+A post-hoc analysis is added to find the causes, and is labelled as such in the results:
+* writing A with a cap that is never reached, so that the list of admitted transfers grows with n;
+* the marginal time per added request of each writing.
+
+It does not replace P2 or P4.

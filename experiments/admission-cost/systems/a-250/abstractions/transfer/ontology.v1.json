@@ -1,0 +1,17 @@
+{
+ "note": "[\u03c9] the pending request as a transfer",
+ "inputs": {
+  "context": [
+   "last_req",
+   "n_requests",
+   "n_transfer",
+   "n_refuse",
+   "transfers"
+  ]
+ },
+ "returns": "Transfer",
+ "body": {
+  "r": "pending(last_req, n_requests, n_transfer + n_refuse)",
+  "result": "{'id': r['id'], 'to': r['to'], 'amount': r['amount']} if r is not None and full(r, transfers, CAP) else None"
+ }
+}

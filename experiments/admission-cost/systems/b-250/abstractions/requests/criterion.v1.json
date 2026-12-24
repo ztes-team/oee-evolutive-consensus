@@ -1,0 +1,18 @@
+{
+ "note": "[\u03c4] the next request, once every earlier one is judged",
+ "inputs": {
+  "context": [
+   "n_requests",
+   "n_transfer",
+   "n_refuse"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "json"
+  }
+ },
+ "body": {
+  "x": "next_request(SCRIPT, n_requests, n_transfer + n_refuse)",
+  "result": "x is not None and w == x"
+ }
+}

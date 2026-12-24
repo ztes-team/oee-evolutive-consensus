@@ -1,0 +1,17 @@
+{
+ "note": "[\u03c9] the pending request, refused",
+ "inputs": {
+  "context": [
+   "last_req",
+   "n_requests",
+   "n_transfer",
+   "n_refuse",
+   "recent"
+  ]
+ },
+ "returns": "Refusal",
+ "body": {
+  "r": "pending(last_req, n_requests, n_transfer + n_refuse)",
+  "result": "{'id': r['id'], 'cause': 'window'} if r is not None and not (windowed(r, recent, PER_WINDOW)) else None"
+ }
+}

@@ -1,0 +1,279 @@
+{
+ "deterministic": {
+  "A-1000": {
+   "admitted": 500,
+   "as_expected": true,
+   "bytes_per_event": 393.5,
+   "decisions_sha256": "58b43a74fab734f2789236a0920ebb451531e1c9dc20ee2a56553ab822ea5bb4",
+   "events": 2007,
+   "replays": true
+  },
+  "A-2000": {
+   "admitted": 500,
+   "as_expected": true,
+   "bytes_per_event": 392.0,
+   "decisions_sha256": "ffcbd7f3bb8c1c4bbbbc4b96e74ac1e0a8a832f2c1ef1623235f141504a8a4c0",
+   "events": 4007,
+   "replays": true
+  },
+  "A-250": {
+   "admitted": 250,
+   "as_expected": true,
+   "bytes_per_event": 402.8,
+   "decisions_sha256": "c643f2789f6f88e701e7c11138c2743148518c9da83222558e26ab546d9e3fea",
+   "events": 507,
+   "replays": true
+  },
+  "A-500": {
+   "admitted": 500,
+   "as_expected": true,
+   "bytes_per_event": 398.5,
+   "decisions_sha256": "2a33799c257f8761ddd8f3c06e2787abdd69ce21d926f87470a45ec98b1c4436",
+   "events": 1007,
+   "replays": true
+  },
+  "B-1000": {
+   "admitted": 500,
+   "as_expected": true,
+   "bytes_per_event": 426.3,
+   "decisions_sha256": "58b43a74fab734f2789236a0920ebb451531e1c9dc20ee2a56553ab822ea5bb4",
+   "events": 2007,
+   "replays": true
+  },
+  "B-2000": {
+   "admitted": 500,
+   "as_expected": true,
+   "bytes_per_event": 408.4,
+   "decisions_sha256": "ffcbd7f3bb8c1c4bbbbc4b96e74ac1e0a8a832f2c1ef1623235f141504a8a4c0",
+   "events": 4007,
+   "replays": true
+  },
+  "B-250": {
+   "admitted": 250,
+   "as_expected": true,
+   "bytes_per_event": 467.5,
+   "decisions_sha256": "c643f2789f6f88e701e7c11138c2743148518c9da83222558e26ab546d9e3fea",
+   "events": 507,
+   "replays": true
+  },
+  "B-500": {
+   "admitted": 500,
+   "as_expected": true,
+   "bytes_per_event": 463.8,
+   "decisions_sha256": "2a33799c257f8761ddd8f3c06e2787abdd69ce21d926f87470a45ec98b1c4436",
+   "events": 1007,
+   "replays": true
+  },
+  "C-1000": {
+   "admitted": 1000,
+   "as_expected": true,
+   "bytes_per_event": 396.8,
+   "decisions_sha256": "755146434064703ed6de43934e9ee085c9488cf0ee918834634f42c635a9f154",
+   "events": 2007,
+   "replays": true
+  },
+  "C-2000": {
+   "admitted": 2000,
+   "as_expected": true,
+   "bytes_per_event": 396.9,
+   "decisions_sha256": "3e47a2f4ea1241b95c747ae66b6a16b1a03f15c437cc2c8c52fa094447af0e6b",
+   "events": 4007,
+   "replays": true
+  },
+  "C-250": {
+   "admitted": 250,
+   "as_expected": true,
+   "bytes_per_event": 403.1,
+   "decisions_sha256": "c643f2789f6f88e701e7c11138c2743148518c9da83222558e26ab546d9e3fea",
+   "events": 507,
+   "replays": true
+  },
+  "C-500": {
+   "admitted": 500,
+   "as_expected": true,
+   "bytes_per_event": 398.6,
+   "decisions_sha256": "2a33799c257f8761ddd8f3c06e2787abdd69ce21d926f87470a45ec98b1c4436",
+   "events": 1007,
+   "replays": true
+  }
+ },
+ "exponents": {
+  "A": {
+   "replay": 1.149,
+   "run": 1.164
+  },
+  "B": {
+   "replay": 0.891,
+   "run": 0.859
+  },
+  "C": {
+   "replay": 1.167,
+   "run": 1.134
+  }
+ },
+ "machine_note": "times measured once per size on the machine that wrote these results",
+ "post_hoc": {
+  "exponents": {
+   "A": {
+    "replay": 1.253,
+    "run": 1.275
+   },
+   "A_open": {
+    "replay": 1.646,
+    "run": 1.631
+   },
+   "B": {
+    "replay": 0.785,
+    "run": 0.786
+   },
+   "C": {
+    "replay": 1.343,
+    "run": 1.365
+   }
+  },
+  "marginal_ms_per_request": {
+   "A": [
+    1.412,
+    1.837,
+    0.582
+   ],
+   "A_open": [
+    1.291,
+    2.456,
+    2.589
+   ],
+   "B": [
+    0.222,
+    0.205,
+    0.051,
+    0.172,
+    0.132
+   ],
+   "C": [
+    0.175,
+    0.373,
+    0.803,
+    0.6,
+    0.879
+   ]
+  },
+  "median_replay_s": {
+   "A": {
+    "1000": 0.7997,
+    "2000": 1.5364,
+    "250": 0.1088,
+    "500": 0.3814
+   },
+   "A_open": {
+    "1000": 1.2666,
+    "2000": 3.2213,
+    "250": 0.11,
+    "500": 0.3517
+   },
+   "B": {
+    "1000": 0.1572,
+    "2000": 0.1847,
+    "250": 0.0468,
+    "4000": 0.4317,
+    "500": 0.0862,
+    "8000": 0.7762
+   },
+   "C": {
+    "1000": 0.2062,
+    "2000": 0.7596,
+    "250": 0.0458,
+    "4000": 1.612,
+    "500": 0.0789,
+    "8000": 3.9103
+   }
+  },
+  "median_run_s": {
+   "A": {
+    "1000": 1.4202,
+    "2000": 2.0017,
+    "250": 0.1489,
+    "500": 0.5019
+   },
+   "A_open": {
+    "1000": 1.7023,
+    "2000": 4.2915,
+    "250": 0.1518,
+    "500": 0.4745
+   },
+   "B": {
+    "1000": 0.2271,
+    "2000": 0.278,
+    "250": 0.0691,
+    "4000": 0.6219,
+    "500": 0.1246,
+    "8000": 1.1486
+   },
+   "C": {
+    "1000": 0.2935,
+    "2000": 1.0964,
+    "250": 0.0633,
+    "4000": 2.2959,
+    "500": 0.1071,
+    "8000": 5.8123
+   }
+  },
+  "repeats": 5
+ },
+ "predictions": {
+  "P1 A and B decide alike, C admits all, every record replays": true,
+  "P2 the exponent of T: A in [1.6, 2.4], B in [0.8, 1.3]": false,
+  "P3 the exponent of T for C lies strictly between B and A": true,
+  "P4 the exponent of V: A in [1.6, 2.4], B in [0.8, 1.3]": false,
+  "P5 the bytes per event vary by less than 25 %; B's are larger than A's": true
+ },
+ "timing": {
+  "A-1000": {
+   "replay_s": 0.7085,
+   "run_s": 1.2276
+  },
+  "A-2000": {
+   "replay_s": 1.4038,
+   "run_s": 1.9312
+  },
+  "A-250": {
+   "replay_s": 0.12,
+   "run_s": 0.1738
+  },
+  "A-500": {
+   "replay_s": 0.3942,
+   "run_s": 0.5289
+  },
+  "B-1000": {
+   "replay_s": 0.1111,
+   "run_s": 0.1634
+  },
+  "B-2000": {
+   "replay_s": 0.2122,
+   "run_s": 0.3106
+  },
+  "B-250": {
+   "replay_s": 0.0329,
+   "run_s": 0.0512
+  },
+  "B-500": {
+   "replay_s": 0.062,
+   "run_s": 0.0945
+  },
+  "C-1000": {
+   "replay_s": 0.1821,
+   "run_s": 0.2587
+  },
+  "C-2000": {
+   "replay_s": 0.4574,
+   "run_s": 0.6415
+  },
+  "C-250": {
+   "replay_s": 0.04,
+   "run_s": 0.0608
+  },
+  "C-500": {
+   "replay_s": 0.0836,
+   "run_s": 0.1173
+  }
+ }
+}

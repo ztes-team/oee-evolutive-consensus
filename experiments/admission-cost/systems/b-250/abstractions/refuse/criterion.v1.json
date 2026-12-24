@@ -1,0 +1,20 @@
+{
+ "note": "[\u03c4_comp] a refusal when the policy fails",
+ "inputs": {
+  "context": [
+   "last_req",
+   "n_requests",
+   "n_transfer",
+   "n_refuse",
+   "last_t"
+  ],
+  "candidate": {
+   "name": "w",
+   "type": "Refusal"
+  }
+ },
+ "body": {
+  "r": "pending(last_req, n_requests, n_transfer + n_refuse)",
+  "result": "r is not None and not (carried(r, last_t) <= CAP) and w == {'id': r['id'], 'cause': 'cap'}"
+ }
+}
