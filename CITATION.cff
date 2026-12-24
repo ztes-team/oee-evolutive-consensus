@@ -63,22 +63,12 @@ references:
     notes: "The paper this repository supplements."
   - type: software
     title: "ZTES: a minimal Zero Tier Execution Substrate for the OEE calculus"
-    version: 0.1.5
-    doi: "10.5281/zenodo.25577484"
+    version: 0.1.6
+    doi: "10.5281/zenodo.24416119"
     authors:
-      - family-names: "Škarić"
-        given-names: "Milan"
-      - family-names: "Ivanović"
-        given-names: "Aleksandar"
-      - family-names: "Radenković"
-        given-names: "Miloš"
-      - family-names: "Prokhorov"
-        given-names: "Sergei"
-      - family-names: "Labus"
-        given-names: "Aleksandra"
-      - family-names: "Radenković"
-        given-names: "Božidar"
-    notes: "The substrate; eight systems in examples/ are copies of this release."
+      - name: "ZTES team"
+        website: "https://github.com/ztes-team"
+    notes: "The substrate, installed at the revision of release 0.1.6 (the DOI covers all versions). Ten systems in examples/ are copies of release 0.1.5 (10.5281/zenodo.25577484), unchanged in 0.1.6."
   - type: software
     title: "OEE heuristic agents: lifted heuristic search and k-SAT on the zero-tier execution substrate"
     version: 1.1.0

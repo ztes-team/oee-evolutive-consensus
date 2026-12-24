@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+* ZTES Minimal 0.1.6 instead of 0.1.5 (`requirements.txt`): the base paper, version 8, cites 0.1.6. The
+  code of 0.1.6 differs from 0.1.5 only by rule L3-11 of validation (a name is defined once in a
+  specification), found by X5. Every test passes and every study, computed again on 0.1.6, equals its
+  stored results (`python scripts/check.py`). The copied systems of 0.1.5 are the same files in 0.1.6.
+  The designs keep the substrate on which they were registered.
 * `REPRODUCING.md`, as in ZTES Minimal and OEE Heuristic Agents: every result with the command that
   produces it, what it shows and the tests that check it.
 * X20: Change 1 of the design, a note on a citation. The lifting of a shutdown is an event that the

@@ -12,7 +12,7 @@ that produces it, what the command shows, and the tests that check it.
   §5.6 and §8.9.
 
 ```bash
-pip install -r requirements.txt          # Python 3.12 or later; installs ZTES Minimal 0.1.5
+pip install -r requirements.txt          # Python 3.12 or later; installs ZTES Minimal 0.1.6
 python scripts/check.py                  # every test, then every study computed again and compared (a few minutes)
 python -m pytest -q                      # the tests alone
 python experiments/<study>/run.py        # one study: computes it and prints its tables
@@ -34,7 +34,7 @@ Series: Electronics and Energetics*, not intended for, nor adapted to, any other
 | What | Command | Test |
 |---|---|---|
 | The 27 claims of the paper, each with its evidence: a system and a check, a study, or the reason why nothing is executed ([claims](docs/claims.md)) | `python -m pytest -q tests/test_claims.py` | `test_every_claim_has_a_check` and one test per executed claim |
-| The examples copied from ZTES Minimal 0.1.5 and OEE Heuristic Agents 1.1.0 ([examples](examples/README.md)) | `python -m ztes run examples/<name>` | `tests/test_examples.py`: the digests of the copies, the expected end and the replay of each |
+| The examples copied from ZTES Minimal 0.1.5 (unchanged in 0.1.6) and OEE Heuristic Agents 1.1.0 ([examples](examples/README.md)) | `python -m ztes run examples/<name>` | `tests/test_examples.py`: the digests of the copies, the expected end and the replay of each |
 | The conditions of the paper's statements ([conditions](docs/conditions.md)) | `python scripts/conditions.py` | `tests/test_conditions.py` |
 
 ## The registered studies X5–X14

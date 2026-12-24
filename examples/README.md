@@ -3,7 +3,8 @@
 The systems that the [table of claims](../docs/claims.md) executes are copied unchanged from two
 releases, at the same paths. They are not edited here.
 
-**ZTES Minimal 0.1.5** (https://doi.org/10.5281/zenodo.25577484, revision `f322459a`):
+**ZTES Minimal 0.1.5** (https://doi.org/10.5281/zenodo.25577484, revision `f322459a`; the same files are in
+0.1.6, which this repository installs):
 
 | System | Claims | What it shows |
 |---|---|---|
@@ -26,7 +27,7 @@ releases, at the same paths. They are not edited here.
 | [`ksat/php43`](ksat/DESIGN.md) | 19, 21 | the pigeonhole formula PHP(4,3): the record ends in a resolution refutation, checked at every step |
 
 The `ksat` systems were checked in OEE Heuristic Agents with an earlier revision of ZTES Minimal. Here
-they run unchanged on 0.1.5, and meet their expected ends and replay.
+they run unchanged on 0.1.6, and meet their expected ends and replay.
 
 [`SHA256SUMS.txt`](SHA256SUMS.txt) lists the digest of every copied file. `tests/test_examples.py`
 checks the digests, runs each system to the end stated in its `system.json` and replays its record

@@ -75,14 +75,14 @@ learned from refusals narrows the residual only once the user admits it.
 ## Run it
 
 ```bash
-pip install -r requirements.txt          # Python 3.12 or later; installs ZTES Minimal 0.1.5
+pip install -r requirements.txt          # Python 3.12 or later; installs ZTES Minimal 0.1.6
 python scripts/check.py                  # every test, and every study computed again and compared (a few minutes)
 python -m ztes run examples/sqrt2        # one system: its record, its replay and its expected end
 ```
 
 * **Without GitHub.** `requirements.txt` installs ZTES Minimal from GitHub at the revision of release
-  0.1.5. The same release is archived at https://doi.org/10.5281/zenodo.25577484: download its
-  archive and install it with `pip install "<archive>[test]"`.
+  0.1.6. The same release is archived on Zenodo (all versions: https://doi.org/10.5281/zenodo.24416119):
+  download its archive and install it with `pip install "<archive>[test]"`.
 * **One study.** Each study runs on its own with `python experiments/<study>/run.py`, and with
   `--check` it computes again and compares.
 * **Every result,** with its command and its tests: [REPRODUCING](REPRODUCING.md).
@@ -109,8 +109,8 @@ Cite the paper as above, and this repository as given in [CITATION.cff](CITATION
 This section holds the links to the other repositories of the ZTES team.
 
 * [ZTES Minimal](https://github.com/ztes-team/ztes-minimal): the substrate, with Axiom 0, the record,
-  R1 and R2, the examples of the base paper and the registered studies X1–X3 (release 0.1.5,
-  https://doi.org/10.5281/zenodo.25577484).
+  R1 and R2, the examples of the base paper and the registered studies X1–X3, X18 and X22 (release
+  0.1.6; all versions: https://doi.org/10.5281/zenodo.24416119).
 * [OEE Heuristic Agents](https://github.com/ztes-team/oee-heuristic-agents): heuristic agents and k-SAT
   as evolutive consensus on the same substrate (release 1.1.0, https://doi.org/10.5281/zenodo.25255924).
 * [OEE Blockchain](https://github.com/ztes-team/oee-blockchain): admission and evidence of event order

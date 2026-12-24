@@ -22,13 +22,15 @@ limitations of the repository itself.
 
 * **Instances, not proofs.** Every result is an executed instance or a finite family. Where the
   paper gives a proof, the repository points to it and does not repeat it.
-* **One implementation.** Everything runs on ZTES Minimal 0.1.5. Two of its properties are reported
-  where a study met them:
+* **One implementation.** Everything runs on ZTES Minimal 0.1.6. The studies were registered and first
+  run on 0.1.5, and each of them, computed again on 0.1.6, equals its stored results. Two properties of
+  0.1.5 are reported where a study met them:
   * the order of the expressions of a body is part of its meaning but not of its content address
-    ([X5](../experiments/guardrail-limits/DESIGN.md), Changes; closed by a rule of validation in a
-    later release);
+    ([X5](../experiments/guardrail-limits/DESIGN.md), Changes). Rule L3-11 of 0.1.6, a name is defined
+    once in a specification, closes it: a record kept with sorted keys now fails replay instead of
+    being read differently;
   * a window narrows the decoding of a binding but not the list of positions that it builds
-    ([X13](../experiments/admission-cost/README.md)).
+    ([X13](../experiments/admission-cost/README.md)). This is unchanged in 0.1.6.
 * **Models, not reconstructions.** The historical cases of [X9](../experiments/case-models/README.md)
   and [X11](../experiments/governance-cases/README.md) model only the logic of a decision, from the
   published reports. They are supplements to the paper and are not intended for, nor adapted to, any

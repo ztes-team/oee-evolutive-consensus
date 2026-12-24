@@ -1,12 +1,12 @@
 # The implementation contract and ZTES Minimal
 
 §9.1 of the paper states a minimal implementation contract (Table 7) and names ZTES as the substrate
-that implements it. This page maps each component to the code of ZTES Minimal 0.1.5, the release
+that implements it. This page maps each component to the code of ZTES Minimal 0.1.6, the release
 that this repository installs, and notes where the two describe the same thing differently.
 `tests/test_claims.py::test_the_contract_names_existing_modules_and_fields` checks that every
 module and field named here exists.
 
-| Component (Table 7) | ZTES Minimal 0.1.5 | Difference |
+| Component (Table 7) | ZTES Minimal 0.1.6 | Difference |
 |---|---|---|
 | Event schema e = ⟨(id_esh, id_ont, id_inst), payload⟩ | an event is `{"coord": …, "payload": …}` (`ztes/substrate/events.py`). An execution event has `coord` = `n`, `kind`, `abstraction`, `ontology`, `criterion`, `prev` | the composite key is carried by addresses: `criterion` is the content address of the criterion version that admitted the event, `ontology` that of the ontology version that proposed it, `abstraction` its name, `n` its position. `prev` links each event to the hash of the record before it. There is no numeric eschatological level: a level is a criterion, and its versions follow one another by governance |
 | Candidate generator | the ontology of an abstraction proposes the candidate (`ztes.model.realize`). An external service proposes through an abstraction like any other (`ztes/service.py`) | none |
