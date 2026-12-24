@@ -62,7 +62,7 @@ def test_every_claim_has_a_check():
         for x in re.findall(r"registered (X\d)", check):
             assert x == "X5" and (ROOT / "experiments" / "guardrail-limits" / "DESIGN.md").exists()
         for x in re.findall(r"planned (X\d)", check):
-            assert f"| {x}, " in studies, (number, x)
+            assert f"| {x}, " in studies or f"| [{x}, " in studies, (number, x)
         assert named or "registered X" in check or "planned X" in check or "reason:" in check, number
         assert status, number
 
