@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+* References and copies: the base paper is cited by its version 8 (all versions: https://doi.org/10.5281/zenodo.20474341), which
+  cites X15–X17 and X19–X21 in §5.6 and §8.9; the READMEs of these studies name the labels. The copied
+  systems are those of ZTES Minimal 0.1.6, the release this repository installs; of them only
+  `passage/README.md` differs from 0.1.5, and its digest is updated. `.zenodo.json` requires ZTES
+  Minimal by the DOI of all its versions. `REPRODUCING.md` counts the 32 claims of the table, and
+  `experiments/README.md` states the evidence of registration. `requirements-lock.txt` records the
+  environment in which the tests passed.
 * ZTES Minimal 0.1.6 instead of 0.1.5 (`requirements.txt`): the base paper, version 8, cites 0.1.6. The
   code of 0.1.6 differs from 0.1.5 only by rule L3-11 of validation (a name is defined once in a
   specification), found by X5. Every test passes and every study, computed again on 0.1.6, equals its

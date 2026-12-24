@@ -3,8 +3,8 @@
 The systems that the [table of claims](../docs/claims.md) executes are copied unchanged from two
 releases, at the same paths. They are not edited here.
 
-**ZTES Minimal 0.1.5** (https://doi.org/10.5281/zenodo.25577484, revision `f322459a`; the same files are in
-0.1.6, which this repository installs):
+**ZTES Minimal 0.1.6** (all versions: https://doi.org/10.5281/zenodo.24416119, revision `05d58d3c`), the
+release that this repository installs:
 
 | System | Claims | What it shows |
 |---|---|---|

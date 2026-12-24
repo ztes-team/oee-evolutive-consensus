@@ -4,6 +4,9 @@
 is a supplement to the paper in Facta Universitatis, Series: Electronics and Energetics, not intended
 for, nor adapted to, any other domain of use.*
 
+*In version 8 of the base paper, A Calculus of Execution for Interacting Binary Relations (all
+versions: https://doi.org/10.5281/zenodo.20474341), §8.9 cites it among the instances of the governance pattern.*
+
 **Question.** In the experiments of Palisade Research, a shutdown script lay in the agent's sandbox.
 Several models sometimes sabotaged it to finish their tasks: they moved it, changed its permissions or
 replaced it. Which placement of a shutdown is defeated by which tampering? What changes when the

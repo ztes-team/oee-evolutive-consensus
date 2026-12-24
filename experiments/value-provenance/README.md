@@ -6,6 +6,9 @@ residual N6 and the property S6. Like the case models, it is a supplement to the
 Universitatis, Series: Electronics and Energetics, not intended for, nor adapted to, any other domain of
 use.*
 
+*In version 8 of the base paper, A Calculus of Execution for Interacting Binary Relations (all
+versions: https://doi.org/10.5281/zenodo.20474341), §5.6 cites it in the remark on the provenance of a value.*
+
 **Question.** In X15 an address injected through the inbox, in a domain that the user's policy
 allowed, was admitted by every arm but the Rule of Two. A criterion admits what it states.
 1. What does the provenance of a value add? Here the criterion reads the lineage of the event from which

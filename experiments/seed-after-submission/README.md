@@ -5,6 +5,9 @@ of study X18 in ZTES Minimal ([Related repositories](../../README.md#related-rep
 case models, it is a supplement to the paper in Facta Universitatis, Series: Electronics and
 Energetics, not intended for, nor adapted to, any other domain of use.*
 
+*In version 8 of the base paper, A Calculus of Execution for Interacting Binary Relations (all
+versions: https://doi.org/10.5281/zenodo.20474341), its guarantee is Proposition 19 (§5.6), cited with this study.*
+
 **Question.** X16 found that judging by samples accepts hard-coding, and that held-out tests work only
 while they are kept from the agent. In ZTES the record is shared, so nothing is kept from the agent.
 This study draws the sample instead after the submission, and records the draw:

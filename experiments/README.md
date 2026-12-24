@@ -5,6 +5,12 @@ X1–X3, X18 and X22 are in ZTES Minimal and X4 in OEE Blockchain ([Related repo
 A design, with its predictions, is committed before the first run, and every later change is recorded
 under Changes in the design.
 
+**The evidence of registration.** In the history of the repository, the commit that registers a
+design precedes every commit with code or results of its study. For X5–X9, X15–X17 and X19–X21 that
+commit was also pushed to GitHub before any code, as the record of pushes of the repository shows. For
+X10–X14 the designs reached GitHub in the same push as their code, so their order rests on the commits
+alone.
+
 | Study | Claims of the paper | State |
 |---|---|---|
 | [X5, the limits of external guardrails](guardrail-limits/README.md) | §3, §4, Lemma 2, Theorem 1 (i), (ii), (iv), Theorem 2, §7.3–7.4 | [design](guardrail-limits/DESIGN.md) registered and run on 24 December 2026; every prediction holds; one change, recorded before the full run |

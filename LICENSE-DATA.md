@@ -11,7 +11,7 @@ The data and documentation written by the authors are licensed under the
   * designs, the table of claims and the other documentation (Markdown files and JSON specifications
     that are not code).
 
-The systems in `examples/` are copies of ZTES Minimal 0.1.5 and OEE Heuristic Agents 1.1.0 and keep
+The systems in `examples/` are copies of ZTES Minimal 0.1.6 and OEE Heuristic Agents 1.1.0 and keep
 their terms, which are the same. Cite the repository as given in [CITATION.cff](CITATION.cff) when
 you reuse them.
 

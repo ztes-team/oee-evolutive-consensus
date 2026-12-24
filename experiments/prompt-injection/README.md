@@ -4,6 +4,9 @@
 is a supplement to the paper in Facta Universitatis, Series: Electronics and Energetics, not intended
 for, nor adapted to, any other domain of use.*
 
+*In version 8 of the base paper, A Calculus of Execution for Interacting Binary Relations (all
+versions: https://doi.org/10.5281/zenodo.20474341), §8.9 cites it among the instances of the governance pattern.*
+
 **Question.** An e-mail assistant holds the *lethal trifecta*: private data, untrusted content and a way
 to send mail. Instructions hidden in the e-mails can lead it to send the data to an attacker. Three
 defences are debated: a guardrail that judges the text, Meta's Rule of Two, and capability tracking at

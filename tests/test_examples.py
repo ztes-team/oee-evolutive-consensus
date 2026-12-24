@@ -1,4 +1,4 @@
-"""The systems in examples/ are copies of ZTES Minimal 0.1.5 and OEE Heuristic Agents 1.1.0: their
+"""The systems in examples/ are copies of ZTES Minimal 0.1.6 and OEE Heuristic Agents 1.1.0: their
 digests are those listed in examples/SHA256SUMS.txt, and each runs to the end stated in its
 system.json and replays (R2)."""
 import hashlib

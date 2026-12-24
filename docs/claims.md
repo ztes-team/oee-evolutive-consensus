@@ -13,7 +13,7 @@ repository executes for it.
   complete.
 
 Status:
-* **E**: evidence exists in a system of ZTES Minimal 0.1.5 or OEE Heuristic Agents 1.1.0, copied
+* **E**: evidence exists in a system of ZTES Minimal 0.1.6 or OEE Heuristic Agents 1.1.0, copied
   into [`examples/`](../examples/README.md);
 * **X5**: the registered study [X5](../experiments/guardrail-limits/README.md), run on 24 December 2026; every prediction holds;
 * **X6–X12**: the registered studies [X6](../experiments/security-interleavings/README.md), [X7](../experiments/fixed-points/README.md), [X8](../experiments/execution-tensor/README.md), [X9](../experiments/case-models/README.md), [X10](../experiments/verifier-taxonomy/README.md), [X11](../experiments/governance-cases/README.md) and [X12](../experiments/partition-lookahead/README.md), run on 24 December 2026; every prediction holds;

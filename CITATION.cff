@@ -68,7 +68,7 @@ references:
     authors:
       - name: "ZTES team"
         website: "https://github.com/ztes-team"
-    notes: "The substrate, installed at the revision of release 0.1.6 (the DOI covers all versions). Ten systems in examples/ are copies of release 0.1.5 (10.5281/zenodo.25577484), unchanged in 0.1.6."
+    notes: "The substrate, installed at the revision of release 0.1.6 (the DOI covers all versions). Ten systems in examples/ are copies of this release."
   - type: software
     title: "OEE heuristic agents: lifted heuristic search and k-SAT on the zero-tier execution substrate"
     version: 1.1.0
@@ -85,7 +85,7 @@ references:
     notes: "The ksat systems in examples/ are copies of this release."
   - type: article
     title: "A Calculus of Execution for Interacting Binary Relations"
-    doi: "10.5281/zenodo.25579819"
+    doi: "10.5281/zenodo.20474341"
     authors:
       - family-names: "Škarić"
         given-names: "Milan"
@@ -99,4 +99,4 @@ references:
         given-names: "Aleksandra"
       - family-names: "Radenković"
         given-names: "Božidar"
-    notes: "The base paper, version 7 of the preprint."
+    notes: "The base paper (the DOI covers all versions); version 8 cites this repository in §5.6 and §8.9."

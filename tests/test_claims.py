@@ -294,7 +294,7 @@ def test_the_spectral_system_regenerates_and_replays(tmp_path):
 
 def test_the_contract_names_existing_modules_and_fields():
     """Row 25 (§9.1, Table 7): every module, function and field that docs/contract.md names exists in
-    ZTES Minimal 0.1.5."""
+    ZTES Minimal 0.1.6."""
     import inspect
     from ztes import model, service
     from ztes.substrate import governance, replay, store, z0

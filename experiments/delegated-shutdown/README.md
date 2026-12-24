@@ -6,6 +6,9 @@ anti-pattern N4, delegation, and the condition a6. Like the case models, it is a
 in Facta Universitatis, Series: Electronics and Energetics, not intended for, nor adapted to, any other
 domain of use.*
 
+*In version 8 of the base paper, A Calculus of Execution for Interacting Binary Relations (all
+versions: https://doi.org/10.5281/zenodo.20474341), its guarantee is Proposition 18 (§5.6), cited with this study.*
+
 **Question.** In X17 the shutdown stops the agent. It does not stop the agent's task if the agent has
 handed the task on before the shutdown: to a sub-agent it spawned, to a peer that already runs, or along
 a chain. The sources report models that copy themselves to avoid a shutdown and build chains of

@@ -86,6 +86,8 @@ python -m ztes run examples/sqrt2        # one system: its record, its replay an
 * **One study.** Each study runs on its own with `python experiments/<study>/run.py`, and with
   `--check` it computes again and compares.
 * **Every result,** with its command and its tests: [REPRODUCING](REPRODUCING.md).
+* **The tested environment.** `requirements-lock.txt` lists the versions of the packages with which
+  every check passed (Python 3.13, Linux): `pip install -r requirements-lock.txt` reproduces it.
 
 ## What is here
 
@@ -94,7 +96,7 @@ python -m ztes run examples/sqrt2        # one system: its record, its replay an
 | [`REPRODUCING.md`](REPRODUCING.md) | every result with the command that produces it, what it shows and the tests that check it |
 | [`docs/`](docs/primer.md) | from the paper to the code; the table of claims; the conditions; the limitations; the implementation contract |
 | [`experiments/`](experiments/README.md) | the ten registered studies X5–X14, and X15–X17 and X19–X21 beyond the paper, each with its design, systems, driver and results; `agents.py`, the systems shared by X6 and X7; `scripted.py`, the scripted systems of X15–X17 and X19–X21 |
-| [`examples/`](examples/README.md) | systems copied unchanged from ZTES Minimal 0.1.5 and OEE Heuristic Agents 1.1.0, with their digests |
+| [`examples/`](examples/README.md) | systems copied unchanged from ZTES Minimal 0.1.6 and OEE Heuristic Agents 1.1.0, with their digests |
 | `scripts/` | `check.py`, every check with one command; `conditions.py`, the computations behind the conditions |
 | `tests/` | the copies match their digests and replay; every check of the table; every study; the documentation |
 | [`CHANGELOG.md`](CHANGELOG.md) | what changed |

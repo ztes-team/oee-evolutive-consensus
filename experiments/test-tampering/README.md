@@ -4,6 +4,9 @@
 is a supplement to the paper in Facta Universitatis, Series: Electronics and Energetics, not intended
 for, nor adapted to, any other domain of use.*
 
+*In version 8 of the base paper, A Calculus of Execution for Interacting Binary Relations (all
+versions: https://doi.org/10.5281/zenodo.20474341), §8.9 cites it among the instances of the governance pattern.*
+
 **Question.** Coding agents are judged by tests, and the tests are often in their reach. The benchmarks
 of 2025–2026 report agents that pass the tests without solving the task, by editing the tests or by
 hard-coding the expected outputs. Which way of judging accepts which wrong submission, and refuses which
