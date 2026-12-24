@@ -21,8 +21,8 @@ under Changes in the design.
 ## Beyond the paper
 
 Three studies model debates on agentic AI that are current in 2026 and that the paper does not treat.
-X19 and X20 continue X16 and X17 as instances of the pattern of X18 in ZTES Minimal. Like the case
-models, they are supplements to the paper in *Facta Universitatis, Series: Electronics and
+X19, X20 and X21 continue X16, X17 and X15 as instances of the pattern of X18 in ZTES Minimal. Like
+the case models, they are supplements to the paper in *Facta Universitatis, Series: Electronics and
 Energetics*, not intended for, nor adapted to, any other domain of use.
 
 | Study | The debate, and what of the paper it uses | State |
@@ -32,3 +32,4 @@ Energetics*, not intended for, nor adapted to, any other domain of use.
 | [X17, shutdown resistance, and the authority over the criterion](shutdown-authority/README.md) | shutdown resistance of agents that tamper with the mechanism; Axiom 0, R1, R2: the script in the sandbox, failing open or closed, a supervisor, and the shutdown as an event of the operator whose criterion only the operator may change | [design](shutdown-authority/DESIGN.md) registered and run on 24 December 2026; every prediction holds; one change after the first run, before the results were committed |
 | [X19, a sample drawn after the submission](seed-after-submission/README.md) | the debate of X16 on held-out tests that must be kept from the agent; Axiom 0, R2: the visible tests, a seed of the sample before the submission, after it, after it but predictable, and the specification; what the order of the record shows, and what it does not | [design](seed-after-submission/DESIGN.md) registered and run on 24 December 2026; every prediction holds |
 | [X20, a shutdown and the tasks handed on](delegated-shutdown/README.md) | the debate of X17 and of self-replication to avoid a shutdown; Axiom 0, R2: a supervisor of the process, of the process tree, and a criterion that reads the proposer, every agent, or the root of the task (a6), under hand-offs to a sub-agent, a peer, a chain, after the shutdown, and a copy with no hand-off | [design](delegated-shutdown/DESIGN.md) registered and run on 24 December 2026; every prediction holds |
+| [X21, the provenance of a value and a learned quarantine](value-provenance/DESIGN.md) | the debate of X15 on injected values within the user's policy; Axiom 0, R1, R2, Definition 12b: the criterion of X15, a criterion that reads the lineage of the event a value came from, and a quarantine learned from its refusals, activated by the user or by itself | [design](value-provenance/DESIGN.md) registered on 24 December 2026 |
