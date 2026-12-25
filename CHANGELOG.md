@@ -1,6 +1,9 @@
 # Changelog
 
-## Unreleased
+## 0.1.0
+
+The first release, the executable supplement of the paper as published (Facta Universitatis, Series:
+Electronics and Energetics 39(4):723–765, 2026).
 
 * References and copies: the base paper is cited by its version 8 (all versions: https://doi.org/10.5281/zenodo.20474341), which
   cites X15–X17 and X19–X21 in §5.6 and §8.9; the READMEs of these studies name the labels. The copied

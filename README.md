@@ -117,8 +117,8 @@ This section holds the links to the other repositories of the ZTES team.
   as evolutive consensus on the same substrate (release 1.1.0, https://doi.org/10.5281/zenodo.25255924).
 * [OEE Blockchain](https://github.com/ztes-team/oee-blockchain): minimal evidence of event order for
   deterministic agents under evolving rules, with machine-to-machine payments as the worked domain;
-  the registered studies X4 and X23–X25 (order evidence, verification on Hyperledger Fabric,
-  purpose limitation and disclosure on Fabric).
+  the registered studies X4, X23–X25, X28 and X29 (order evidence, verification on Hyperledger Fabric,
+  purpose limitation, what the blocks of Fabric disclose, consent executed in every order).
 * [OEE History and Creation](https://github.com/ztes-team/oee-history-creation): Seobe, the executable
   instance of the ontology of history and creation.
 * [The ZTES team](https://github.com/ztes-team): all repositories, the papers and the team.
