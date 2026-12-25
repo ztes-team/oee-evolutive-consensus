@@ -10,7 +10,8 @@ It is the executable supplement of
 > Radenković M, Radosavljević N, Labus A, Prokhorov S, Radenković B (2026). Evolutive consensus for
 > agentic AI: OEE incompleteness of external guardrails and the execution calculus for safe evolutive
 > agents. *Facta Universitatis, Series: Electronics and Energetics* 39(4):723–765.
-> https://doi.org/10.2298/FUEE2604723R
+> https://doi.org/10.2298/FUEE2604723R. [Page of the paper](https://casopisi.junis.ni.ac.rs/index.php/FUElectEnerg/article/view/14966)
+> in the journal.
 
 It runs on [ZTES Minimal](#related-repositories), the substrate of the OEE calculus, at a pinned
 release. Everything it runs is in the repository: the systems, the registered studies and their
