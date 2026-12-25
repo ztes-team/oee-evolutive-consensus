@@ -1,6 +1,12 @@
 # Changelog
 
+## Unreleased
+
+* The DOI of release 0.1.0 in the README and in `CITATION.cff`.
+
 ## 0.1.0
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25642899.
 
 The first release, the executable supplement of the paper as published (Facta Universitatis, Series:
 Electronics and Energetics 39(4):723–765, 2026).

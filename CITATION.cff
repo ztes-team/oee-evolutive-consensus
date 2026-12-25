@@ -3,6 +3,7 @@ message: "If you use this software, please cite it as below, and cite the paper 
 title: "OEE Evolutive Consensus: an executable supplement to \"Evolutive consensus for agentic AI\""
 type: software
 version: 0.1.0
+doi: "10.5281/zenodo.25642899"
 license:
   - MIT
   - CC-BY-4.0

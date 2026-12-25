@@ -1,5 +1,7 @@
 # OEE Evolutive Consensus: an executable supplement to the paper on evolutive consensus for agentic AI
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25642899.svg)](https://doi.org/10.5281/zenodo.25642899)
+
 **An external guardrail applies a fixed criterion to a view of an agent's history. The paper argues
 that no such verifier is complete for an evolutive agent, and that admission with the criterion in
 the record is. This repository executes the claims of the paper: for each claim, a system, a check
@@ -105,7 +107,8 @@ python -m ztes run examples/sqrt2        # one system: its record, its replay an
 ## Cite
 
 Cite the paper as above, and this repository as given in [CITATION.cff](CITATION.cff): the ZTES team
-(2026), *OEE Evolutive Consensus: an executable supplement to "Evolutive consensus for agentic AI"*.
+(2026), *OEE Evolutive Consensus: an executable supplement to "Evolutive consensus for agentic AI"*,
+release 0.1.0, Zenodo, https://doi.org/10.5281/zenodo.25642899.
 
 ## Related repositories
 
